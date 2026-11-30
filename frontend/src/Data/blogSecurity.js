@@ -108,7 +108,7 @@ export const securityPosts = [
     author: "Infovion Team",
     date: "2026-11-16",
     readTime: "7 min read",
-    tags: ["AI SOC analyst", "Alert triage", "SIEM", "Security operations"],
+    tags: ["AI SOC analyst", "Alert triage", "SIEM", "Security operations", "SOC automation", "Security workflow automation"],
     image: "/product/cyvion/overview.webp",
     content: `
       <p><strong>Short answer:</strong> an AI SOC analyst is software that does the first-line work of a security operations centre. It takes each alert raised by a SIEM, EDR or identity system, gathers the context a person would look up, decides whether the activity is malicious, suspicious or benign, and writes up the case with a recommended response. People review the cases that need judgement and approve any action.</p>

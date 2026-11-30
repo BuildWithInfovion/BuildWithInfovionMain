@@ -106,7 +106,7 @@ export const SHOWCASE = [
       ["Is our financial data used to train AI models?", "No. We use business API plans under which the provider does not train on customer data, and the documents and extracted data stay in your own database."],
       ["Is this a project you delivered for a client?", "No. This page is a solution blueprint, shown with sample data. Infovion JMS, our own product, already exports vouchers to TallyPrime in production; see the case studies."],
     ],
-    links: [["AI and business automation", "/services/ai-automation"], ["API integration and Tally", "/services/api-integration"], ["AI automation ROI calculator", "/ai-automation-roi-calculator"]],
+    links: [["Workflow and AI automation", "/services/ai-automation"], ["API integration and Tally", "/services/api-integration"], ["AI automation ROI calculator", "/ai-automation-roi-calculator"]],
     mock: {
       app: "AP Automation",
       nav: ["Inbox", "Exceptions", "Approvals", "Posted", "Suppliers", "Reports"],

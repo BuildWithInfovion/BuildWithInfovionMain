@@ -3,6 +3,77 @@
 
 export const companyPosts = [
   {
+    id: 307,
+    slug: "workflow-automation-vs-rpa-vs-ai-agents",
+    seoTitle: "Workflow Automation vs RPA vs AI Agents: Examples & Costs",
+    title: "Workflow Automation, RPA or AI Agents? Which One a Business Needs, With Examples",
+    excerpt: "Workflow automation, RPA and AI agents solve different problems. What each one is, real examples, n8n vs Zapier vs custom code, and 2026 costs in India.",
+    category: "automation",
+    author: "Infovion Team",
+    date: "2026-12-01",
+    readTime: "9 min read",
+    tags: ["Workflow automation", "Business process automation", "AI automation", "RPA", "AI agents", "Agentic workflows", "n8n", "Zapier alternative", "Invoice processing automation", "Back office automation"],
+    image: "/blog/workflow-automation-vs-rpa-vs-ai-agents.webp",
+    faqs: [
+      ["What is the difference between workflow automation and RPA?", "Workflow automation connects applications through their APIs and moves data and tasks between them. RPA (robotic process automation) imitates a person clicking and typing on screens, which suits old systems that have no API. Where an API exists, workflow automation is faster, cheaper to run and less fragile."],
+      ["What is an AI agent in business automation?", "An AI agent is software built on a language model that can read, write and use tools to carry out several steps of a task, such as reading an invoice, checking it against a purchase order and drafting the entry. In a business it works within rules and asks a person to approve anything that is sent, posted or paid."],
+      ["Is n8n better than Zapier?", "For growing volumes, self-hosted n8n is usually cheaper because it has no per-task fees, and it allows code and AI agent steps with data on your own server. Zapier is simpler for a few flows between popular apps. Make sits in between."],
+      ["What business processes should be automated first?", "Frequent, rule-based tasks that involve copying data between tools: lead capture and follow-up, invoice entry, client or employee onboarding, order processing, and recurring reports. Count the hours each takes per month and start with the largest."],
+      ["How much does workflow automation cost in India?", "As a guide, a single workflow between two or three apps costs ₹15,000 to 75,000, a proof of concept with AI ₹50,000 to 1.5 lakh, and a production automation across several systems ₹1.5 to 6 lakh. Self-hosted n8n avoids monthly per-task fees."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> use <strong>workflow automation</strong> to move data and tasks between applications that have APIs, which covers most office processes. Use <strong>RPA</strong> only when you must drive an old system that has no API. Use <strong>AI agents</strong> for steps that need reading, writing or judgement within rules, such as invoices, emails and documents, with a person approving the result. Most real projects combine the first and third: a workflow that runs the process, with an AI step or two inside it.</p>
+
+      <h2>Three kinds of automation, in plain words</h2>
+      <table>
+        <thead><tr><th></th><th>Workflow automation</th><th>RPA</th><th>AI agents</th></tr></thead>
+        <tbody>
+          <tr><td>What it does</td><td>Moves data and tasks between apps through their APIs</td><td>Clicks and types on screens like a person</td><td>Reads, writes and uses tools to complete steps of a task</td></tr>
+          <tr><td>Best for</td><td>Lead routing, approvals, order flow, reports, onboarding</td><td>Old desktop or web systems with no API</td><td>Invoices, emails, documents, classification, drafting</td></tr>
+          <tr><td>Typical tools</td><td>n8n, Make, Zapier, custom code</td><td>UiPath, Automation Anywhere, Power Automate Desktop</td><td>Claude or GPT with tools, inside a workflow</td></tr>
+          <tr><td>Weak spot</td><td>Needs an API or a connector</td><td>Breaks when a screen changes</td><td>Needs rules, review and good data</td></tr>
+          <tr><td>Running cost</td><td>Low; near zero when self-hosted</td><td>Licences per robot</td><td>Per use of the AI model</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Real examples from ordinary businesses</h2>
+      <ul>
+        <li><strong>Lead capture and follow-up (workflow):</strong> a website or ad form creates a CRM record, assigns it to a salesperson by area, sends a WhatsApp message within a minute and reminds the salesperson if nobody replies in a day.</li>
+        <li><strong>Invoice processing (workflow plus AI):</strong> supplier invoices arriving by email are read by an AI step, checked against the GSTIN, purchase order and totals, and posted to Tally or the ERP after an accountant approves.</li>
+        <li><strong>Client onboarding (workflow plus AI):</strong> a new client gets a checklist link, uploads documents, the AI checks each one is the right document and readable, reminders go out automatically, and the file is complete before the first meeting.</li>
+        <li><strong>Excel reports (workflow):</strong> the weekly report that someone builds by hand from three spreadsheets is generated from the systems directly and emailed every Monday at 9 am.</li>
+        <li><strong>A government portal with no API (RPA):</strong> an RPA bot logs in, downloads a statement and hands it to the workflow, because there is no other way in.</li>
+        <li><strong>Support inbox (AI agent):</strong> incoming emails are classified, routine questions get a drafted reply from the knowledge base for a person to send, and urgent ones are escalated.</li>
+      </ul>
+
+      <h2>n8n, Zapier, Make or custom code?</h2>
+      <p><strong>Zapier</strong> is the easiest to start with and has the most connectors, but it charges per task, so bills grow with volume. <strong>Make</strong> is cheaper per operation and good for visual, multi-step scenarios. <strong>n8n</strong> can run on your own server with unlimited runs, supports code and AI agent steps, and keeps client and financial data in-house, which is why it has become the usual self-hosted Zapier alternative. <strong>Custom code</strong> is better for very high volumes, complex rules, Indian systems such as Tally and GST portals, or when the "workflow" is really an application with users and screens. Many good setups use n8n for simple connections and a small custom service for the hard parts.</p>
+
+      <h2>What "agentic workflows" actually means</h2>
+      <p>An agentic workflow is one where an AI agent takes several steps on its own, choosing tools as it goes: read the email, look up the client, check the contract, draft the reply. It is powerful and easy to misuse. The safe pattern is narrow tools for each agent, rules for what it may do alone, an approval step before anything leaves the business, and a log of every action. That combination is what an <a href="/blog/ai-orchestration-layer-explained">AI orchestration layer</a> provides.</p>
+
+      <h2>How to choose what to automate first</h2>
+      <ol>
+        <li>List the tasks where people copy information from one tool to another.</li>
+        <li>For each, estimate how often it happens and how long it takes; multiply to get hours a month.</li>
+        <li>Mark which have APIs (workflow), which have no API (RPA), and which need reading or writing (AI).</li>
+        <li>Start with the task with the most hours and the clearest rules.</li>
+        <li>Measure time saved and errors for a month before automating the next one.</li>
+      </ol>
+      <p>Our free <a href="/ai-automation-roi-calculator">AI automation ROI calculator</a> does the arithmetic for you.</p>
+
+      <h2>What it costs</h2>
+      <p>As an indicative guide from our 2026 prices: a single workflow between two or three apps costs ₹15,000 to 75,000; a self-hosted n8n set-up ₹15,000 to 40,000; a proof of concept with an AI step ₹50,000 to 1.5 lakh ($600 to 1,800); a production automation across several systems ₹1.5 to 6 lakh ($2,000 to 7,000). Running costs are a small server for n8n and pay-per-use AI model charges, paid directly in your own accounts.</p>
+
+      <h2>When automations become a platform</h2>
+      <p>If you end up with dozens of workflows stitching together a dozen tools, the next step is usually a <a href="/unified-business-platform">unified platform</a>: one database for clients, work and documents, with the workflows and AI agents built in. Automations are often the right start; they show which processes matter most before a bigger build.</p>
+
+      <h2>How Infovion helps</h2>
+      <p>Infovion Technologies is a workflow automation and AI automation company in India. We build <a href="/n8n-automation-agency">n8n workflows and self-hosted n8n</a>, <a href="/services/ai-automation">workflow and AI automation</a> connected to Tally, CRMs, ERPs and WhatsApp, and <a href="/services/ai-agent-development">AI agents</a> with human approvals, for businesses in India and abroad. <a href="/contact?service=ai-automation">Tell us which task takes the most hours</a> and we will suggest where to start.</p>
+    `,
+  },
+
+  {
     id: 304,
     slug: "unified-platform-for-accounting-firms",
     seoTitle: "Unified Platform for Accounting & CA Firms: What to Automate",
@@ -12,7 +83,7 @@ export const companyPosts = [
     author: "Infovion Team",
     date: "2026-11-30",
     readTime: "9 min read",
-    tags: ["Accounting firm software", "CA firm automation", "Practice management software", "Client onboarding", "AI for accounting firms", "Unified platform", "Workflow automation", "Xero", "Tally"],
+    tags: ["Accounting firm software", "CA firm automation", "Practice management software", "Workflow management software for accounting firms", "Client onboarding automation", "AI automation for accounting firms", "Unified platform", "Workflow automation", "Xero", "Tally"],
     image: "/blog/unified-platform-for-accounting-firms.webp",
     faqs: [
       ["What should an accounting firm automate first?", "Document collection and client onboarding, because they touch every client and every job. A guided onboarding flow and a client portal with automatic reminders usually save more staff time than any other single change, and they give the AI layer clean, well-filed documents to work on later."],
@@ -86,7 +157,7 @@ export const companyPosts = [
     author: "Infovion Team",
     date: "2026-11-30",
     readTime: "8 min read",
-    tags: ["AI orchestration layer", "AI agents", "Agentic AI", "Workflow automation", "Human in the loop", "Unified platform", "Business automation", "Enterprise AI"],
+    tags: ["AI orchestration layer", "AI agents", "Agentic AI", "Agentic workflows", "AI workflow automation", "Workflow automation", "Human in the loop", "Unified platform", "Business process automation", "Enterprise AI"],
     image: "/blog/ai-orchestration-layer-explained.webp",
     faqs: [
       ["What is an AI orchestration layer in simple terms?", "It is the part of a business system that decides which AI agent or tool handles each task, gives it only the data and actions it needs, applies the business's rules, stops for a person's approval where required and records every step. It makes AI a dependable part of a workflow rather than a separate chat window."],
@@ -448,7 +519,7 @@ export const companyPosts = [
     author: "Infovion Team",
     date: "2026-10-17",
     readTime: "7 min read",
-    tags: ["ERP", "MSME", "Custom software", "Tally"],
+    tags: ["ERP", "MSME", "Custom software", "Tally", "ERP automation", "Business process automation"],
     image: "/blog/custom-erp-vs-off-the-shelf-erp-msme.webp",
     content: `
       <p>Most Indian MSMEs start with accounting software and spreadsheets. As orders, staff and branches grow, the spreadsheets break — and the question becomes: buy an ERP, or build one?</p>

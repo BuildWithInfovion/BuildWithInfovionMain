@@ -1,5 +1,6 @@
 export const CATEGORY_LABEL = {
   security: "Security operations",
+  automation: "Workflow automation",
   platforms: "Unified platforms",
   development: "Software development",
   outsourcing: "Outsourcing to India",
@@ -16,13 +17,14 @@ export const CATEGORY_LABEL = {
 };
 
 // Who an article is for decides the call to action under it
-const AUDIENCE = { platforms: "platforms", security: "security", development: "business", outsourcing: "offshore", healthcare: "healthcare", government: "government", jewellery: "jms" };
+const AUDIENCE = { automation: "automation", platforms: "platforms", security: "security", development: "business", outsourcing: "offshore", healthcare: "healthcare", government: "government", jewellery: "jms" };
 export const audienceOf = (category) => AUDIENCE[category] ?? "school";
 
 export const CTA = {
   security: { title: "See Cyvion work on your own alerts", body: "Cyvion investigates every alert, shows its evidence and drafts the incident report. Early access, with a demonstration on a call.", to: "/cyvion", label: "See Cyvion" },
   school: { title: "See it working in your own school", body: "Infovion School ERP's free trial opens with sample data in two minutes. No card, no contract.", to: "/free-trial", label: "Start your free trial" },
   jms: { title: "Billing, tags, girvi, gold schemes and karigar in one place", body: "Infovion JMS runs the whole jewellery shop, in 10 Indian languages. See it on a free 15-minute demo call, in your language.", to: "/jewellery-management-software", label: "See Infovion JMS" },
+  automation: { title: "Copying data between tools every day?", body: "We build workflow automation with n8n, custom code and AI agents, connected to Tally, CRMs, ERPs and WhatsApp. A single workflow from ₹15,000.", to: "/services/ai-automation", label: "See workflow and AI automation" },
   platforms: { title: "Running the business across too many tools?", body: "We build one platform on one database, connected to the tools you keep, with an AI orchestration layer and human approvals. Discovery from ₹50,000 or $600.", to: "/unified-business-platform", label: "See how a unified platform works" },
   business: { title: "Planning a software project?", body: "Tell us what you want to build — you'll get a clear plan and a fixed quote, usually within 48 hours.", to: "/contact", label: "Get a free quote" },
   offshore: { title: "Outsourcing to India?", body: "Developers from $12 an hour or $900 a month, a fixed price in writing, your code and IP. WhatsApp +91 93091 93613 from any country.", to: "/services/offshore-software-development-india", label: "See prices and how it works" },

@@ -57,8 +57,8 @@ export const SERVICE_LINKS = [
  },
  {
   "slug": "ai-automation",
-  "name": "AI & Business Automation",
-  "card": "Document extraction, AI assistants and workflow automation applied to defined business tasks.",
+  "name": "Workflow & AI Automation",
+  "card": "Workflow automation, business process automation and AI agents: n8n, invoices, Excel reports, CRM, ERP and WhatsApp.",
   "icon": "Bot"
  },
  {
@@ -205,6 +205,10 @@ export const TOP_LEVEL_ROUTES = [
   "react-native-app-development-company"
  ],
  [
+  "/n8n-automation-agency",
+  "n8n-automation-agency"
+ ],
+ [
   "/software-development-for-small-business",
   "software-development-for-small-business"
  ],
@@ -286,6 +290,10 @@ export const STACK_AUDIENCE_LINKS = [
  [
   "/react-native-app-development-company",
   "React Native"
+ ],
+ [
+  "/n8n-automation-agency",
+  "n8n automation"
  ],
  [
   "/software-development-for-small-business",

@@ -1,6 +1,6 @@
 {
  "/": {
-  "hash": "43bd0ae14390c3fa",
+  "hash": "29fa84e802ff74da",
   "date": "2026-11-30"
  },
  "/abdm-integration": {
@@ -20,7 +20,7 @@
   "date": "2026-11-24"
  },
  "/blog": {
-  "hash": "a0ebdb6c16f84941",
+  "hash": "937a17dc8314026b",
   "date": "2026-11-30"
  },
  "/blog/7-signs-your-school-needs-erp-software-india": {
@@ -28,7 +28,7 @@
   "date": "2026-11-24"
  },
  "/blog/ai-orchestration-layer-explained": {
-  "hash": "0c756fd247d7740f",
+  "hash": "9bf9e9fb7fb73ca3",
   "date": "2026-11-30"
  },
  "/blog/cert-in-6-hour-incident-reporting-rule": {
@@ -40,8 +40,8 @@
   "date": "2026-11-24"
  },
  "/blog/custom-erp-vs-off-the-shelf-erp-msme": {
-  "hash": "a80b222a1edfcd9c",
-  "date": "2026-11-24"
+  "hash": "6fb7fcc856a5e568",
+  "date": "2026-11-30"
  },
  "/blog/custom-software-development-cost-india": {
   "hash": "394ed5d33f27cab3",
@@ -152,7 +152,7 @@
   "date": "2026-11-24"
  },
  "/blog/unified-platform-for-accounting-firms": {
-  "hash": "2f36f5607380aed7",
+  "hash": "bd22c5b50f19ba4b",
   "date": "2026-11-30"
  },
  "/blog/vibe-coded-app-security-checklist": {
@@ -172,8 +172,8 @@
   "date": "2026-11-24"
  },
  "/blog/what-is-an-ai-soc-analyst": {
-  "hash": "627b40310a0dbe19",
-  "date": "2026-11-24"
+  "hash": "dfca93541f2b5de1",
+  "date": "2026-11-30"
  },
  "/blog/what-is-multi-tenant-school-erp-explained-for-school-directors": {
   "hash": "75daa42f2c4cf4d3",
@@ -182,6 +182,10 @@
  "/blog/why-every-k12-school-in-india-needs-a-parent-portal": {
   "hash": "75d053d324f73b59",
   "date": "2026-11-24"
+ },
+ "/blog/workflow-automation-vs-rpa-vs-ai-agents": {
+  "hash": "8e6db3ce6c6fa674",
+  "date": "2026-11-30"
  },
  "/case-studies": {
   "hash": "a43c241ef52c45ee",
@@ -204,7 +208,7 @@
   "date": "2026-11-24"
  },
  "/company-profile": {
-  "hash": "594aee6e54abd909",
+  "hash": "7a392684ed617f14",
   "date": "2026-11-30"
  },
  "/constituency-management-software": {
@@ -212,7 +216,7 @@
   "date": "2026-11-24"
  },
  "/contact": {
-  "hash": "a25c96ee6e8a8cce",
+  "hash": "87ac9a8945d0302e",
   "date": "2026-11-30"
  },
  "/csr-software-development": {
@@ -252,15 +256,15 @@
   "date": "2026-11-24"
  },
  "/free-tools/bonafide-certificate": {
-  "hash": "b659c8afdf762338",
+  "hash": "8897a94b24f4dafd",
   "date": "2026-11-30"
  },
  "/free-tools/school-leaving-certificate-marathi": {
-  "hash": "a82b378d9390874e",
+  "hash": "5426e86bddce64ab",
   "date": "2026-11-30"
  },
  "/free-tools/transfer-certificate": {
-  "hash": "3ba90e90c4cef001",
+  "hash": "26d07f04884aac51",
   "date": "2026-11-30"
  },
  "/free-trial": {
@@ -431,6 +435,10 @@
   "hash": "15d2b1f74f247cbd",
   "date": "2026-11-24"
  },
+ "/n8n-automation-agency": {
+  "hash": "6252406351973798",
+  "date": "2026-11-30"
+ },
  "/nodejs-development-company": {
   "hash": "ea0040053d5b2d7d",
   "date": "2026-11-30"
@@ -536,19 +544,19 @@
   "date": "2026-11-24"
  },
  "/services": {
-  "hash": "58620d0f8c55b13c",
+  "hash": "62887f22303517ff",
   "date": "2026-11-30"
  },
  "/services/ai-agent-development": {
-  "hash": "dbebfbaab5fa7b78",
-  "date": "2026-11-24"
+  "hash": "5836c092f848a86d",
+  "date": "2026-11-30"
  },
  "/services/ai-automation": {
-  "hash": "7766c32fc02efcc9",
-  "date": "2026-11-24"
+  "hash": "5baab6fb34747fb2",
+  "date": "2026-11-30"
  },
  "/services/api-integration": {
-  "hash": "245c2fe7df9b6d00",
+  "hash": "65ed86bd75d862a4",
   "date": "2026-11-30"
  },
  "/services/application-security": {
@@ -564,8 +572,8 @@
   "date": "2026-11-24"
  },
  "/services/dashboards-mis-reporting": {
-  "hash": "c2967add6d755e72",
-  "date": "2026-11-24"
+  "hash": "aed0762f94a65ad7",
+  "date": "2026-11-30"
  },
  "/services/ecommerce-development": {
   "hash": "9602ce0337845a6c",
@@ -608,8 +616,8 @@
   "date": "2026-11-24"
  },
  "/services/whatsapp-chatbot-development": {
-  "hash": "949fcdc19b6b014e",
-  "date": "2026-11-24"
+  "hash": "88672afb80c334a7",
+  "date": "2026-11-30"
  },
  "/software-development-cost-calculator": {
   "hash": "80f37f9fc8ebfec7",
@@ -628,8 +636,8 @@
   "date": "2026-11-24"
  },
  "/solutions/ai-invoice-processing-tally": {
-  "hash": "7c37e3f6a4e95db3",
-  "date": "2026-11-24"
+  "hash": "db56e680dca4155a",
+  "date": "2026-11-30"
  },
  "/solutions/ai-whatsapp-assistant-for-clinics": {
   "hash": "9644a694d71b5bdd",
