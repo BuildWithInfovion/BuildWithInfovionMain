@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "cdb6d3b2b1d3c54a",
-  "date": "2026-11-24"
+  "hash": "8de9ff2cb5e7e964",
+  "date": "2026-11-30"
  },
  "/abdm-integration": {
   "hash": "92cb6d818fd9deb6",
@@ -20,12 +20,16 @@
   "date": "2026-11-24"
  },
  "/blog": {
-  "hash": "1a5838f644be69fb",
-  "date": "2026-11-24"
+  "hash": "2202bafe06ad9597",
+  "date": "2026-11-30"
  },
  "/blog/7-signs-your-school-needs-erp-software-india": {
   "hash": "b9f50a2a0c06384e",
   "date": "2026-11-24"
+ },
+ "/blog/ai-orchestration-layer-explained": {
+  "hash": "0c756fd247d7740f",
+  "date": "2026-11-30"
  },
  "/blog/cert-in-6-hour-incident-reporting-rule": {
   "hash": "3be04a7d445c64a9",
@@ -135,6 +139,10 @@
   "hash": "1e1769f6330dff3c",
   "date": "2026-11-24"
  },
+ "/blog/technology-partner-for-long-term-software-projects": {
+  "hash": "8f7351678accfdcc",
+  "date": "2026-11-30"
+ },
  "/blog/transfer-certificate-workflow-manual-vs-digital-indian-schools": {
   "hash": "bafb378f6d13744c",
   "date": "2026-11-24"
@@ -142,6 +150,10 @@
  "/blog/uk-gdpr-eu-gdpr-outsourcing-to-india": {
   "hash": "eef73e7ef121fd52",
   "date": "2026-11-24"
+ },
+ "/blog/unified-platform-for-accounting-firms": {
+  "hash": "2f36f5607380aed7",
+  "date": "2026-11-30"
  },
  "/blog/vibe-coded-app-security-checklist": {
   "hash": "c693638dc255c775",
@@ -200,8 +212,8 @@
   "date": "2026-11-24"
  },
  "/contact": {
-  "hash": "2efb11e4ef6e6b0e",
-  "date": "2026-11-24"
+  "hash": "fee20ce59a211ce9",
+  "date": "2026-11-30"
  },
  "/csr-software-development": {
   "hash": "d2d9c89f0787ce43",
@@ -240,16 +252,16 @@
   "date": "2026-11-24"
  },
  "/free-tools/bonafide-certificate": {
-  "hash": "f6ed1c03fc90d964",
-  "date": "2026-11-24"
+  "hash": "b659c8afdf762338",
+  "date": "2026-11-30"
  },
  "/free-tools/school-leaving-certificate-marathi": {
-  "hash": "27c6ecdce8467d75",
-  "date": "2026-11-24"
+  "hash": "a82b378d9390874e",
+  "date": "2026-11-30"
  },
  "/free-tools/transfer-certificate": {
-  "hash": "4b5fdcaf29b48ed2",
-  "date": "2026-11-24"
+  "hash": "3ba90e90c4cef001",
+  "date": "2026-11-30"
  },
  "/free-trial": {
   "hash": "51a5e1e3a824e262",
@@ -447,6 +459,10 @@
   "hash": "b87f0fb95c51cb34",
   "date": "2026-11-24"
  },
+ "/offshore-software-development-singapore": {
+  "hash": "91126ade5b958b50",
+  "date": "2026-11-30"
+ },
  "/offshore-software-development-uk": {
   "hash": "ce33c827247cfe6b",
   "date": "2026-11-24"
@@ -462,6 +478,10 @@
  "/pharma-software-development": {
   "hash": "b9d50bf8b9518b75",
   "date": "2026-11-24"
+ },
+ "/practice-management-software-for-accounting-firms": {
+  "hash": "e1e8ec40bd754681",
+  "date": "2026-11-30"
  },
  "/privacy-policy": {
   "hash": "5af8e13d6b2263eb",
@@ -516,8 +536,8 @@
   "date": "2026-11-24"
  },
  "/services": {
-  "hash": "87a4f0472e33fcf1",
-  "date": "2026-11-24"
+  "hash": "8abdba3f97745ba1",
+  "date": "2026-11-30"
  },
  "/services/ai-agent-development": {
   "hash": "dbebfbaab5fa7b78",
@@ -642,6 +662,10 @@
  "/uae-vat-on-gold": {
   "hash": "0e37f7147536b105",
   "date": "2026-11-24"
+ },
+ "/unified-business-platform": {
+  "hash": "747b19059fb13e37",
+  "date": "2026-11-30"
  },
  "/videos": {
   "hash": "3ff0639325899059",

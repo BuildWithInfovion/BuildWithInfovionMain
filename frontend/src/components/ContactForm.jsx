@@ -14,6 +14,7 @@ const label = "mb-1.5 block text-sm font-medium text-slate-300";
 const INTERESTS = [
   ["project", "A new software project"],
   ...ALL_SERVICES.filter((s) => !s.contactAs).map((s) => [s.slug, s.name]),
+  ["unified-platform", "A unified platform with AI orchestration"],
   ["government", "Government or public sector requirement"],
   ["school", "Infovion School ERP: demonstration for a school"],
   ["jms", "Infovion JMS: demonstration for a jewellery store"],

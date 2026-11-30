@@ -13,6 +13,7 @@ import useSmoothScroll from "../../components/cyvion/useSmoothScroll";
 import Bento from "../../components/home/Bento";
 import WorkRail from "../../components/home/WorkRail";
 import Reach from "../../components/home/Reach";
+import ToolSprawl from "../../components/platform/ToolSprawl";
 import { SERVICES, PROCESS, ENGAGEMENT } from "../../Data/services";
 import { TECH } from "../../Data/company";
 import { ORG_ID } from "../../lib/seo";
@@ -105,6 +106,27 @@ function Hero() {
           <li>Udyam-registered MSME</li><li>Code and accounts in your name</li><li>Fortnightly releases</li>
         </ul>
         <a href="#approach" className="hidden flex-col items-center gap-3 text-xs text-slate-400 hover:text-white sm:flex" aria-label="Scroll to how we work"><span>Scroll</span><span className="hero-cue" /></a>
+      </div>
+    </section>
+  );
+}
+
+// What many firms are asking for now: their scattered tools pulled into one platform with an AI layer
+function Platforms() {
+  return (
+    <section id="platforms" data-rv="" className="relative scroll-mt-24 py-16 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6">
+        <p className="kicker-pill">Unified platforms</p>
+        <div className="mt-3 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+          <h2 className="font-display text-[2rem] leading-[1.08] text-white sm:text-5xl">One platform instead of a dozen tools</h2>
+          <p className="text-[15px] leading-relaxed text-slate-400">Accounting and CA firms, clinics, manufacturers and consultancies are asking for the same thing: clients, work, documents and billing in one place, connected to the tools they keep, with AI doing the routine steps and a person approving what matters.</p>
+        </div>
+        <ToolSprawl className="mt-10" />
+        <p className="mt-8 flex flex-wrap gap-x-7 gap-y-2">
+          <Link to="/unified-business-platform" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">How a unified platform works</Link>
+          <Link to="/practice-management-software-for-accounting-firms" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">For accounting and CA firms</Link>
+          <Link to="/blog/ai-orchestration-layer-explained" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">What an AI orchestration layer is</Link>
+        </p>
       </div>
     </section>
   );
@@ -349,6 +371,7 @@ export default function Home() {
       <Manifesto />
       <Assembly />
       <Audiences />
+      <Platforms />
       <Kinetic />
       <Capabilities />
       <WorkRail />

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion as Motion } from "framer-motion";
-import { HeartPulse, ArrowRight, ChevronDown, FileSignature, Gem, GraduationCap, Landmark, Phone, ShieldCheck } from "lucide-react";
+import { HeartPulse, ArrowRight, ChevronDown, FileSignature, Gem, GraduationCap, Landmark, Layers, Phone, ShieldCheck } from "lucide-react";
 import { SERVICES } from "../Data/services";
 import { COMPANY, PRODUCTS, jmsTrial } from "../Data/company";
 import { productOf } from "../lib/sections";
@@ -161,7 +161,8 @@ export default function Navbar() {
                     ))}
                   </div>
                   <div className="mt-3 flex items-center justify-between border-t border-white/[0.07] pt-4">
-                    <span className="flex items-center gap-5">
+                    <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
+                      <Link to="/unified-business-platform" className="inline-flex items-center gap-2 text-sm font-semibold text-teal-200 hover:text-teal-100"><Layers className="h-4 w-4" /> Unified platforms</Link>
                       <Link to="/government" className="inline-flex items-center gap-2 text-sm font-semibold text-amber-200 hover:text-amber-100"><Landmark className="h-4 w-4" /> Government & e-governance</Link>
                       <Link to="/healthcare-software-development" className="inline-flex items-center gap-2 text-sm font-semibold text-rose-200 hover:text-rose-100"><HeartPulse className="h-4 w-4" /> Healthcare</Link>
                       <Link to="/software-partner-for-government-tenders" className="inline-flex items-center gap-2 text-sm font-semibold text-sky-200 hover:text-sky-100"><FileSignature className="h-4 w-4" /> Tender partners</Link>
@@ -275,7 +276,7 @@ export default function Navbar() {
                   </button>
                   {mobileSection === m && (
                     <div className="space-y-1 pb-4">
-                      {m === "services" && [...SERVICES.map((s) => [`/services/${s.slug}`, s.name]), ["/healthcare-software-development", "Healthcare: hospitals and pharma"], ["/government", "Government & e-governance"], ["/software-partner-for-government-tenders", "Tender partners: government and private tenders"], ["/private-software-development", "Private clients: personal and family office software"], ["/services", "All services →"]].map(([to, t]) => (
+                      {m === "services" && [["/unified-business-platform", "Unified platforms with AI orchestration"], ...SERVICES.map((s) => [`/services/${s.slug}`, s.name]), ["/practice-management-software-for-accounting-firms", "Accounting and CA firms: practice platforms"], ["/healthcare-software-development", "Healthcare: hospitals and pharma"], ["/government", "Government & e-governance"], ["/software-partner-for-government-tenders", "Tender partners: government and private tenders"], ["/private-software-development", "Private clients: personal and family office software"], ["/services", "All services →"]].map(([to, t]) => (
                         <Link key={to} to={to} className="block rounded-xl px-3 py-2.5 text-[15px] text-slate-200 active:bg-white/10">{t}</Link>
                       ))}
                       {m === "products" && [...PRODUCTS.map((p) => [p.to, `${p.name}: ${p.short}`]), ["/products", "All products"]].map(([to, t]) => (

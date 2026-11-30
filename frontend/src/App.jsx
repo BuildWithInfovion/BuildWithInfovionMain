@@ -23,6 +23,7 @@ const CaseStudy = lazy(() => import("./pages/company/CaseStudies").then((m) => (
 const Products = lazy(() => import("./pages/company/CaseStudies").then((m) => ({ default: m.ProductsIndex })));
 const Solution = lazy(() => import("./pages/company/Solutions"));
 const Cyvion = lazy(() => import("./pages/cyvion/Cyvion"));
+const PlatformPage = lazy(() => import("./pages/company/PlatformPage"));
 // Free planning calculators for software buyers
 const AppCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.AppCostCalculatorPage })));
 const SoftwareCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.SoftwareCostCalculatorPage })));
@@ -89,6 +90,7 @@ const PAGE_MODULES = [
   () => import("./pages/company/Services"),
   () => import("./pages/company/CaseStudies"),
   () => import("./pages/company/Solutions"),
+  () => import("./pages/company/PlatformPage"),
   () => import("./pages/company/Industries"),
   () => import("./pages/company/Government"),
   () => import("./pages/company/HowWeWork"),
@@ -241,6 +243,8 @@ export function AppRoutes() {
             <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/case-studies/:slug" element={<CaseStudy />} />
             <Route path="/solutions/:slug" element={<Solution />} />
+            <Route path="/unified-business-platform" element={<PlatformPage slug="unified-business-platform" />} />
+            <Route path="/practice-management-software-for-accounting-firms" element={<PlatformPage slug="practice-management-software-for-accounting-firms" />} />
             <Route path="/cyvion" element={<Cyvion page="home" />} />
             <Route path="/cyvion/ai-soc-analyst" element={<Cyvion page="soc" />} />
             <Route path="/cyvion/exposure-management" element={<Cyvion page="exposure" />} />
