@@ -52,7 +52,7 @@ export function ServicesIndex() {
     <>
       <Helmet>
         <title>Software Development and AI Automation Services | Infovion</title>
-        <meta name="description" content="Software development services for businesses across India and abroad: custom software, mobile apps, ERP and CRM, SaaS, AI agents, WhatsApp chatbots, automation and maintenance." />
+        <meta name="description" content="Software development services for businesses in India and abroad: custom software, mobile apps, ERP and CRM, SaaS, AI agents, chatbots, automation and support." />
         <link rel="canonical" href={`${SITE}/services`} />
         <meta property="og:title" content="Software Development Services | Infovion Technologies" />
         <meta property="og:url" content={`${SITE}/services`} />

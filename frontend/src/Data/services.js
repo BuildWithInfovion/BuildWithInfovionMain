@@ -300,7 +300,7 @@ export const SERVICES = [
     card: "Multi-tenant SaaS platforms, from first release to subscriptions, onboarding and scale.",
     icon: "Layers",
     title: "SaaS and MVP Development Company in India | Infovion",
-    description: "SaaS and MVP development company in India for startups: multi-tenant architecture, onboarding, subscription billing and analytics, from a team that runs its own SaaS.",
+    description: "SaaS and MVP development company in India: multi-tenant architecture, onboarding, subscription billing and analytics, from a team that runs its own SaaS.",
     h1: "SaaS and MVP development for startups and businesses",
     answer: "Infovion Technologies builds software-as-a-service products for founders and established businesses: multi-tenant architecture, sign-up and onboarding, subscription billing, role-based access, administration consoles and analytics. We operate our own multi-tenant SaaS platform for schools, and apply the same practices to client products.",
     intro: "A SaaS product requires more than an application: strict separation of customer data, onboarding that works without assistance, accurate recurring billing and performance that holds as usage grows. We have addressed each of these in our own platform and apply that experience to yours.",
@@ -376,7 +376,7 @@ export const SERVICES = [
     card: "Online stores and B2B ordering portals integrated with stock, billing and shipping.",
     icon: "ShoppingCart",
     title: "E-commerce and Shopify Development Company in India | Infovion",
-    description: "E-commerce and Shopify development company and agency in India: online stores and B2B ordering portals with UPI and card payments, GST invoicing, shipping and inventory.",
+    description: "E-commerce and Shopify development company in India: online stores and B2B ordering portals with UPI and card payments, GST invoicing, shipping and stock.",
     h1: "E-commerce website development for businesses across India",
     answer: "Infovion Technologies, an e-commerce and Shopify development company in India, builds online stores and B2B ordering portals on Shopify or as custom applications, with UPI, card and cash-on-delivery payments, GST invoicing, shipping integration and inventory synchronised with physical stores.",
     intro: "We connect online sales with stores, warehouses and billing, so that stock levels stay accurate across channels and orders flow into invoicing without manual re-entry.",
@@ -607,7 +607,7 @@ export const SERVICES = [
     card: "Payment gateways, WhatsApp, GST e-invoicing, Tally and other systems integrated reliably.",
     icon: "Plug",
     title: "API Integration: Razorpay, WhatsApp, GST, Tally | Infovion",
-    description: "Integration with Razorpay, UPI, WhatsApp Business, SMS, email, GST e-invoicing, Tally and any REST API, plus custom API development, for clients across India and abroad.",
+    description: "Integration with Razorpay, UPI, WhatsApp Business, SMS, email, GST e-invoicing, Tally and any REST API, plus custom API development, in India and abroad.",
     h1: "API and third-party integration",
     answer: "Infovion Technologies integrates business software with payment gateways (Razorpay, UPI, Stripe), WhatsApp Business, SMS and email, GST e-invoicing and e-way bills, Tally, Google Workspace and other REST APIs, and develops secure custom APIs for client applications, partners and mobile apps.",
     intro: "Most organisations already use capable systems that do not exchange data. Integration removes duplicate entry, manual payment matching and missed notifications, usually within days.",
@@ -826,18 +826,6 @@ export const serviceBySlug = (slug) => ALL_SERVICES.find((s) => s.slug === slug)
 export const servicePath = (s) => s.path ?? `/services/${s.slug}`;
 export { HEALTHCARE, OFFSHORE, SECTORS, STACK_PAGES, AUDIENCE_PAGES };
 
-// Shared delivery process, shown on service pages and /how-we-work.
-export const PROCESS = [
-  ["Discovery", "An initial consultation, followed by a requirements workshop for larger projects, to understand processes, users and objectives.", "Week 1"],
-  ["Proposal", "A written scope, milestone plan and fixed-price proposal, so cost and timeline are agreed before work begins.", "Within 2 business days"],
-  ["Design", "Wireframes and a clickable prototype reviewed with your team before development starts.", "1–3 weeks"],
-  ["Development", "Fortnightly releases to a staging environment, with a review at the end of each sprint.", "2-week sprints"],
-  ["Testing and launch", "Functional and security testing, user acceptance testing, data migration, training and go-live.", "1–2 weeks"],
-  ["Support", "Thirty days of post-launch support, followed by an optional maintenance contract.", "Ongoing"],
-];
-
-export const ENGAGEMENT = [
-  ["Fixed price", "Suited to projects with a defined scope. One agreed price, with payments linked to milestones.", ["Written scope and acceptance criteria", "Milestone-based payments", "Changes estimated and approved before work"]],
-  ["Dedicated team", "Suited to products under continuous development. A team assigned to your product on a monthly fee.", ["Developers, designer and QA as required", "Priorities set by you each sprint", "Team size adjustable monthly"]],
-  ["Time and materials", "Suited to discovery, research or evolving scope. Billing for hours used, with weekly reporting.", ["Hourly or daily rates", "Weekly timesheets and reviews", "Monthly budget cap"]],
-];
+// The delivery process and engagement models live in their own small file, because the home page
+// (loaded on every first visit) needs them without the full service page data.
+export { PROCESS, ENGAGEMENT } from "./process.js";

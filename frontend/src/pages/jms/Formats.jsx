@@ -97,7 +97,7 @@ const FORMATS = {
     kind: "oldGold",
     name: "Old gold purchase voucher format",
     title: "Old Gold Purchase Bill Format: Free Voucher, PDF, Excel | Infovion",
-    description: "Free old gold purchase voucher for jewellers: seller and ID, gross and less weight, tested touch, fine gold, 24K rate, deduction, amount paid and the seller's declaration.",
+    description: "Free old gold purchase voucher for jewellers: seller and ID, gross and less weight, touch, fine gold, 24K rate, deduction, amount paid and seller's declaration.",
     h1: "Old gold purchase voucher format",
     sub: "For buying old gold from a customer: the seller and their ID, each piece's gross weight, stones and dirt deducted, the tested touch and fine weight, the 24K rate, your deduction, the amount paid in words, and the seller's declaration that the gold is theirs.",
     answerQ: "How is old gold valued when a jeweller buys it?",

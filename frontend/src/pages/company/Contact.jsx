@@ -41,7 +41,7 @@ export default function Contact() {
     <>
       <Helmet>
         <title>Contact Infovion Technologies | Software Company in India</title>
-        <meta name="description" content={`Contact Infovion Technologies, serving clients across India and abroad, about custom software, websites, mobile apps or ERP, or to see Infovion School ERP or JMS. Call ${COMPANY.phone}.`} />
+        <meta name="description" content={`Contact Infovion Technologies about custom software, websites, mobile apps or ERP, or a demo of School ERP or JMS. Call ${COMPANY.phone}, 9 am to 10 pm IST.`} />
         <link rel="canonical" href={`${SITE}/contact`} />
         <meta property="og:title" content="Contact Infovion Technologies" />
         <meta property="og:description" content="Discuss a software project or arrange a product demonstration." />

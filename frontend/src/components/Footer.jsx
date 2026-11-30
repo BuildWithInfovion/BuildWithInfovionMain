@@ -2,7 +2,7 @@ import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowUpRight, Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from "lucide-react";
 import PreferredSourceBadge from "./PreferredSourceBadge";
-import { AUDIENCE_PAGES, HEALTHCARE, OFFSHORE, SECTORS, SERVICES, STACK_PAGES } from "../Data/services";
+import { HEALTHCARE_LINKS, OFFSHORE_LINKS, SECTOR_LINKS, SERVICE_LINKS as SERVICES, STACK_AUDIENCE_LINKS } from "../Data/siteIndex";
 import { COMPANY, fullAddress, jmsTrial } from "../Data/company";
 import { SHOWCASE, showcasePath } from "../Data/showcase";
 import { productOf } from "../lib/sections";
@@ -44,6 +44,7 @@ const PRODUCT_LINKS = [
 
 const COMPANY_LINKS = [
   ["/about", "About us"],
+  ["/why-infovion", "Why Infovion"],
   ["/how-we-work", "How we work"],
   ["/case-studies", "Our work"],
   ["/free-tools", "Free tools"],
@@ -180,7 +181,7 @@ export default function Footer() {
           <p className="text-slate-400">
             <Link to="/industries" className="font-semibold text-slate-200 hover:text-white">Industries</Link>
             <span className="text-slate-500">: </span>
-            {[...SECTORS.map((s) => [s.path, s.nav]), ...HEALTHCARE.filter((s) => ["wcag-accessibility-audit", "dpdp-compliance", "hospital-management-system-development"].includes(s.slug)).map((s) => [s.path, s.nav]), ["/cyvion/banks-financial-services", "Banks and finance"]].map(([to, t], i) => (
+            {[...SECTOR_LINKS, ...HEALTHCARE_LINKS.filter(([slug]) => ["wcag-accessibility-audit", "dpdp-compliance", "hospital-management-system-development"].includes(slug)).map(([, path, nav]) => [path, nav]), ["/cyvion/banks-financial-services", "Banks and finance"]].map(([to, t], i) => (
               <React.Fragment key={to}>{i > 0 && <span className="text-slate-600"> · </span>}<Link to={to} className="text-slate-400 hover:text-white">{t}</Link></React.Fragment>
             ))}
           </p>
@@ -190,8 +191,8 @@ export default function Footer() {
           <p className="text-slate-400">
             <Link to="/services" className="font-semibold text-slate-200 hover:text-white">Technologies and partners</Link>
             <span className="text-slate-500">: </span>
-            {[...STACK_PAGES, ...AUDIENCE_PAGES].map((s, i) => (
-              <React.Fragment key={s.path}>{i > 0 && <span className="text-slate-600"> · </span>}<Link to={s.path} className="text-slate-400 hover:text-white">{s.nav}</Link></React.Fragment>
+            {STACK_AUDIENCE_LINKS.map(([path, nav], i) => (
+              <React.Fragment key={path}>{i > 0 && <span className="text-slate-600"> · </span>}<Link to={path} className="text-slate-400 hover:text-white">{nav}</Link></React.Fragment>
             ))}
           </p>
         </nav>
@@ -200,10 +201,10 @@ export default function Footer() {
           <p className="text-slate-400">
             <Link to="/services/offshore-software-development-india" className="font-semibold text-slate-200 hover:text-white">Outsourcing software development to India</Link>
             <span className="text-slate-400"> for clients in </span>
-            {OFFSHORE.map((s, i) => (
-              <React.Fragment key={s.slug}>
+            {OFFSHORE_LINKS.map(([slug, path, nav], i) => (
+              <React.Fragment key={slug}>
                 {i > 0 && <span className="text-slate-600"> · </span>}
-                <Link to={s.path} className="text-slate-400 hover:text-white">{s.nav}</Link>
+                <Link to={path} className="text-slate-400 hover:text-white">{nav}</Link>
               </React.Fragment>
             ))}
             <span className="text-slate-400"> · </span>

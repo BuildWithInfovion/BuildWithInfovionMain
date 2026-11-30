@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion as Motion } from "framer-motion";
 import { HeartPulse, ArrowRight, ChevronDown, FileSignature, Gem, GraduationCap, Landmark, Layers, Phone, ShieldCheck } from "lucide-react";
-import { SERVICES } from "../Data/services";
+import { SERVICE_LINKS as SERVICES } from "../Data/siteIndex";
 import { COMPANY, PRODUCTS, jmsTrial } from "../Data/company";
 import { productOf } from "../lib/sections";
 import { Icon } from "./site/Ui";
@@ -18,6 +18,7 @@ const LIGHT_PAGES = ["/privacy-policy", "/terms-of-service"];
 
 const COMPANY_LINKS = [
   ["/about", "About us", "Who we are and how we work"],
+  ["/why-infovion", "Why Infovion", "How we compare, and the proof"],
   ["/how-we-work", "How we work", "Process, engagement models, guarantees"],
   ["/case-studies", "Our work", "Case studies and solution blueprints"],
   ["/free-tools", "Free tools", "Cost calculators, formats, certificates"],

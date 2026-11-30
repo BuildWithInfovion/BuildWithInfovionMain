@@ -7,7 +7,7 @@ import { motion as Motion, useReducedMotion, useScroll, useTransform } from "fra
 const TEXT = "Most software asks a business to change the way it works. We do it the other way round. We spend time with the people who will use it, then build exactly that: web and mobile apps, ERP, AI agents and automation, at a price fixed before we start, with the code in your name.";
 
 function Word({ children, progress, range }) {
-  const opacity = useTransform(progress, range, [0.14, 1]);
+  const opacity = useTransform(progress, range, [0.36, 1]);
   const y = useTransform(progress, range, [6, 0]);
   return <Motion.span style={{ opacity, y }} className="inline-block">{children}&nbsp;</Motion.span>;
 }

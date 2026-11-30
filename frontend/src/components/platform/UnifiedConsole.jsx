@@ -159,7 +159,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
   const approved = p >= v.gate + 2;
 
   return (
-    <figure className="uc relative" style={{ "--uc": v.hue }}>
+    <figure className="uc relative" style={{ "--uc": v.hue }} data-live={live ? "" : undefined}>
       {keys.length > 1 && (
         <div role="tablist" aria-label="Choose an industry" className="mb-4 flex flex-wrap gap-2">
           {keys.map((k) => (
@@ -177,7 +177,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
         <div className="flex items-center gap-3 border-b border-white/[0.07] bg-[#0d1119] px-4 py-2.5">
           <span className="flex gap-1.5"><i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" /></span>
           <span className="mx-auto max-w-[60%] truncate rounded-md bg-white/[0.05] px-3 py-1 font-mono text-[11px] text-slate-400">{v.url}</span>
-          <span className="hidden font-mono text-[10px] uppercase tracking-wider text-slate-500 sm:block">Sample data</span>
+          <span className="hidden font-mono text-[10px] uppercase tracking-wider text-slate-400 sm:block">Sample data</span>
         </div>
 
         <div className="grid min-h-[30rem] lg:grid-cols-[13rem_1fr_19rem]">
@@ -191,12 +191,12 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
               {v.nav.map(([n, c], i) => (
                 <li key={n} className={`flex items-center justify-between rounded-md px-2.5 py-1.5 text-[12.5px] ${i === v.active ? "bg-white/[0.07] text-white" : "text-slate-400"}`}>
                   <span className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-sm" style={{ background: i === v.active ? v.hue : "rgba(255,255,255,.18)" }} />{n}</span>
-                  {c != null && <span className="font-mono text-[10.5px] text-slate-500">{c}</span>}
+                  {c != null && <span className="font-mono text-[10.5px] text-slate-400">{c}</span>}
                 </li>
               ))}
             </ul>
             <div className="mt-6 rounded-lg border border-white/[0.06] p-2.5">
-              <p className="text-[10.5px] uppercase tracking-wider text-slate-500">Connected</p>
+              <p className="text-[10.5px] uppercase tracking-wider text-slate-400">Connected</p>
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {[...new Set(v.feed.map(([t]) => t))].map((t) => (
                   <span key={t} className="flex items-center gap-1 rounded bg-white/[0.04] px-1.5 py-0.5 text-[10.5px] text-slate-300"><i className="uc-sync h-1.5 w-1.5 rounded-full" style={{ background: v.hue }} />{t}</span>
@@ -207,7 +207,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
 
           {/* record */}
           <section className="min-w-0 p-4 sm:p-6">
-            <p className="text-[11px] uppercase tracking-wider text-slate-500">{v.recordKind}</p>
+            <p className="text-[11px] uppercase tracking-wider text-slate-400">{v.recordKind}</p>
             <div className="mt-1 flex flex-wrap items-center gap-3">
               <h4 className="font-display text-lg font-semibold text-white sm:text-xl">{v.record}</h4>
               <span className="rounded-full px-2 py-0.5 text-[11px] font-medium text-[#0a0d14]" style={{ background: v.hue }}>{done >= v.steps.length ? "Complete" : "In progress"}</span>
@@ -221,7 +221,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
                     <span className="block h-1 overflow-hidden rounded-full bg-white/[0.08]">
                       <span className="block h-full rounded-full transition-[width] duration-700 ease-out" style={{ width: state === "done" ? "100%" : state === "now" ? "45%" : "0%", background: v.hue }} />
                     </span>
-                    <span className={`mt-2 hidden truncate text-[11.5px] sm:block ${state === "next" ? "text-slate-500" : "text-slate-200"}`}>{s}</span>
+                    <span className={`mt-2 hidden truncate text-[11.5px] sm:block ${state === "next" ? "text-slate-400" : "text-slate-200"}`}>{s}</span>
                   </li>
                 );
               })}
@@ -240,13 +240,13 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
             <div className="mt-6">
               <div className="flex items-center justify-between">
                 <p className="text-[12px] font-medium text-slate-300">Work queue</p>
-                <p className="font-mono text-[10.5px] text-slate-500">one list, every tool</p>
+                <p className="font-mono text-[10.5px] text-slate-400">one list, every tool</p>
               </div>
               <table className="mt-2 w-full text-left text-[12px]">
                 <tbody>
                   {v.queue.map(([w, who, due, owner, st]) => (
                     <tr key={w} className="border-t border-white/[0.06]">
-                      <td className="py-2.5 pr-2 text-slate-200"><span className="block truncate">{w}</span><span className="block truncate text-[11px] text-slate-500">{who}</span></td>
+                      <td className="py-2.5 pr-2 text-slate-200"><span className="block truncate">{w}</span><span className="block truncate text-[11px] text-slate-400">{who}</span></td>
                       <td className="hidden py-2.5 pr-2 font-mono text-[11px] text-slate-400 sm:table-cell">{due}</td>
                       <td className="py-2.5 pr-2"><span className={`rounded px-1.5 py-0.5 text-[10.5px] ${owner === "AI agent" ? "text-[#0a0d14]" : "bg-white/[0.06] text-slate-300"}`} style={owner === "AI agent" ? { background: v.hue } : undefined}>{owner}</span></td>
                       <td className="py-2.5 text-right text-[11px] text-slate-400">{st}</td>
@@ -261,7 +261,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
           <section className="border-t border-white/[0.06] bg-[#0a0d13] p-4 lg:border-l lg:border-t-0">
             <div className="flex items-center justify-between">
               <p className="flex items-center gap-2 text-[12px] font-medium text-white"><i className="uc-sync h-2 w-2 rounded-full" style={{ background: v.hue }} />AI orchestration</p>
-              <p className="font-mono text-[10.5px] text-slate-500">rules · agents · approvals</p>
+              <p className="font-mono text-[10.5px] text-slate-400">rules · agents · approvals</p>
             </div>
             <ol className="mt-4 space-y-2.5">
               {v.feed.map(([tool, text], i) => {
@@ -272,7 +272,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
                     <div className="flex items-start gap-2.5">
                       <Mono name={tool} hue={v.hue} />
                       <div className="min-w-0 flex-1">
-                        <p className="flex items-center justify-between gap-2 text-[10.5px] text-slate-500"><span>{tool}</span><span className="font-mono">{gate && !approved ? "waiting" : "done"}</span></p>
+                        <p className="flex items-center justify-between gap-2 text-[10.5px] text-slate-400"><span>{tool}</span><span className="font-mono">{gate && !approved ? "waiting" : "done"}</span></p>
                         <p className="mt-0.5 text-[11.5px] leading-snug text-slate-200">{text}</p>
                         {gate && (
                           approved
@@ -289,7 +289,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
         </div>
 
         {/* data layer */}
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/[0.07] bg-[#0d1119] px-4 py-2.5 font-mono text-[10.5px] text-slate-500">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/[0.07] bg-[#0d1119] px-4 py-2.5 font-mono text-[10.5px] text-slate-400">
           <span className="text-slate-300">One database</span>
           <span>every client, task and document in one place</span>
           <span className="ml-auto hidden sm:inline">audit log on · role-based access · your cloud</span>

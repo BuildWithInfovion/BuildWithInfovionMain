@@ -14,7 +14,8 @@ import Bento from "../../components/home/Bento";
 import WorkRail from "../../components/home/WorkRail";
 import Reach from "../../components/home/Reach";
 import ToolSprawl from "../../components/platform/ToolSprawl";
-import { SERVICES, PROCESS, ENGAGEMENT } from "../../Data/services";
+import { SERVICE_LINKS as SERVICES } from "../../Data/siteIndex";
+import { PROCESS, ENGAGEMENT } from "../../Data/process";
 import { TECH } from "../../Data/company";
 import { ORG_ID } from "../../lib/seo";
 
@@ -71,7 +72,7 @@ const HOME_PAGE_SCHEMA = {
   "@id": "https://www.infovion.in/#webpage",
   url: "https://www.infovion.in/",
   name: "Infovion Technologies: software development company in India",
-  description: "Infovion Technologies builds custom software, mobile apps, ERP, SaaS, AI agents and automation for businesses across India and abroad, at a fixed price agreed upfront.",
+  description: "Infovion Technologies builds custom software, mobile apps, ERP, SaaS and AI automation for businesses in India and abroad, at a fixed price agreed upfront.",
   isPartOf: { "@id": "https://www.infovion.in/#website" },
   about: { "@id": ORG_ID },
   inLanguage: "en-IN",
@@ -278,6 +279,7 @@ function Commitments() {
           </div>
         ))}
       </dl>
+      <Link to="/why-infovion" className="mt-8 inline-block text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">How we compare with freelancers, agencies and large IT firms</Link>
     </Section>
   );
 }
@@ -360,7 +362,7 @@ export default function Home() {
     <>
       <Helmet>
         <title>Infovion Technologies: Software Development Company in India</title>
-        <meta name="description" content="Infovion Technologies builds custom software, mobile apps, ERP, SaaS, AI agents and automation for businesses across India and abroad, at a fixed price agreed upfront." />
+        <meta name="description" content="Infovion Technologies builds custom software, mobile apps, ERP, SaaS and AI automation for businesses in India and abroad, at a fixed price agreed upfront." />
         <link rel="canonical" href="https://www.infovion.in/" />
         <meta property="og:title" content="Infovion Technologies | Software Development Company in India" />
         <meta property="og:description" content="Custom software, web and mobile applications, ERP, SaaS, AI agents and automation for businesses, institutions and government across India and abroad." />

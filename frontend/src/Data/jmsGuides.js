@@ -25,7 +25,7 @@ export const JMS_GUIDES = {
   // ── GST ──────────────────────────────────────────────────────────────────
   "gst-on-gold-jewellery": {
     title: "GST on Gold Jewellery 2026: Is Making Charge Taxed? Examples",
-    description: "How the 3% GST on gold jewellery is split into CGST and SGST, why making charges are taxed with the metal, the rates for job work and diamonds, and three worked bills you can check yours against.",
+    description: "How 3% GST on gold jewellery splits into CGST and SGST, why making charges are taxed with the metal, job work and diamond rates, and three worked bills.",
     trail: "GST on gold jewellery",
     kicker: "Guide for jewellers · GST",
     h1: "GST on gold jewellery",
@@ -138,7 +138,7 @@ export const JMS_GUIDES = {
 
   "gst-on-old-gold": {
     title: "GST on Old Gold Exchange & Purchase (2026): Bill Examples",
-    description: "What GST applies when a customer exchanges old gold for new jewellery, when a jeweller buys old gold outright, and when used jewellery is resold. Worked bills, the margin scheme and the cash limits.",
+    description: "GST when a customer exchanges old gold, when a jeweller buys old gold outright, and when used jewellery is resold: worked bills, margin scheme and cash limits.",
     trail: "GST on old gold",
     kicker: "Guide for jewellers · GST",
     h1: "GST on old gold",
@@ -173,7 +173,7 @@ export const JMS_GUIDES = {
   // ── UAE ──────────────────────────────────────────────────────────────────
   "uae-vat-on-gold": {
     title: "Is There VAT on Gold in Dubai? 24K, Jewellery, Tourist Refund",
-    description: "When VAT is charged on gold in Dubai and the UAE: jewellery and making charges, 24K bars and coins, how tourists claim the refund at the airport, and the reverse charge between dealers since 2025.",
+    description: "When VAT applies to gold in Dubai and the UAE: jewellery and making charges, 24K bars and coins, tourist refunds at the airport and the dealer reverse charge.",
     trail: "UAE VAT on gold",
     kicker: "Guide for UAE jewellers · VAT",
     h1: "UAE VAT on gold and jewellery",

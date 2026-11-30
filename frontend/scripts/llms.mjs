@@ -152,7 +152,7 @@ ${blueprints}
 
 ## Main pages
 
-- [Home](${D}/) · [Services](${D}/services) · [Industries](${D}/industries) · [Work: case studies and blueprints](${D}/case-studies) · [Free tools](${D}/free-tools) · [Products](${D}/products) · [Government](${D}/government) · [How we work](${D}/how-we-work) · [Company profile](${D}/company-profile) · [About](${D}/about) · [Contact](${D}/contact)
+- [Home](${D}/) · [Services](${D}/services) · [Industries](${D}/industries) · [Work: case studies and blueprints](${D}/case-studies) · [Free tools](${D}/free-tools) · [Products](${D}/products) · [Government](${D}/government) · [How we work](${D}/how-we-work) · [Company profile](${D}/company-profile) · [About](${D}/about) · [Why Infovion: how it compares with freelancers, agencies and large IT firms](${D}/why-infovion) · [Contact](${D}/contact)
 `;
 
 const text = (html) => html

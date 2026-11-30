@@ -568,7 +568,7 @@ export const companyPosts = [
     slug: "girvi-register-guide-for-jewellers",
     seoTitle: "Girvi Register: Format, Interest Calculation and Rules",
     title: "Girvi (Gold Loan) Register: Format, Interest Calculation and Rules for Jewellers",
-    excerpt: "What a girvi register and receipt must record, how to work out girvi interest by month or by day with examples, overdue pledges, release, and state money-lending law.",
+    excerpt: "What a girvi register and receipt must record, how to work out girvi interest by month or by day, overdue pledges, release, and state money-lending law.",
     category: "jewellery",
     author: "Infovion Team",
     date: "2026-10-17",

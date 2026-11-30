@@ -11,7 +11,7 @@ import WhatsAppButton from "./components/WhatsAppButton";
 import { beacon, captureFirstTouch, track, watchActions } from "./lib/analytics";
 import { breadcrumbSchema, organizationNode } from "./lib/seo";
 import { SITE } from "./Data/company";
-import { ALL_SERVICES } from "./Data/services";
+import { TOP_LEVEL_ROUTES } from "./Data/siteIndex";
 import { productOf } from "./lib/sections";
 
 // Company
@@ -24,6 +24,7 @@ const Products = lazy(() => import("./pages/company/CaseStudies").then((m) => ({
 const Solution = lazy(() => import("./pages/company/Solutions"));
 const Cyvion = lazy(() => import("./pages/cyvion/Cyvion"));
 const PlatformPage = lazy(() => import("./pages/company/PlatformPage"));
+const WhyInfovion = lazy(() => import("./pages/company/WhyInfovion"));
 // Free planning calculators for software buyers
 const AppCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.AppCostCalculatorPage })));
 const SoftwareCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.SoftwareCostCalculatorPage })));
@@ -75,7 +76,7 @@ const FormatPage = lazy(() => import("./pages/jms/Formats").then((m) => ({ defau
 const JmsGuide = lazy(() => import("./pages/jms/Jms").then((m) => ({ default: m.GuidePage })));
 const JMS_FORMATS = ["jewellery-bill-format", "jewellery-estimate-format", "girvi-receipt-format", "old-gold-purchase-voucher-format", "karigar-issue-slip-format", "uae-jewellery-tax-invoice-format"];
 // Healthcare and country pages: service pages at top-level URLs (Data/healthcare.js, Data/offshore.js)
-const TOP_LEVEL_SERVICES = ALL_SERVICES.filter((s) => s.path).map((s) => [s.path, s.slug]);
+const TOP_LEVEL_SERVICES = TOP_LEVEL_ROUTES;
 const JMS_GUIDES = ["gst-on-gold-jewellery", "hsn-code-for-jewellery", "gst-on-old-gold", "uae-vat-on-gold", "jewellery-software-comparison", "tally-for-jewellers", "vyapar-vs-infovion-jms", "marg-vs-infovion-jms"];
 // Content & legal
 const Blog = lazy(() => import("./pages/Blog"));
@@ -258,6 +259,7 @@ export function AppRoutes() {
             <Route path="/how-we-work" element={<HowWeWork />} />
             <Route path="/company-profile" element={<CompanyProfile />} />
             <Route path="/about" element={<About />} />
+            <Route path="/why-infovion" element={<WhyInfovion />} />
             <Route path="/contact" element={<Contact />} />
 
             <Route path="/school-management-software" element={<SchoolHome />} />

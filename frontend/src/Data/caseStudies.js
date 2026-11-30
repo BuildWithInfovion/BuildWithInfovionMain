@@ -74,7 +74,7 @@ export const CASE_STUDIES = [
     services: ["SaaS product development", "AI automation", "Application security", "Cloud and DevOps"],
     stack: ["Python", "FastAPI", "Next.js", "PostgreSQL with row-level security", "Redis", "Sigma rules", "OCSF-style normalisation", "Claude API", "SAML 2.0", "MCP server"],
     image: ["/product/cyvion/overview.webp", "/product/cyvion/overview-900.webp", "Cyvion console overview with cases awaiting a decision and the funnel from events to alerts"],
-    summary: "How we designed and built Cyvion: alert triage on top of an existing SIEM and EDR, exposure management with proof, endpoint agents and audit evidence, for enterprise security teams and banks.",
+    summary: "How we designed and built Cyvion: alert triage on an existing SIEM and EDR, exposure management with proof, endpoint agents and audit evidence for banks.",
     facts: [["42", "detection rules in Sigma format"], ["110", "end-to-end tests, on SQLite and PostgreSQL"], ["2", "endpoint agents: Windows and Linux"], ["0", "response actions taken without a person's approval"]],
     challenge: [
       "Security teams buy detection tools that raise far more alerts than first-line analysts can open, so alerts are sampled, nights go unwatched, and incident reports are written from memory against regulators' deadlines such as CERT-In's six hours. Exposure scanners add thousands of findings with no proof of which ones matter.",

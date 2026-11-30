@@ -217,7 +217,7 @@ export const CYVION_PAGES = [
     path: "/cyvion/banks-financial-services",
     nav: "Banks and finance",
     title: "SOC Automation for Banks and NBFCs: CERT-In, RBI, SEBI | Cyvion",
-    description: "Cyvion for banks, NBFCs, brokers and insurers: every alert triaged with evidence, exposure tracked between audits, six-hour incident reports drafted. Runs on-premise.",
+    description: "Cyvion for banks, NBFCs, brokers and insurers: every alert triaged with evidence, exposure tracked between audits and six-hour incident reports drafted.",
     h1: "SOC automation for banks, NBFCs and financial services",
     intro: "A regulated institution has to watch its systems around the clock, report an incident within hours and show an auditor why each decision was made. Cyvion does the first-line work at any hour and keeps the record.",
     img: ["/product/cyvion/case.webp", "/product/cyvion/case-900.webp", "A Cyvion case with the evidence chain, verdict, proposed response actions and a CERT-In report button"],

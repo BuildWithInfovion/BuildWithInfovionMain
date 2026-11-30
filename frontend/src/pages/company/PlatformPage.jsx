@@ -19,9 +19,8 @@ function Rows({ items }) {
   return (
     <dl className="mt-10 border-t border-white/10">
       {items.map(([t, b], i) => (
-        <div key={t} className="grid gap-2 border-b border-white/10 py-6 sm:grid-cols-[3rem_15rem_1fr] sm:gap-6">
-          <span className="font-mono text-sm text-slate-500">{String(i + 1).padStart(2, "0")}</span>
-          <dt className="font-display text-[17px] font-semibold text-white">{t}</dt>
+        <div key={t} className="grid gap-2 border-b border-white/10 py-6 sm:grid-cols-[18rem_1fr] sm:gap-6">
+          <dt className="font-display text-[17px] font-semibold text-white"><span className="mr-4 inline-block w-6 font-mono text-sm font-normal text-slate-400">{String(i + 1).padStart(2, "0")}</span>{t}</dt>
           <dd className="text-[15px] leading-relaxed text-slate-300">{b}</dd>
         </div>
       ))}
@@ -104,7 +103,7 @@ export default function PlatformPage({ slug }) {
         <ol className="mt-10 space-y-2">
           {PLATFORM_LAYERS.map(([t, b], i) => (
             <li key={t} className="grid gap-3 rounded-xl border border-white/[0.08] bg-white/[0.02] p-5 sm:grid-cols-[16rem_1fr] sm:gap-8 sm:p-6" style={{ borderLeft: `2px solid ${LAYER_HUE[i]}` }}>
-              <h3 className="font-display text-[17px] font-semibold text-white"><span className="mr-3 font-mono text-xs text-slate-500">L{i + 1}</span>{t}</h3>
+              <h3 className="font-display text-[17px] font-semibold text-white"><span className="mr-3 font-mono text-xs text-slate-400">L{i + 1}</span>{t}</h3>
               <p className="text-[15px] leading-relaxed text-slate-300">{b}</p>
             </li>
           ))}
@@ -157,7 +156,7 @@ export default function PlatformPage({ slug }) {
         <ol className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 md:grid-cols-5">
           {PLATFORM_STAGES.map(([t, when, b], i) => (
             <li key={t} className="bg-cell p-5">
-              <p className="flex items-baseline justify-between gap-2"><span className="font-mono text-xs text-slate-500">{String(i + 1).padStart(2, "0")}</span><span className="font-mono text-[11px] text-teal-300">{when}</span></p>
+              <p className="flex items-baseline justify-between gap-2"><span className="font-mono text-xs text-slate-400">{String(i + 1).padStart(2, "0")}</span><span className="font-mono text-[11px] text-teal-300">{when}</span></p>
               <h3 className="mt-3 font-display font-semibold text-white">{t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-400">{b}</p>
             </li>
@@ -205,7 +204,7 @@ export default function PlatformPage({ slug }) {
           {p.reading.map(([to, t, b]) => (
             <Link key={to} to={to} className="group flex items-start justify-between gap-4 border-b border-white/10 py-5">
               <span><span className="block font-display font-semibold text-white group-hover:text-sky-200">{t}</span><span className="mt-1 block text-sm text-slate-400">{b}</span></span>
-              <ArrowUpRight className="mt-1 h-4 w-4 flex-shrink-0 text-slate-500 group-hover:text-sky-300" aria-hidden="true" />
+              <ArrowUpRight className="mt-1 h-4 w-4 flex-shrink-0 text-slate-400 group-hover:text-sky-300" aria-hidden="true" />
             </Link>
           ))}
         </div>
