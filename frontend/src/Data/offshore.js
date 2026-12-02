@@ -18,7 +18,7 @@ const USD_DRIVERS = ["Skills needed: front end, back end, mobile or DevOps", "Si
 const TIMELINE = "A first call within two business days; a small project starts within a week, a dedicated developer within one to two weeks.";
 
 const COMMON_BUILD = (extra) => [
-  ["Dedicated developers", "A full-time developer or a small team on your product, priced monthly, with priorities you set each sprint."],
+  ["Dedicated developers", "A full-time developer or a complete team on your product, priced monthly, with priorities you set each sprint."],
   ["Fixed-price projects", "Web apps, mobile apps, portals and internal tools, scoped in writing and priced before work starts."],
   ["Maintenance and takeover", "Bug fixes, updates, backups and small changes for software built by you, another vendor or with AI tools."],
   ["White-label development", "Development under your agency's name, with an NDA and no contact with your clients unless you want it."],
@@ -28,7 +28,7 @@ const COMMON_BUILD = (extra) => [
 
 const COMMON_START = ["Send a short brief, or access to your existing code", "A video call at a time that suits your time zone", "A written scope and fixed price, or a monthly plan, within two business days", "A small paid first milestone, so you can judge the work before committing more"];
 
-const SMALL_TEAM = "We are a small MSME team in Pune, not a 500-person outsourcing firm: you talk directly to the people writing your code, decisions are quick, and the budget suits startups and small and mid-size businesses. If you need dozens of developers at once, 24-hour staffing or certifications such as ISO 27001 or SOC 2, which we do not hold, a large IT services firm is the better choice.";
+const WHO_WE_SERVE = "We work with startups, growing businesses and established companies with 200 or more employees, as well as agencies. You deal directly with the senior people who design and build your software, decisions are quick, and the team scales with the project: from one dedicated developer to a full product team covering design, development, testing, DevOps and AI.";
 
 const READING = [["/blog/how-to-outsource-software-development-to-india", "Guide: how to outsource to India in 2026", "Costs, contracts, data protection and red flags."], [HUB, "Outsourcing to India: the full guide", "Prices, contracts, IP and how to start."], ["/services/on-demand-software-development", "On-demand developers", "By the task, hour or month."], ["/services/software-maintenance-support", "Software maintenance and AMC", "Fixes, updates and takeovers."], ["/services/vibe-coding-help", "Help with AI-built apps", "Review, security and launch."]];
 
@@ -69,7 +69,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with the US", null, [IST_HOURS, "East Coast: we are 9½ hours ahead in summer (EDT) and 10½ in winter (EST); our day overlaps yours from 9 am to about 12:30 pm EDT / 11:30 am EST", "Central: overlap from 8 am to about 11:30 am CDT", "West Coast: 12½ to 13½ hours apart; work happens while you sleep, with a written update in your morning and calls around 8 am PT or in your evening", "A daily standup in your morning is the usual rhythm"]],
       ["Contracts, data and payment", null, ["Mutual NDA before you share anything", "Your US-form agreement or ours; IP assigned to your company on payment", "Code in your GitHub or GitLab, hosting in your AWS, Vercel or other accounts", "Invoices in USD by international wire transfer; no Indian GST on exported services", "There is no single federal US privacy law: tell us which state laws (such as California's CCPA) or sector rules (such as HIPAA for health data) apply, and we work to your security requirements and sign the agreements your compliance team needs"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     deliverables: ["Written scope and price in USD", "Mutual NDA and IP assignment", "Code in your repository from day one", "Daily written update in your morning", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
@@ -106,7 +106,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with the UK", null, [IST_HOURS, "India is 4½ hours ahead of the UK in summer (BST) and 5½ in winter (GMT)", "Our day covers the UK working day: 4:30 am to 5:30 pm BST, or 3:30 am to 4:30 pm GMT", "Calls at any normal UK office time; replies the same working day", "Morning stand-ups at 9 or 10 am UK time are easy"]],
       ["UK GDPR and sending data to India", null, ["The UK GDPR and the Data Protection Act 2018 apply to your customers' personal data", "India has no UK approval for transfers (the Data (Use and Access) Act 2025 replaced adequacy decisions with transfer regulations from February 2026), so transfers need appropriate safeguards", "We sign the ICO's International Data Transfer Agreement (IDTA) or the UK Addendum to the EU clauses, plus a data processing agreement", "Where we do not need personal data, we work on anonymised or test data only"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     sources: [["UK Data (Use and Access) Act 2025, Schedule 7 (transfers)", "https://www.legislation.gov.uk/ukpga/2025/18/schedule/7"]],
@@ -182,7 +182,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with Saudi Arabia", null, [IST_HOURS, "India is 2½ hours ahead of Saudi Arabia all year", "Our day runs 6:30 am to 7:30 pm Saudi time: the whole working day overlaps", "Calls on Sundays, a Saudi working day, are fine"]],
       ["Saudi data protection", null, ["The Personal Data Protection Law (PDPL), administered by SDAIA, has been fully enforceable since 14 September 2024", "Sending personal data outside the Kingdom is governed by SDAIA's transfer regulation, which can require safeguards and a risk assessment", "Hosting and databases can stay in Saudi cloud regions under your accounts while we develop from India", "Where personal data is not needed, we work on test data only"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     sources: [["Clyde & Co: Saudi PDPL becomes enforceable (September 2024)", "https://www.clydeco.com/en/insights/2024/09/saudi-arabia-s-personal-data-protection-law-become"], ["ZATCA: e-invoicing", "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx"]],
@@ -219,7 +219,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with Australia", null, [IST_HOURS, "Sydney and Melbourne are 4½ hours ahead of India (AEST) or 5½ (AEDT, in summer)", "Our day overlaps theirs from about 1:30 pm (AEST) or 2:30 pm (AEDT) to the end of the working day", "Perth is 2½ hours ahead: overlap from 11:30 am", "New Zealand is 6½ to 7½ hours ahead: overlap in the late afternoon", "Brief us after lunch; work continues in your evening"]],
       ["Privacy and contracts", null, ["The Privacy Act 1988 and Australian Privacy Principle 8 apply when personal information is disclosed overseas", "We sign a data processing agreement and work on test data where personal data is not needed", "Hosting can stay in Australian cloud regions under your accounts", "Mutual NDA, and IP assigned to your company on payment"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     deliverables: ["Written scope and price", "Mutual NDA and IP assignment", "Code in your repository from day one", "Afternoon calls in your time zone", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
@@ -254,7 +254,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with Singapore", null, [IST_HOURS, "Singapore (SGT, UTC+8) is 2½ hours ahead of India all year; neither country changes its clocks", "Our day runs from 11:30 am to 12:30 am Singapore time, so calls fit from late morning through the afternoon", "Malaysia is on the same time as Singapore", "A daily standup at 11:30 am or 2 pm SGT is the usual rhythm"]],
       ["Data protection and contracts", null, ["The Personal Data Protection Act 2012 requires that personal data sent overseas keeps a comparable standard of protection; we sign contractual clauses for the transfer (the PDPC recognises the ASEAN Model Contractual Clauses) and a data processing agreement", "Hosting can stay in AWS, Azure or Google Cloud regions in Singapore, under your accounts", "We work on test data wherever personal data is not needed", "Mutual NDA, and IP assigned to your company on payment"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     deliverables: ["Written scope and price in USD", "Mutual NDA and IP assignment", "Code in your repository from day one", "Calls inside your working day", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
@@ -292,7 +292,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with Canada", null, [IST_HOURS, "Toronto, Ottawa and Montreal: India is 9½ hours ahead in summer and 10½ in winter; our day overlaps yours until about 12:30 pm EDT / 11:30 am EST", "Vancouver: 12½ to 13½ hours apart; work moves overnight with a written update in your morning", "A daily standup in your morning is the usual rhythm"]],
       ["Privacy and contracts", null, ["PIPEDA applies to personal information handled in the course of commercial activity, including when it is processed outside Canada", "Quebec's Law 25 adds a privacy impact assessment before personal information leaves Quebec", "We sign a data processing agreement and use test data where personal data is not needed", "Hosting can stay in Canadian cloud regions under your accounts"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     deliverables: ["Written scope and price", "Mutual NDA and IP assignment", "Code in your repository from day one", "Daily written update in your morning", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
@@ -327,7 +327,7 @@ export const OFFSHORE = [
     explain: [
       ["Working hours with Europe", null, [IST_HOURS, "Central Europe (Berlin, Amsterdam, Paris): India is 3½ hours ahead in summer and 4½ in winter; our day runs 5:30 am to 6:30 pm CEST, covering your whole working day", "Ireland and Portugal: 4½ to 5½ hours apart; our day covers yours until 4:30 or 5:30 pm", "Eastern Europe: 2½ to 3½ hours apart"]],
       ["GDPR and sending data to India", null, ["The GDPR applies to your customers' personal data", "India has no EU adequacy decision, so transfers use the European Commission's standard contractual clauses (SCCs), with a transfer impact assessment", "We sign the SCCs and a data processing agreement under Article 28", "Hosting can stay in EU cloud regions under your accounts; we work on test data where personal data is not needed"]],
-      ["Is a small Indian team right for you?", SMALL_TEAM],
+      ["Who we work with", WHO_WE_SERVE],
       ["How to start", null, COMMON_START],
     ],
     sources: [["European Commission: standard contractual clauses", "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en"], ["W3C: WCAG 2.2", "https://www.w3.org/TR/WCAG22/"]],

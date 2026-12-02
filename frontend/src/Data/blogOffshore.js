@@ -20,10 +20,10 @@ export const offshorePosts = [
     featured: true,
     image: "/blog/how-to-outsource-software-development-to-india.webp",
     content: `
-      <p><strong>Short answer:</strong> to outsource software development to India, write down what you need, choose an engagement model (fixed price, dedicated developer or hourly), shortlist two or three firms, check their live work and who will actually code, sign an NDA and a contract that assigns the IP to you, keep the code in your own repository from day one, and start with a small paid milestone. Expect to pay roughly <strong>$12–25 an hour</strong> or <strong>$900–1,800 a month</strong> for a dedicated developer at a small Indian firm like ours.</p>
+      <p><strong>Short answer:</strong> to outsource software development to India, write down what you need, choose an engagement model (fixed price, dedicated developer or hourly), shortlist two or three firms, check their live work and who will actually code, sign an NDA and a contract that assigns the IP to you, keep the code in your own repository from day one, and start with a small paid milestone. Expect to pay roughly <strong>$12–25 an hour</strong> or <strong>$900–1,800 a month</strong> for a dedicated developer at an Indian firm like ours.</p>
 
       <h2>Why India</h2>
-      <p>India has one of the world's largest pools of software engineers. Nasscom's February 2026 review put the Indian technology industry's revenue at about <strong>$315 billion for FY2026</strong>, with exports of about <strong>$246 billion</strong>. For a buyer that means choice at every price point: from large IT services firms to small teams like ours that suit startups, small businesses and agencies.</p>
+      <p>India has one of the world's largest pools of software engineers. Nasscom's February 2026 review put the Indian technology industry's revenue at about <strong>$315 billion for FY2026</strong>, with exports of about <strong>$246 billion</strong>. For a buyer that means choice at every price point: from large IT services firms to focused teams like ours that work with startups, growing businesses, companies with 200 or more employees and agencies.</p>
 
       <h2>Step 1: decide what you are buying</h2>
       <table>
@@ -92,11 +92,11 @@ export const offshorePosts = [
       </ul>
 
       <h2>Where Infovion fits</h2>
-      <p>We are a small MSME team in Pune. That suits startups, small and mid-size businesses and agencies that want to talk directly to the developers. If you need dozens of developers at once, 24-hour staffing or ISO 27001 / SOC 2 certification, a large IT services firm is the better choice. Prices, contracts and country pages: <a href="/services/offshore-software-development-india">outsourcing software development to India</a>. WhatsApp ${WA} from any country.</p>
+      <p>We work with startups, growing businesses, companies with 200 or more employees and agencies that want to talk directly to the people building their software, with a team that scales from one developer to a full product team. Prices, contracts and country pages: <a href="/services/offshore-software-development-india">outsourcing software development to India</a>. WhatsApp ${WA} from any country.</p>
       ${src([["Nasscom review figures, February 2026 (ETV Bharat)", "https://www.etvbharat.com/en/business/india-fy26-tech-revenues-hit-usd-315-billion-enn26022404879"], ["European Commission: standard contractual clauses", "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en"]])}
     `,
     faqs: [
-      ["How much does it cost to outsource software development to India?", "At a small Indian firm like Infovion, about $12–25 an hour, $900–1,800 a month for a dedicated full-time developer, and typically $2,000–8,000 for a web app or MVP at a fixed price."],
+      ["How much does it cost to outsource software development to India?", "At an Indian firm like Infovion, about $12–25 an hour, $900–1,800 a month for a dedicated full-time developer, and typically $2,000–8,000 for a web app or MVP at a fixed price."],
       ["Is it safe to outsource software development to India?", "It is when the basics are in place: an NDA, a contract that assigns the IP to you, code in your own repository from day one, milestone payments and a staging link you can test. Start with a small paid milestone."],
       ["Do I pay Indian GST when I outsource to India?", "No. Software services supplied from India to a client abroad are an export of services and zero-rated, so the invoice carries no Indian GST."],
       ["How do I contact Infovion from outside India?", `WhatsApp ${WA}, call +91 91563 02024, or email contact@infovion.in. The team works 9 am–10 pm India time, seven days a week.`],

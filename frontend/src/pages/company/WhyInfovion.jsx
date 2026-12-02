@@ -16,12 +16,12 @@ const ROWS = [
   ["Price", "Hourly, often open-ended", "Fixed, with agency overheads built in", "High day rates and long contracts", "A written fixed price for each phase; price ranges published on this site"],
   ["Who you talk to", "The developer", "An account manager", "Several layers of managers", "The senior people who design and build it, directly"],
   ["Range of skills", "Usually one", "Websites and design", "Everything", "Web, mobile, ERP, AI process automation, AI agents, unified platforms and security in one team"],
-  ["Continuity", "Depends on one person", "Staff rotate between clients", "Large bench, frequent changes", "The same small team throughout, with documentation another team could take over"],
+  ["Continuity", "Depends on one person", "Staff rotate between clients", "Large bench, frequent changes", "The same core team throughout, scaled up as the project grows, with documentation another team could take over"],
   ["Ownership", "Varies; code may sit on their machine", "Sometimes kept by the agency", "Set by the contract", "Code in your repository from week one; database and cloud accounts in your name"],
   ["How you see progress", "When it is finished", "At milestones", "Status reports", "Working software on a link every two weeks"],
   ["Products of its own", "Rarely", "Rarely", "Many", "Infovion School ERP, Infovion JMS and Cyvion, built and run by the same team"],
   ["Hours", "Varies", "Office hours", "Office hours, by region", "9 am to 10 pm IST, seven days a week"],
-  ["Certifications and scale", "None", "Varies", "ISO 27001, SOC 2, hundreds of staff", "None yet; a small Udyam-registered MSME team. Choose a large firm if you need these"],
+  ["Scale", "One person", "A few teams", "Hundreds of staff", "From one developer to a full product team, for startups and for companies with 200 or more employees"],
 ];
 
 const PROOF = [
@@ -33,15 +33,13 @@ const PROOF = [
 ];
 
 const NOT_US = [
-  "You need dozens of developers on one project at once",
-  "Your buyers require ISO 27001, SOC 2 or a similar certification from the vendor",
   "An off-the-shelf product already does almost everything you need; buying it will be cheaper",
   "You want the lowest hourly rate available, whatever the process around it",
 ];
 
 const FAQ = [
   ["Why choose Infovion Technologies over a freelancer?", "You get a team instead of one person: design, development, AI and security skills together, a written fixed price for each phase, working software every two weeks, documentation, and support after launch. If one person is unavailable, the work continues. The code and accounts are yours from the first week."],
-  ["How does Infovion compare with a large IT company?", "Infovion is a small senior team: you talk directly to the people building your software, decisions are quick and prices suit startups and small and mid-size businesses. Large IT firms suit projects that need dozens of developers at once or vendor certifications such as ISO 27001 or SOC 2, which Infovion does not hold."],
+  ["How does Infovion compare with a large IT company?", "You get a senior team that works directly with you, with the capability to deliver for companies of 200 or more employees, but without the layers, overheads and rotating staff of a large IT firm. Decisions are quick, the team scales with the project, and every phase has a written fixed price."],
   ["Is Infovion Technologies a genuine registered company?", `Yes. Infovion Technologies is a Udyam-registered MSME (${COMPANY.udyam}) headquartered in Pune, India, with the website www.infovion.in. It is a separate business from similarly named firms such as Infysion Technologies and InfoVision Labs.`],
   ["What does Infovion build?", "Custom software, websites and web apps, mobile apps, ERP and CRM, SaaS products, dashboards, AI agents and automation, unified business platforms with an AI orchestration layer, and e-governance systems, for clients across India and abroad. It also makes Infovion School ERP, Infovion JMS and Cyvion."],
   ["Who owns the software Infovion builds?", "The client does. The contract assigns the intellectual property to the client on payment, the code sits in the client's repository from the first week, and the database, domain and cloud accounts are in the client's name."],
@@ -78,7 +76,7 @@ export default function WhyInfovion() {
       <section className="pb-6">
         <div className="mx-auto max-w-6xl px-5 sm:px-6">
           <AnswerBox q="Why choose Infovion Technologies?">
-            Infovion Technologies is a software development company in India where the senior people who design and build your software are the people you talk to. Every phase has a written fixed price, working software arrives every two weeks, and the code, database and cloud accounts are in your name from the first week. Price ranges are published on the site, and the same team builds and runs its own products, Infovion School ERP, Infovion JMS and Cyvion. It is a small Udyam-registered MSME without ISO or SOC 2 certification, which suits startups, small and mid-size businesses and firms abroad better than projects needing dozens of developers.
+            Infovion Technologies is a software development company in India where the senior people who design and build your software are the people you talk to. Every phase has a written fixed price, working software arrives every two weeks, and the code, database and cloud accounts are in your name from the first week. Price ranges are published on the site, and the same team builds and runs its own products, Infovion School ERP, Infovion JMS and Cyvion. It works with startups, growing businesses and companies with 200 or more employees, in India and abroad.
           </AnswerBox>
         </div>
       </section>
