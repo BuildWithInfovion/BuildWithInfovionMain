@@ -509,6 +509,8 @@ export const SERVICES = [
       timeline: "Two to three weeks for a proof of concept; six to ten weeks to a production agent.",
     },
     faqs: [
+      ["Do you build MCP servers for business systems?", "Yes. We build Model Context Protocol (MCP) servers that let AI assistants and agents such as Claude and ChatGPT work with your own systems, including Tally, CRMs, databases and document stores, with least-privilege access, approval for any change and a log of every call. Our blog has a plain-English guide to MCP."],
+      ["What does an AI agent cost per month to run?", "Running costs are mainly AI model usage, which depends on how many conversations or documents the agent handles, plus hosting. For a small business agent this is often a few thousand rupees a month; we estimate it from your volumes before building."],
       ["What is the difference between an AI chatbot and an AI agent?", "A chatbot replies to messages. An AI agent can also act: it looks up information, calls tools such as a CRM, calendar or database, completes steps in a task and decides when to pass to a person. Agents need tighter limits and testing because they can change things."],
       ["How much does it cost to build an AI agent?", "With Infovion, a proof of concept on your own data is typically ₹50,000 to ₹1.5 lakh ($600 to $1,800), and a production agent with tools, guardrails and hand-over ₹2 lakh to ₹8 lakh ($2,500 to $10,000). Model usage is a separate running cost, estimated in advance."],
       ["What is RAG?", "Retrieval-augmented generation. Before answering, the system searches your own content for relevant passages and gives them to the language model, which answers from them and cites the source. It keeps answers tied to your information and makes them checkable."],
@@ -563,6 +565,7 @@ export const SERVICES = [
       timeline: "One to two weeks for API setup and a simple bot, including Meta's verification; four to eight weeks for an integrated AI assistant.",
     },
     faqs: [
+      ["Should we use WhatsApp Business AI or a custom WhatsApp AI agent?", "Meta's Business AI in the WhatsApp Business app suits small businesses answering catalogue questions. A custom agent on the WhatsApp Business API is worth it when answers come from your own systems (orders, stock, bookings, fees), when it must take actions, or when several staff share conversations. Our blog compares the two in detail."],
       ["How much does a WhatsApp chatbot cost in India?", "A menu-based chatbot on the WhatsApp Business Platform typically costs ₹40,000 to ₹1.2 lakh to build, and an AI assistant integrated with your CRM, ERP or booking system ₹1.5 lakh to ₹5 lakh. Meta's per-message charges and any AI model usage are running costs on top."],
       ["Is the WhatsApp Business API free?", "Access to Meta's Cloud API is free, but Meta charges for template messages your business sends, at rates that depend on the message category and the recipient's country. Check Meta's current rate card; we estimate the monthly cost for your volumes before the build."],
       ["Can a WhatsApp chatbot use AI like ChatGPT or Claude?", "Yes. The assistant passes the customer's message to a language model with your business information and replies in natural language, in the customer's own language. It can also call your systems to book, check status or create an order."],
@@ -641,6 +644,7 @@ export const SERVICES = [
       timeline: "One to two weeks for a standard integration.",
     },
     faqs: [
+      ["Can you integrate our billing system with UAE e-invoicing?", "Yes. We connect custom billing systems and ERPs to your appointed Accredited Service Provider for UAE e-invoicing, clean up the invoice data, and add status tracking and rejection handling. Our blog has a guide to the UAE timeline."],
       ["Can Razorpay be integrated so that payments settle to our own account?", "Yes. We integrate your own Razorpay account so funds settle directly to your bank. Our school ERP uses this model, with fees paid by UPI into each school's own account."],
       ["Can our software send WhatsApp messages automatically?", "Yes, through the official WhatsApp Business API with approved message templates, or through click-to-chat links where full automation is not required."],
       ["Can you integrate with Tally?", "Yes. We generate Tally XML for import, including ledgers and vouchers. Infovion JMS, our jewellery software, exports sales, receipts and loans to TallyPrime in this way."],

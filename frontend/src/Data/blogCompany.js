@@ -3,6 +3,546 @@
 
 export const companyPosts = [
   {
+    id: 308,
+    slug: "dpdp-rules-software-compliance-checklist",
+    seoTitle: "DPDP Rules 2025: Software Compliance Checklist Before May 2027",
+    title: "DPDP Rules 2025: What Your Software Must Do Before the May 2027 Deadline",
+    excerpt: "Most DPDP duties start around May 2027. What websites, apps and CRMs must change: consent, notices, security logs, breach reporting and erasure.",
+    category: "compliance",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "9 min read",
+    tags: ["DPDP Rules 2025", "DPDP Act compliance", "DPDP compliance checklist", "DPDP compliance deadline", "Consent management", "Data breach reporting", "Data retention", "Privacy by design", "India data protection"],
+    image: "/blog/dpdp-rules-software-compliance-checklist.webp",
+    faqs: [
+      ["What is the DPDP compliance deadline for businesses?", "The DPDP Rules were notified in November 2025 with a phased start. Most obligations for businesses (Data Fiduciaries), including notices, consent, security safeguards, breach reporting and erasure, apply 18 months after notification, around May 2027. Consent manager rules apply after 12 months. Reports in 2026 said the government was discussing shortening the window, so check MeitY's current notification."],
+      ["Does the DPDP Act apply to small businesses?", "Yes. The Act applies to any business that processes digital personal data of people in India, whatever its size. Extra duties apply to Significant Data Fiduciaries and to large platforms, but every business needs valid consent or another lawful basis, reasonable security safeguards, breach reporting and a way for people to exercise their rights."],
+      ["What must a website or app change for DPDP compliance?", "Show a clear notice of what personal data is collected and why, collect consent separately for each purpose with an equally easy way to withdraw it, protect data with encryption, access control and logs, report breaches, erase data when its purpose is over, and give users a way to access, correct and erase their data and to raise grievances."],
+      ["How quickly must a data breach be reported under the DPDP Rules?", "Affected individuals and the Data Protection Board must be informed without delay, and a detailed report must reach the Board within 72 hours of becoming aware of the breach, unless the Board allows more time."],
+      ["What is the penalty for DPDP non-compliance?", "Penalties under the Act go up to ₹250 crore for failing to take reasonable security safeguards to prevent a breach, with other maximums for other failures, decided by the Data Protection Board case by case."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> the Digital Personal Data Protection Rules were notified in November 2025, and most duties for businesses start 18 months later, around <strong>May 2027</strong>. That sounds far away until you count the software work: consent screens, privacy notices, access logs, breach procedures, retention and erasure, and a way for users to exercise their rights. If a website, app, CRM or ERP collects personal data, it will need changes, and the time to plan them is now.</p>
+
+      <h2>The timeline in one table</h2>
+      <table>
+        <thead><tr><th>When</th><th>What applies</th></tr></thead>
+        <tbody>
+          <tr><td>November 2025</td><td>Rules notified; provisions setting up the Data Protection Board take effect</td></tr>
+          <tr><td>About November 2026</td><td>Rules for registering consent managers</td></tr>
+          <tr><td>About May 2027</td><td>Core duties of businesses: notices, consent, security safeguards, breach reporting, retention and erasure, children's data, rights and grievances</td></tr>
+        </tbody>
+      </table>
+      <p>Reports in 2026 said the government was discussing a shorter window with industry. Treat May 2027 as the latest date, not a target.</p>
+
+      <h2>The software checklist</h2>
+      <h3>1. Notice and consent</h3>
+      <ul>
+        <li>A plain-language notice listing the personal data collected, each purpose, and how to withdraw consent and complain, available in English and the languages your users read.</li>
+        <li>Consent collected for each purpose separately, never bundled with terms of service, and never pre-ticked.</li>
+        <li>Withdrawing consent as easy as giving it, with the withdrawal recorded and acted on in every system that holds the data.</li>
+        <li>A consent record: who agreed to what, when, through which screen and which version of the notice.</li>
+      </ul>
+      <h3>2. Security safeguards</h3>
+      <ul>
+        <li>Encryption, masking or tokenisation of personal data where it is stored and sent.</li>
+        <li>Role-based access, so staff see only what their job needs.</li>
+        <li>Logs of who accessed or changed personal data, kept for at least a year, with monitoring for unusual access.</li>
+        <li>Backups and the ability to restore, and contracts with vendors that process data for you requiring the same safeguards.</li>
+      </ul>
+      <h3>3. Breach readiness</h3>
+      <ul>
+        <li>A written procedure and the technical means to find out what was exposed and whose data it was.</li>
+        <li>Templates to inform affected people without delay, and to send the Data Protection Board a detailed report within 72 hours.</li>
+      </ul>
+      <h3>4. Retention and erasure</h3>
+      <ul>
+        <li>A retention period for each kind of personal data, and automatic erasure when the purpose is over, unless a law requires keeping it.</li>
+        <li>Large e-commerce, gaming and social media platforms have specific inactivity-based erasure rules with advance notice to users.</li>
+      </ul>
+      <h3>5. Rights and grievances</h3>
+      <ul>
+        <li>A way for users to see a summary of their data, correct it, erase it and nominate someone to act for them.</li>
+        <li>Published contact details for data protection questions, and grievances answered within the time the Rules set.</li>
+      </ul>
+      <h3>6. Children's data</h3>
+      <p>Verifiable consent from a parent or guardian before processing a child's personal data, with limited exemptions. This matters most for schools, edtech, healthcare and any app used by families.</p>
+
+      <h2>Where most businesses are exposed</h2>
+      <p>In our experience the gaps are rarely the privacy policy. They are in the software: contact forms that copy data into five tools, WhatsApp lists with no consent record, spreadsheets of customer data shared by email, old CRMs nobody can erase from, and staff logins shared across a team. The fix is usually a mix of small changes (consent capture, logging, access roles) and removing copies of data that should not exist.</p>
+
+      <h2>By sector</h2>
+      <ul>
+        <li><strong>Healthcare:</strong> patient records, lab reports and WhatsApp reminders carry sensitive data; access logs and consent for each use matter most. See our <a href="/blog/hospital-app-wcag-dpdp-compliance-checklist">hospital app checklist</a>.</li>
+        <li><strong>Schools:</strong> children's data and parental consent, including for APAAR and UDISE+ records. See <a href="/blog/apaar-id-udise-plus-school-erp-2026">APAAR ID and school ERP</a>.</li>
+        <li><strong>Jewellers and retailers:</strong> KYC copies, PAN and Aadhaar for high-value sales, and girvi records need restricted access and retention rules.</li>
+        <li><strong>Accounting firms:</strong> client financial documents need access control, audit history and a way to erase files when an engagement ends.</li>
+      </ul>
+
+      <h2>How Infovion helps</h2>
+      <p>We review websites, apps and business systems against the DPDP Act and Rules, then fix what is missing: consent capture and records, notices, role-based access, audit logs, retention and erasure jobs, and breach reporting tools. See <a href="/dpdp-compliance">DPDP compliance for software</a> or <a href="/contact">tell us which systems hold your customers' data</a>.</p>
+
+      <p><small>Sources: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" rel="noopener" target="_blank">PIB on the DPDP Rules, 2025</a>; <a href="https://www.ey.com/en_in/insights/cybersecurity/transforming-data-privacy-digital-personal-data-protection-rules-2025" rel="noopener" target="_blank">EY: DPDP Rules, 2025</a>; <a href="https://www.grantthornton.in/en/insights/articles/dpdp-act-businesses-should-prepare-now-for-phased-obligations/" rel="noopener" target="_blank">Grant Thornton: phased obligations</a>; <a href="https://www.businesstoday.in/tech-today/news/story/final-dpdp-rules-2025-notified-global-tech-platforms-to-face-stricter-obligations-higher-penalties-502827-2025-11-19" rel="noopener" target="_blank">Business Today</a>. This is general information, not legal advice; confirm dates against MeitY's notifications.</small></p>
+    `,
+  },
+
+  {
+    id: 309,
+    slug: "uae-e-invoicing-2027-guide",
+    seoTitle: "UAE E-Invoicing 2027: ASP, Timeline and What Your Software Needs",
+    title: "UAE E-Invoicing From 2027: Timeline, ASPs and What Your Billing Software Needs",
+    excerpt: "UAE e-invoicing starts in phases from 1 January 2027. The timeline, the ASP model, penalties and what billing, ERP and Tally setups must change.",
+    category: "outsourcing",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["UAE e-invoicing", "UAE e-invoicing timeline", "Accredited Service Provider", "UAE e-invoicing ASP", "Peppol", "UAE VAT", "E-invoicing software", "TallyPrime UAE", "Dubai businesses"],
+    image: "/blog/uae-e-invoicing-2027-guide.webp",
+    faqs: [
+      ["When does e-invoicing become mandatory in the UAE?", "In phases. Businesses with annual revenue of AED 50 million or more start from 1 January 2027, other businesses from 1 July 2027, and government entities from 1 October 2027. A pilot began in July 2026. Check the Ministry of Finance and FTA for the current dates, because some deadlines have been reported differently."],
+      ["What is an Accredited Service Provider (ASP) in UAE e-invoicing?", "An ASP is a provider approved by the UAE authorities that converts your invoices to the required electronic format, exchanges them with the buyer's ASP over the Peppol network and reports the data to the Federal Tax Authority. Every business in scope must appoint one before its go-live date."],
+      ["What is the penalty for not implementing UAE e-invoicing?", "Reported penalties include AED 5,000 for each month a business fails to appoint an ASP and implement e-invoicing on time, with further penalties for other failures."],
+      ["Does UAE e-invoicing cover B2C sales?", "The first phases cover business-to-business and business-to-government transactions. Retail sales to consumers are not in the initial scope, but your system still needs to issue compliant tax invoices."],
+      ["Can our existing billing or ERP software handle UAE e-invoicing?", "Usually, with changes. Your system must produce invoices with all the required data fields in a structured format and send them to your ASP through an integration, then store the response. Off-the-shelf software such as TallyPrime publishes its own UAE e-invoicing support; custom systems need an integration built."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> UAE e-invoicing is mandatory in phases from <strong>1 January 2027</strong> for businesses with revenue of AED 50 million or more, and from <strong>1 July 2027</strong> for the rest. Invoices will no longer be PDFs emailed to customers: they become structured data, sent through an <strong>Accredited Service Provider (ASP)</strong> over the Peppol network and reported to the Federal Tax Authority. Every billing system, ERP and invoicing workflow in scope needs to change.</p>
+
+      <h2>The timeline</h2>
+      <table>
+        <thead><tr><th>Who</th><th>Go-live</th></tr></thead>
+        <tbody>
+          <tr><td>Pilot with selected businesses</td><td>From 1 July 2026</td></tr>
+          <tr><td>Businesses with annual revenue of AED 50 million or more</td><td>1 January 2027</td></tr>
+          <tr><td>Businesses below AED 50 million</td><td>1 July 2027</td></tr>
+          <tr><td>Government entities</td><td>1 October 2027</td></tr>
+        </tbody>
+      </table>
+      <p>Each group must appoint an ASP some months before its go-live. Published ASP deadlines for the first group have differed between sources, so confirm yours with the Ministry of Finance or your adviser now rather than later.</p>
+
+      <h2>How the model works</h2>
+      <ol>
+        <li>Your system creates the invoice with every required field.</li>
+        <li>It sends the data to your ASP, which validates and converts it to the UAE format.</li>
+        <li>Your ASP delivers it to the buyer's ASP over Peppol, and reports the tax data to the FTA.</li>
+        <li>Your system receives and stores the response, and handles rejections and credit notes the same way.</li>
+      </ol>
+      <p>This is close to what Saudi Arabia (ZATCA), Singapore (InvoiceNow) and India (IRP) already do. Businesses that sell across these markets can design one invoicing layer that serves all of them.</p>
+
+      <h2>What your software needs</h2>
+      <ul>
+        <li><strong>Complete master data:</strong> customer TRNs, item descriptions, tax categories and units must be clean, because a missing field means a rejected invoice.</li>
+        <li><strong>An ASP integration:</strong> an API connection from your billing system or ERP to the ASP you appoint, with retries and error handling.</li>
+        <li><strong>Status tracking:</strong> each invoice's state (sent, accepted, rejected) visible to your accounts team, with a queue for fixing rejections.</li>
+        <li><strong>Credit notes and corrections</strong> through the same channel, never by editing an issued invoice.</li>
+        <li><strong>Archiving</strong> of the structured invoices and responses for the period the law requires.</li>
+      </ul>
+
+      <h2>If you use Tally, Zoho or a custom system</h2>
+      <p>Off-the-shelf products such as TallyPrime and Zoho Books publish their own UAE e-invoicing support, so check your version and plan the upgrade. Custom billing systems, industry software (for example jewellery or trading software) and in-house ERPs need an integration built and tested in the pilot window. Businesses running several systems often add a small invoicing service that every system sends through, so only one integration has to be maintained.</p>
+
+      <h2>For jewellers in the UAE</h2>
+      <p>Jewellery invoices carry details that generic templates miss: purity, weights, making charges and VAT treatment that differs for investment gold. Our <a href="/jewellery-software-uae">jewellery software for the UAE</a> and the <a href="/uae-vat-on-gold">UAE VAT on gold guide</a> cover these.</p>
+
+      <h2>How Infovion helps</h2>
+      <p>We build ASP integrations for custom billing systems and ERPs, clean up invoice data, and build invoicing services shared across systems, remotely from India with full Gulf working-day overlap. See our <a href="/offshore-software-development-dubai-uae">page for UAE businesses</a> or <a href="/contact">tell us which system issues your invoices</a>.</p>
+
+      <p><small>Sources: <a href="https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-uae-phased-implementation-of-e-invoicing-beginning-january-1-2027.html" rel="noopener" target="_blank">KPMG: UAE phased implementation from 1 January 2027</a>; <a href="https://gulfnews.com/business/tax-news/uae-e-invoicing-countdown-begins-new-deadlines-rules-and-risks-explained-1.500583910" rel="noopener" target="_blank">Gulf News</a>; <a href="https://www.zoho.com/ae/books/academy/taxes-and-compliance/uae-einvoicing-compliance-guide.html" rel="noopener" target="_blank">Zoho: UAE e-invoicing guide</a>; <a href="https://sovos.com/en-gb/vat/tax-rules/uae-e-invoicing/" rel="noopener" target="_blank">Sovos</a>. General information, not tax advice; confirm dates with the Ministry of Finance and FTA.</small></p>
+    `,
+  },
+
+  {
+    id: 310,
+    slug: "apaar-id-udise-plus-school-erp-2026",
+    seoTitle: "APAAR ID and UDISE+ 2026-27: What Your School ERP Should Handle",
+    title: "APAAR ID and UDISE+ 2026-27: What Schools Need From Their ERP",
+    excerpt: "Schools are rushing APAAR ID registration and UDISE+ entry. What the records need, where consent fits, and how a school ERP saves re-typing.",
+    category: "operations",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "7 min read",
+    tags: ["APAAR ID", "APAAR ID for school students", "UDISE+ 2026-27", "School ERP", "Student records", "Parental consent", "DPDP for schools", "School administration"],
+    image: "/blog/apaar-id-udise-plus-school-erp-2026.webp",
+    faqs: [
+      ["What is an APAAR ID?", "APAAR (Automated Permanent Academic Account Registry) is a lifelong student ID under the One Nation One Student initiative, linked to DigiLocker, that holds a student's academic records and credits as they move between schools and boards."],
+      ["Is APAAR ID mandatory for school students?", "The government has pushed schools hard to generate APAAR IDs, and some boards ask for them for registrations, but parental consent is required and some boards have said it is not mandatory for exam forms. Follow your board's and state's current circulars."],
+      ["What does UDISE+ require from schools?", "UDISE+ is the national school data system. Each year schools enter data on infrastructure, teachers and every student, including progression to the next class. The 2026-27 data entry deadline set by the ministry was 30 September 2026."],
+      ["How can a school ERP help with APAAR and UDISE+?", "A school ERP already holds student, parent, class and teacher records. It can track APAAR status and consent for each student, flag missing details, and export data in the shape UDISE+ needs, so staff check rather than re-type."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> in 2026 schools across India were asked to treat APAAR ID generation as urgent, while also completing UDISE+ 2026-27 data entry. Both need the same accurate student records: names as on Aadhaar, dates of birth, parents' details, class and progression. Schools that keep these in a school ERP check and export; schools on registers and spreadsheets type everything again, every year.</p>
+
+      <h2>Where things stand</h2>
+      <ul>
+        <li>A Samagra Shiksha circular in July 2026 asked that APAAR ID generation in all schools be treated as most urgent, and reported more than 16.6 crore APAAR IDs generated by 21 July 2026.</li>
+        <li>The UDISE+ 2025-26 report, released in July 2026, covered about 14.67 lakh schools, and the deadline for 2026-27 data entry was 30 September 2026.</li>
+        <li>Boards differ on how they use APAAR: reports say CBSE asks for APAAR IDs for Class 9 to 12 registration from 2026-27, while UP Board said it is not mandatory for exam forms.</li>
+      </ul>
+
+      <h2>Consent and privacy</h2>
+      <p>APAAR needs a parent's consent and Aadhaar verification. Under the DPDP Act, children's personal data needs verifiable parental consent, and schools must protect and limit access to it. That means recording each consent (or refusal), restricting who can see Aadhaar and health details, and not sharing student lists by WhatsApp or email. Our <a href="/blog/dpdp-rules-software-compliance-checklist">DPDP software checklist</a> explains the wider rules.</p>
+
+      <h2>What a school ERP should do for APAAR and UDISE+</h2>
+      <ul>
+        <li><strong>One master record per student</strong>, with names and dates of birth matched to Aadhaar to avoid rejections.</li>
+        <li><strong>APAAR status and consent</strong> tracked per student: generated, pending, consent received, refused.</li>
+        <li><strong>Missing-data reports</strong> by class, so class teachers fix gaps before the deadline, not on the last night.</li>
+        <li><strong>Progression and transfers</strong> recorded once, feeding UDISE+, transfer certificates and admissions.</li>
+        <li><strong>Exports</strong> in the shape the portals need, and access roles so only authorised staff see identity documents.</li>
+      </ul>
+
+      <h2>How Infovion School ERP helps</h2>
+      <p><a href="/school-management-software">Infovion School ERP</a> keeps admissions, student and parent records, attendance, fees, exams and certificates in one place, with role-based access. It saves re-typing at UDISE+ time and keeps consent and documents with the student record. <a href="/free-trial">Try it free with sample data</a>, or see our free <a href="/free-tools/transfer-certificate">transfer certificate</a> and <a href="/free-tools/bonafide-certificate">bonafide certificate</a> tools.</p>
+
+      <p><small>Sources: <a href="https://www.edudel.nic.in/upload/upload_2025_26/Samagrashiksha_AccelerationofAPAARIDGenerationinallSchools_dt_27072026_1216_31.pdf" rel="noopener" target="_blank">Samagra Shiksha circular on APAAR ID generation</a>; <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf" rel="noopener" target="_blank">PIB on UDISE+</a>; <a href="https://news.careers360.com/up-board-asks-classes-9-12-create-apaar-id-digilocker-one-nation-one-student-utter-pradesh-registration-application" rel="noopener" target="_blank">Careers360 on UP Board</a>. Follow your board's and state's current circulars.</small></p>
+    `,
+  },
+
+  {
+    id: 311,
+    slug: "whatsapp-business-ai-agent-vs-custom-ai-agent",
+    seoTitle: "WhatsApp Business AI Agent vs a Custom AI Agent: Which to Use",
+    title: "Meta's WhatsApp Business AI Agent or a Custom AI Agent? How Indian Businesses Should Choose",
+    excerpt: "Meta added an AI agent to WhatsApp Business in India. What it does well, when a custom agent linked to your CRM or ERP is worth it, and costs.",
+    category: "automation",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["WhatsApp Business AI agent", "Meta Business AI", "WhatsApp AI agent for business", "WhatsApp AI agent price", "WhatsApp chatbot", "AI customer support", "Voice AI agent", "WhatsApp Business API", "Small business automation"],
+    image: "/blog/whatsapp-business-ai-agent-vs-custom-ai-agent.webp",
+    faqs: [
+      ["What is the WhatsApp Business AI agent?", "In 2026 Meta brought Business AI to the WhatsApp Business app in India: an assistant that answers routine customer questions from the business's catalogue and information, with the owner in control. It suits small businesses that sell from a catalogue and answer common questions."],
+      ["When does a business need a custom WhatsApp AI agent?", "When answers depend on your own systems (order status, stock, appointments, account balances, policy documents), when the agent must take actions such as booking or raising an invoice, when several staff and branches share conversations, or when you need control over data, tone, escalation and reporting."],
+      ["How much does a WhatsApp AI agent cost per month?", "Meta's built-in assistant is part of the WhatsApp Business app. Vendor WhatsApp AI agents in India start around ₹10,000. A custom agent built on the WhatsApp Business API typically costs ₹1.5 to 5 lakh to build, plus Meta's per-conversation charges and AI model usage each month."],
+      ["Can a WhatsApp AI agent hand over to a human?", "Yes, and it should. A good agent hands over to a staff member when it is unsure, when the customer asks, or when the conversation involves money or a complaint, with the whole conversation visible to the person who takes over."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> Meta's Business AI in the WhatsApp Business app is a good, low-cost start for a small shop that answers the same questions from a catalogue. A <strong>custom WhatsApp AI agent</strong>, built on the WhatsApp Business API, is worth it when answers depend on your own systems, when the agent must take actions such as booking or invoicing, or when you need control over data, hand-over and reporting. Most growing businesses start with the first and move to the second.</p>
+
+      <h2>What changed in 2026</h2>
+      <p>In May 2026 Meta launched Business AI inside the WhatsApp Business app for small businesses in India, and in July added a generative AI business agent that answers questions about the business and recommends products from its catalogue. Vendors such as Jio's Haptik sell WhatsApp and voice AI agents to small businesses from about ₹10,000. WhatsApp is becoming the place where Indian customers expect an instant answer, at any hour.</p>
+
+      <h2>Built-in assistant or custom agent?</h2>
+      <table>
+        <thead><tr><th></th><th>WhatsApp Business AI (built in)</th><th>Custom AI agent (WhatsApp Business API)</th></tr></thead>
+        <tbody>
+          <tr><td>Best for</td><td>Small businesses with a catalogue and common questions</td><td>Businesses whose answers live in their own systems</td></tr>
+          <tr><td>Knows</td><td>Your catalogue and business information</td><td>Orders, stock, appointments, accounts, policies, past conversations</td></tr>
+          <tr><td>Can do</td><td>Answer and recommend</td><td>Book, update records, raise invoices, send documents, escalate</td></tr>
+          <tr><td>Team use</td><td>One phone or a few devices</td><td>Shared inbox across staff and branches, with roles</td></tr>
+          <tr><td>Control</td><td>Meta's settings</td><td>Your rules, tone, hand-over points, data retention and reports</td></tr>
+          <tr><td>Cost</td><td>Low</td><td>Build cost plus per-conversation and AI usage charges</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Examples where custom pays off</h2>
+      <ul>
+        <li><strong>Clinics:</strong> booking, rescheduling and reminders against the real appointment calendar, with reports sent securely.</li>
+        <li><strong>Distributors and manufacturers:</strong> dealers check order status, stock and outstanding balance from the ERP and place repeat orders.</li>
+        <li><strong>Jewellers:</strong> today's rate, gold scheme instalments due, and girvi interest statements from the shop software.</li>
+        <li><strong>Schools:</strong> fee dues, attendance and circulars for parents, from the school ERP.</li>
+        <li><strong>Real estate:</strong> every lead answered in a minute, qualified, and booked for a site visit.</li>
+      </ul>
+
+      <h2>Do not forget the phone</h2>
+      <p>Many service businesses still miss a share of inbound calls during busy hours. A voice AI agent that answers, books and routes calls, sharing the same customer record as the WhatsApp agent, closes that gap. Separate voice and chat bots without a shared record lose context at every hand-over.</p>
+
+      <h2>What makes an AI agent work</h2>
+      <ol>
+        <li>Answers come from your own data, not the model's guesses.</li>
+        <li>Clear hand-over to a person for complaints, money and anything the agent is unsure about.</li>
+        <li>Someone owns it after launch: reviewing conversations, fixing wrong answers, adding new ones.</li>
+        <li>Consent and opt-out handled properly for messages you send first, in line with WhatsApp's policies and the DPDP Act.</li>
+      </ol>
+
+      <h2>How Infovion helps</h2>
+      <p>We build <a href="/services/whatsapp-chatbot-development">WhatsApp chatbots</a> and <a href="/services/ai-agent-development">AI agents</a> on the WhatsApp Business API, connected to your CRM, ERP, clinic, school or jewellery software, with human hand-over and reports. If the built-in assistant is enough for you, we will say so. See the <a href="/solutions/ai-whatsapp-assistant-for-clinics">AI WhatsApp front desk blueprint</a> or <a href="/contact?service=whatsapp-chatbot-development">tell us what your customers ask most</a>.</p>
+
+      <p><small>Sources: <a href="https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/" rel="noopener" target="_blank">Meta: Business AI on WhatsApp for small businesses in India</a>; <a href="https://www.deccanherald.com/technology/artificial-intelligence/whatsapp-gets-gen-ai-powered-meta-business-agent-for-small-enterprise-owners-in-india-4065355" rel="noopener" target="_blank">Deccan Herald on the Business Agent</a>; <a href="https://www.businesstoday.in/technology/news/story/haptik-launches-whatsapp-ai-agents-for-smbs-starting-at-rs10000-492296-2025-09-04" rel="noopener" target="_blank">Business Today on Haptik</a>.</small></p>
+    `,
+  },
+
+  {
+    id: 312,
+    slug: "model-context-protocol-mcp-for-business",
+    seoTitle: "What Is MCP? Model Context Protocol for Business, Explained",
+    title: "What Is MCP? How the Model Context Protocol Connects AI to Your Business Systems",
+    excerpt: "MCP lets AI assistants and agents use your company's data and tools. What an MCP server is, business examples including Tally, and the risks.",
+    category: "automation",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["MCP", "Model Context Protocol", "What is MCP server", "MCP server for business", "MCP server for Tally", "AI agents", "Agentic AI", "AI integration", "Claude"],
+    image: "/blog/model-context-protocol-mcp-for-business.webp",
+    faqs: [
+      ["What is MCP in AI?", "MCP, the Model Context Protocol, is an open standard for connecting AI assistants and agents to data and tools. Instead of building a separate integration for each AI product, a business exposes a system once through an MCP server, and any compatible assistant or agent can use it within the permissions given."],
+      ["What is an MCP server?", "An MCP server is a small program that sits in front of a system, such as a CRM, database, file store or accounting software, and offers its data and actions to AI clients in a standard way: for example 'find customer', 'list overdue invoices' or 'create a draft quotation'."],
+      ["Is there an MCP server for Tally?", "Community-built MCP servers for TallyPrime exist, and a custom one can be built on Tally's XML interface. It lets an AI assistant answer questions such as outstanding receivables or stock levels from your Tally data, and with the right controls, draft vouchers for a person to approve."],
+      ["Is MCP safe for company data?", "It can be, with care: give each server only the data and actions it needs, prefer read-only access, require approval for anything that changes records, log every call, keep credentials out of prompts, and only use servers from sources you trust or that you have reviewed."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> the <strong>Model Context Protocol (MCP)</strong> is an open standard that lets AI assistants and agents use your company's data and tools. You expose a system, such as a CRM, database, document store or Tally, once through an <strong>MCP server</strong>, and any compatible AI client (Claude, ChatGPT, coding tools and agent frameworks) can use it within the permissions you set. It is fast becoming the standard way to connect AI to business systems.</p>
+
+      <h2>Why it matters now</h2>
+      <p>Anthropic released MCP in November 2024. Through 2025 and 2026 it was adopted across the major AI products, and in December 2025 its stewardship moved to a neutral foundation under the Linux Foundation. Industry write-ups now describe MCP support appearing in enterprise requests for proposal. For a business, the practical point is simple: build the connection to your systems once, and every AI tool your team uses can work with them.</p>
+
+      <h2>How it works, in plain words</h2>
+      <ul>
+        <li><strong>MCP server:</strong> sits in front of one system and offers its data ("resources") and actions ("tools"), such as <em>find customer</em>, <em>list overdue invoices</em> or <em>create draft quotation</em>.</li>
+        <li><strong>MCP client:</strong> the AI assistant or agent that calls those tools while working on a task.</li>
+        <li><strong>Permissions:</strong> the server decides what each user or agent may read or change.</li>
+      </ul>
+
+      <h2>Business examples</h2>
+      <ul>
+        <li><strong>Accounts:</strong> "Which customers are more than 60 days overdue, and draft reminder emails" from Tally or Zoho Books data, with a person sending the emails.</li>
+        <li><strong>Sales:</strong> an assistant that reads the CRM and price list to prepare a quotation for review.</li>
+        <li><strong>Operations:</strong> stock, open orders and dispatch status from the ERP in a chat answer instead of a report request.</li>
+        <li><strong>Support:</strong> an agent that looks up an order and the customer's history before drafting a reply.</li>
+        <li><strong>Internal knowledge:</strong> policies, SOPs and contracts searchable by staff, with sources cited.</li>
+      </ul>
+
+      <h2>The risks, and how to handle them</h2>
+      <p>MCP spread fast, and governance has lagged. A server can expose more data than intended, a malicious or careless server can be installed, and instructions hidden in documents can try to steer an agent. Sensible rules:</p>
+      <ol>
+        <li>Give each server the least data and the fewest actions it needs; start read-only.</li>
+        <li>Require a person's approval for anything that changes records, spends money or contacts customers.</li>
+        <li>Log every tool call with who asked and what was returned.</li>
+        <li>Keep credentials in a secrets store, never in prompts or code.</li>
+        <li>Use only servers you have built, reviewed or obtained from trusted publishers.</li>
+      </ol>
+
+      <h2>MCP and the bigger picture</h2>
+      <p>MCP is the connection layer. Deciding which agent does what, under which rules, with which approvals, is the job of an <a href="/blog/ai-orchestration-layer-explained">AI orchestration layer</a>. For firms whose data is spread across many tools, the first step is often a <a href="/unified-business-platform">unified platform</a> with one database that MCP servers can then expose cleanly.</p>
+
+      <h2>How Infovion helps</h2>
+      <p>We build MCP servers for business systems, including Tally, custom databases, CRMs and document stores, with least-privilege access, approvals and logging, and connect them to the AI tools your team uses. See <a href="/services/ai-agent-development">AI agent development</a> and <a href="/services/api-integration">API integration</a>, or <a href="/contact?service=ai-agent-development">tell us which system you want AI to work with</a>.</p>
+
+      <p><small>Sources: <a href="https://www.cio.com/article/4067214/ais-next-big-leap-standardizing-connections-with-mcp.html" rel="noopener" target="_blank">CIO: standardising connections with MCP</a>; <a href="https://www.cdata.com/blog/2026-enterprise-mcp-adoption-roadmap" rel="noopener" target="_blank">CData: 2026 enterprise MCP adoption roadmap</a>; <a href="https://dev.to/jangwook_kim_e31e7291ad98/mcp-ecosystem-in-2026-from-experiment-to-97-million-installs-1jfi" rel="noopener" target="_blank">MCP ecosystem in 2026</a>.</small></p>
+    `,
+  },
+
+  {
+    id: 313,
+    slug: "saas-vs-custom-software-build-vs-buy-2026",
+    seoTitle: "SaaS vs Custom Software in 2026: Build vs Buy in the AI Era",
+    title: "SaaS Seats or Software You Own? Build vs Buy in the Age of AI Agents",
+    excerpt: "AI agents are shaking per-seat SaaS pricing. When buying SaaS is still right, when custom software wins, and a simple build vs buy matrix.",
+    category: "platforms",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["SaaS vs custom software", "Build vs buy software", "Build vs buy decision", "Per-seat pricing", "Replace SaaS with AI", "Custom software development", "AI agents", "Software costs", "Unified platform"],
+    image: "/blog/saas-vs-custom-software-build-vs-buy-2026.webp",
+    faqs: [
+      ["Is it cheaper to build custom software than to pay for SaaS?", "It depends on users, years and fit. Per-seat SaaS is cheap for a few users and a standard process. When many people need access, when you pay for several tools that do not connect, or when you have to work around the product every day, owning one system can cost less over three to five years."],
+      ["Why are companies replacing SaaS tools with custom builds?", "AI coding tools have lowered the cost of building software, AI agents reduce the number of human seats some tools need, and businesses want their data in one place for AI to use. A 2026 Retool survey found 35% of teams had replaced at least one SaaS tool with a custom internal build."],
+      ["When should a business keep buying SaaS?", "For commodity functions where the product is good and your process is standard: email, accounting, payroll, video calls, and most core systems of record such as a mature ERP or CRM if they fit. Replacing these is a change-management project, not just a software one."],
+      ["What is a build vs buy decision matrix?", "A simple way to decide: score each tool on how standard your process is, how many users need it, how much it must connect to other systems, how sensitive the data is, and how much you pay per year. Standard, low-user, standalone tools stay bought; specific, high-user, connected ones are candidates to build."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> keep buying SaaS for commodity functions where your process is standard. Consider building when you pay per seat for many users, when several tools need constant copying between them, or when the way you work is what sets you apart. AI has moved the line: building is cheaper than it was, and data you own is easier for AI agents to use.</p>
+
+      <h2>What changed in 2026</h2>
+      <ul>
+        <li>BCG reported that US software stocks lost about $2 trillion in value in early 2026 on fears that agentic AI would undermine the SaaS model, while noting that seat-based pricing is not dead.</li>
+        <li>Customers are cutting unused licences ("seat compression"), and vendors are moving towards usage- and outcome-based pricing.</li>
+        <li>A Retool survey of 817 builders found 35% of teams had already replaced at least one SaaS tool with a custom build, and 78% planned to build more.</li>
+        <li>Counterpoint, from CIO: replacing a CRM or ERP is mainly a change-management problem, and many organisations underestimate it.</li>
+      </ul>
+
+      <h2>A practical build vs buy matrix</h2>
+      <table>
+        <thead><tr><th>Question</th><th>Points to buy</th><th>Points to build</th></tr></thead>
+        <tbody>
+          <tr><td>How standard is the process?</td><td>Same as every company</td><td>Specific to you, or your edge</td></tr>
+          <tr><td>How many users?</td><td>A few</td><td>Many, growing</td></tr>
+          <tr><td>How connected?</td><td>Stands alone</td><td>Needs data from several systems</td></tr>
+          <tr><td>How sensitive is the data?</td><td>Low</td><td>Client, financial or health data you want in your cloud</td></tr>
+          <tr><td>What does it cost a year?</td><td>Small</td><td>Several lakh across overlapping tools</td></tr>
+          <tr><td>Will AI agents use it?</td><td>Rarely</td><td>Often, and need clean access</td></tr>
+        </tbody>
+      </table>
+
+      <h2>The middle path most businesses take</h2>
+      <p>Few businesses should replace everything. The usual pattern is to keep the core systems that work (accounting, email, sometimes the CRM), drop the overlapping niche tools, and build one platform for the work that crosses them: onboarding, operations, approvals, client portals and reporting, with AI agents on top. That is what we call a <a href="/unified-business-platform">unified business platform</a>.</p>
+
+      <h2>Count the real cost both ways</h2>
+      <ul>
+        <li><strong>SaaS:</strong> seats × price × years, plus add-ons, plus the staff time spent copying data between tools.</li>
+        <li><strong>Custom:</strong> build cost, plus hosting, AI usage and maintenance (typically 15 to 25% of the build cost a year), minus the licences you stop paying.</li>
+      </ul>
+      <p>Our <a href="/software-development-cost-calculator">software cost calculator</a> estimates a build, and the <a href="/ai-automation-roi-calculator">AI automation ROI calculator</a> estimates the hours saved.</p>
+
+      <h2>How Infovion helps</h2>
+      <p>We run a short discovery to decide which tools to keep, which to drop and what to build, and then build it with the code, data and accounts in your name. See <a href="/services/custom-software-development">custom software development</a> or <a href="/contact">send us the list of tools you pay for</a>.</p>
+
+      <p><small>Sources: <a href="https://www.bcg.com/publications/2026/saas-pricing-must-change-agentic-ai" rel="noopener" target="_blank">BCG: SaaS pricing must change</a>; <a href="https://www.bain.com/insights/per-seat-software-pricing-isnt-dead-but-new-models-are-gaining-steam/" rel="noopener" target="_blank">Bain: per-seat pricing isn't dead</a>; <a href="https://www.oliverwyman.com/our-expertise/insights/2026/oct/managing-ai-pricing-transition-beyond-seats.html" rel="noopener" target="_blank">Oliver Wyman</a>; <a href="https://www.cio.com/article/4173257/the-saas-reckoning-why-ai-is-about-to-reprice-enterprise-software.html" rel="noopener" target="_blank">CIO: the SaaS reckoning</a>; <a href="https://techcrunch.com/?p=3097359" rel="noopener" target="_blank">TechCrunch</a>.</small></p>
+    `,
+  },
+
+  {
+    id: 314,
+    slug: "ai-adoption-msme-india-2026",
+    seoTitle: "AI for MSMEs in India: Why Only 5% Use It in Core Operations",
+    title: "AI for MSMEs in India: Most Use It, Few Run on It. How to Close the Gap",
+    excerpt: "RBI's Governor put MSME AI adoption at about 15%, with only 5% using AI in core operations. Why the gap exists and where AI pays off first.",
+    category: "automation",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["AI for MSME", "AI adoption in MSME", "AI for small business India", "AI tools for MSME", "AI agents for MSME", "Business automation", "Workflow automation", "Digital transformation"],
+    image: "/blog/ai-adoption-msme-india-2026.webp",
+    faqs: [
+      ["How many Indian MSMEs use AI?", "RBI Governor Sanjay Malhotra, speaking in November 2026, put AI adoption among Indian MSMEs at about 15%, citing a survey in which 76% of MSME leaders used AI in some form but only 5% had built it into core operations."],
+      ["What are the best uses of AI for an MSME?", "Reading invoices and documents into accounting, answering routine customer questions on WhatsApp, following up leads, preparing reports, and quality or maintenance alerts in manufacturing. Each is frequent, rule-based and measurable."],
+      ["How much does AI automation cost for a small business in India?", "A first automation, such as invoices read and posted to Tally after review or a WhatsApp assistant for common questions, typically costs ₹50,000 to 1.5 lakh as a proof of concept, plus a small monthly running cost for AI usage."],
+      ["Are there government programmes for MSME AI adoption?", "Yes. In November 2026 Microsoft, Samhita-CGF and NITI Aayog's Atal Innovation Mission ran an AI enablement programme for 3,000 MSMEs, and the IndiaAI Innovation Challenge 2026 with the Ministry of MSME sought AI solutions for MSME governance. Check current schemes with your MSME development institute."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> most Indian MSMEs have tried AI, but very few run on it. In November 2026 the RBI Governor put MSME AI adoption at about 15%, citing a survey where 76% of MSME leaders used AI in some form but only 5% had built it into core operations. The gap is not the technology. It is that chat tools sit outside the business: they do not see your invoices, orders or customers. AI pays off when it is built into a workflow on your own data.</p>
+
+      <h2>Why the gap exists</h2>
+      <ul>
+        <li><strong>AI outside the workflow:</strong> staff copy text into a chatbot and copy the answer back. Useful, but it saves minutes, not hours.</li>
+        <li><strong>Data in many places:</strong> Tally, spreadsheets, WhatsApp and paper. AI cannot help with data it cannot reach.</li>
+        <li><strong>No owner:</strong> automations set up once and never looked after quietly stop working.</li>
+        <li><strong>Fear of mistakes:</strong> rightly so. The answer is approvals and logs, not avoiding AI.</li>
+      </ul>
+
+      <h2>Five places AI pays off first</h2>
+      <table>
+        <thead><tr><th>Task</th><th>What AI does</th><th>Who checks</th></tr></thead>
+        <tbody>
+          <tr><td>Supplier invoices</td><td>Reads PDFs and photos, checks GSTIN, totals and duplicates, prepares the Tally voucher</td><td>Accountant approves</td></tr>
+          <tr><td>Customer questions</td><td>Answers prices, stock, order status and timings on WhatsApp from your data</td><td>Staff take over when needed</td></tr>
+          <tr><td>Lead follow-up</td><td>Replies within a minute, asks qualifying questions, books a call</td><td>Salesperson gets qualified leads</td></tr>
+          <tr><td>Reports</td><td>Builds the weekly sales, collections or production summary from your systems</td><td>Owner reads it on Monday</td></tr>
+          <tr><td>Factory floor</td><td>Flags machines likely to fail and parts out of tolerance</td><td>Supervisor decides</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How to start, step by step</h2>
+      <ol>
+        <li>List the jobs where people copy information between tools, and the hours each takes a month.</li>
+        <li>Pick the biggest one with clear rules.</li>
+        <li>Run a two-to-three-week proof of concept on your own documents or messages, and measure accuracy and time saved.</li>
+        <li>Go live with an approval step and a log, and name someone who owns it.</li>
+        <li>Only then move to the next job.</li>
+      </ol>
+      <p>Our <a href="/ai-automation-roi-calculator">AI automation ROI calculator</a> does the arithmetic, and the guide to <a href="/blog/workflow-automation-vs-rpa-vs-ai-agents">workflow automation, RPA and AI agents</a> explains which tool fits which job.</p>
+
+      <h2>What the support looks like</h2>
+      <p>In November 2026 Microsoft, Samhita-CGF and NITI Aayog's Atal Innovation Mission ran an AI enablement programme for 3,000 MSMEs across four states, with a National MSME AI Adoption Playbook planned. The IndiaAI Innovation Challenge 2026, run with the Ministry of MSME, sought AI solutions for MSME governance. Training helps; the real gain comes when AI is built into your own workflows.</p>
+
+      <h2>How Infovion helps</h2>
+      <p>Infovion Technologies is itself a Udyam-registered MSME. We build <a href="/services/ai-automation">workflow and AI automation</a> for small and mid-size businesses: invoices into Tally, WhatsApp assistants, lead follow-up and reports, starting with a fixed-price proof of concept from ₹50,000. <a href="/contact?service=ai-automation">Tell us which job takes the most hours</a>.</p>
+
+      <p><small>Sources: <a href="https://www.angelone.in/news/economy/rbi-governor-urges-msmes-to-adopt-ai-and-expand-into-global-markets" rel="noopener" target="_blank">Angel One: RBI Governor urges MSMEs to adopt AI</a>; <a href="https://insideai.news/news/ai-in-business/rbi-msme-ai-adoption/16165/" rel="noopener" target="_blank">Inside AI</a>; <a href="https://www.businesstoday.in/latest/corporate/story/microsoft-to-help-3000-indian-msmes-adopt-ai-in-60-days-can-technology-transform-small-businesses-568854-2026-11-20" rel="noopener" target="_blank">Business Today: Microsoft and 3,000 MSMEs</a>; <a href="https://aikosh.indiaai.gov.in/home/competitions/details/fd1889f2-bcd8-477b-aa36-901cc0941ed9" rel="noopener" target="_blank">IndiaAI Innovation Challenge</a>.</small></p>
+    `,
+  },
+
+  {
+    id: 315,
+    slug: "ai-for-manufacturing-msmes-india",
+    seoTitle: "AI in Manufacturing India: Where MSME Factories Should Start",
+    title: "AI in Manufacturing for Indian MSMEs: Start With Maintenance, Quality and Energy",
+    excerpt: "AI adoption in manufacturing MSMEs is about 15%. Where factories see returns first: predictive maintenance, quality inspection and energy.",
+    category: "development",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "8 min read",
+    tags: ["AI in manufacturing India", "Predictive maintenance", "AI quality inspection", "Manufacturing MSME", "Smart factory", "OEE monitoring", "Edge AI", "Industry 4.0", "Manufacturing ERP"],
+    image: "/blog/ai-for-manufacturing-msmes-india.webp",
+    faqs: [
+      ["How can a small manufacturer use AI?", "Start with predictive maintenance (sensors and machine data warning before a breakdown), vision-based quality inspection (cameras catching defects), and energy monitoring. Each targets a measurable cost: downtime, rejections or power bills."],
+      ["What data does predictive maintenance need?", "Machine run time, vibration, temperature, current or pressure readings over time, and a record of past breakdowns. Many plants start by logging run and stop events and maintenance history, then add a few low-cost sensors on the most critical machines."],
+      ["Is AI in manufacturing affordable for MSMEs?", "Yes, when it starts small. A pilot on one line or a few critical machines, using low-cost sensors, edge devices and a simple dashboard, typically costs a few lakh rupees, and should be judged on downtime or rejection rates after a few months."],
+      ["Do we need an ERP before using AI in the factory?", "Not necessarily, but AI is most useful when production, maintenance and quality data are recorded consistently. Many factories add shop-floor data capture and OEE tracking first, which also feeds the ERP."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> AI in Indian manufacturing MSMEs is still early, with adoption estimated at about 15%. The factories that see returns start with three things: <strong>predictive maintenance</strong>, <strong>vision-based quality inspection</strong> and <strong>energy monitoring</strong>. Each has a clear cost to cut, needs modest data, and can be piloted on one line before anything bigger.</p>
+
+      <h2>Where things stand</h2>
+      <p>Reports by PwC and EY in 2026 put AI adoption among manufacturing MSMEs at around 15%, against a far higher share among large firms abroad, and recommend pilots in predictive maintenance, quality inspection and energy. The India AI Impact Summit in February 2026 held a dedicated session on AI readiness in manufacturing MSMEs, and the World Economic Forum has highlighted low-cost edge AI pilots in MSME clusters.</p>
+
+      <h2>Three places to start</h2>
+      <h3>Predictive maintenance</h3>
+      <p>Machine readings (vibration, temperature, current, run hours) warn of a failure before it stops the line. Begin by logging run and stop events and every breakdown with its cause, then add low-cost sensors on the two or three machines whose failure hurts most.</p>
+      <h3>Vision-based quality inspection</h3>
+      <p>A camera and a trained model check parts for surface defects, missing features or wrong dimensions at line speed, and hold doubtful parts for a person. It suits repetitive visual checks where inspectors tire.</p>
+      <h3>Energy monitoring</h3>
+      <p>Meters on major loads show where power goes by machine and shift, and flag idle running and peak-hour use. It often pays for itself fastest.</p>
+
+      <h2>The data foundation</h2>
+      <p>AI needs consistent data. Most MSMEs first need simple shop-floor capture: production counts, downtime with reasons, rejections and maintenance logs, entered on a tablet or captured from machines, feeding an OEE dashboard and the ERP. This alone usually exposes the biggest losses.</p>
+
+      <h2>A sensible plan</h2>
+      <ol>
+        <li>Pick one line or a few critical machines.</li>
+        <li>Capture downtime, rejections and energy for a month to set a baseline.</li>
+        <li>Add sensors or a camera where the baseline shows the largest loss.</li>
+        <li>Run the pilot for two to three months and compare against the baseline.</li>
+        <li>Scale to other lines only when the numbers hold.</li>
+      </ol>
+
+      <h2>How Infovion helps</h2>
+      <p>We build <a href="/manufacturing-software-development">manufacturing software</a> for MSMEs across India: shop-floor data capture and OEE dashboards, maintenance and quality systems, ERP and Tally integration, and AI pilots on top. See the <a href="/solutions/stone-crusher-erp-software">stone crusher ERP blueprint</a> or <a href="/contact?service=erp-crm-development">tell us where your plant loses the most time</a>.</p>
+
+      <p><small>Sources: <a href="https://www.ey.com/en_in/insights/ai/how-ai-is-transforming-india-s-manufacturing-and-msme-sectors" rel="noopener" target="_blank">EY: AI in India's manufacturing and MSMEs</a>; <a href="https://www.pwc.in/assets/pdfs/unlocking-the-ai-edge-for-msmes.pdf" rel="noopener" target="_blank">PwC: unlocking the AI edge for MSMEs</a>; <a href="https://www.weforum.org/stories/2026/02/from-playbook-to-pilot-why-india-s-msmes-are-ready-for-their-edge-ai-moment" rel="noopener" target="_blank">World Economic Forum</a>; <a href="https://www.digitalindia.gov.in/press_release/advancing-ai-readiness-and-adoption-in-manufacturing-msmes-session-held-at-india-ai-impact-summit-2026-new-delhi/" rel="noopener" target="_blank">Digital India: India AI Impact Summit session</a>.</small></p>
+    `,
+  },
+
+  {
+    id: 316,
+    slug: "jewellers-high-gold-prices-strategy-2026",
+    seoTitle: "High Gold Prices in 2026: How Jewellers Protect Sales and Margins",
+    title: "Gold at Record Levels: How Jewellers Can Protect Sales and Margins in 2026",
+    excerpt: "Record gold prices pushed buyers to coins, lighter pieces and 18 carat in 2026. What jewellers can change in stock, old gold exchange and schemes.",
+    category: "jewellery",
+    author: "Infovion Team",
+    date: "2026-12-02",
+    readTime: "7 min read",
+    tags: ["Gold price 2026", "Jewellery business", "Jewellery sales", "18 carat gold jewellery", "Lightweight jewellery", "Old gold exchange", "Gold savings scheme", "Hallmarking", "Jewellery software"],
+    image: "/blog/jewellers-high-gold-prices-strategy-2026.webp",
+    faqs: [
+      ["How are high gold prices affecting jewellery sales in India?", "In 2026 buyers shifted towards coins and bars, lighter pieces and lower-purity jewellery such as 18 carat, while some large retailers still reported record festive sales by value. Volumes fell for many shops even as the value per gram rose."],
+      ["Should jewellers stock more 18 carat jewellery?", "Many are adding 18 carat and lightweight designs to keep pieces within customers' budgets. Each purity needs its own rate, stock tracking and hallmark, so billing and stock software must handle several purities cleanly."],
+      ["How should jewellers handle old gold exchange when prices are high?", "Old gold exchange becomes a bigger share of sales. Test purity properly, record weight, touch and fine gold on a purchase voucher, and pay or adjust at the day's rate, keeping the records the GST and income tax rules require."],
+      ["Do gold savings schemes help when prices rise?", "Yes. Monthly instalment schemes keep customers buying steadily and lock them in for a future purchase, but they must follow the rules on deposits and be administered carefully, with instalments, maturity and redemption tracked."],
+    ],
+    content: `
+      <p><strong>Short answer:</strong> with gold near record levels in 2026, customers did not stop buying, but they bought differently: more coins and bars, lighter pieces and lower purity such as 18 carat. Jewellers who protect sales adjust their stock mix, make old gold exchange easy and trustworthy, keep schemes running, and price every gram accurately at the day's rate. Each of those depends on accurate billing and stock records.</p>
+
+      <h2>What happened to demand</h2>
+      <ul>
+        <li>Spot gold reached a record in October 2026, and Indian prices stayed near record levels before falling sharply in mid-November.</li>
+        <li>Industry voices reported jewellery demand down sharply from a year earlier, with buyers favouring coins and bars.</li>
+        <li>Buyers moved to lower purity and lighter designs to stay within budget.</li>
+        <li>Some large retailers still reported record festive sales by value, so the value per gram rose even as volumes fell.</li>
+        <li>Hallmarking coverage continued to widen in 2026.</li>
+      </ul>
+
+      <h2>Five practical responses</h2>
+      <h3>1. Rebalance the stock mix</h3>
+      <p>Add lightweight and 18 carat designs alongside 22 carat, and track sell-through by purity, weight band and design so you reorder what moves. Software that reports stock age by category stops capital sitting in pieces nobody buys.</p>
+      <h3>2. Make old gold exchange the easiest yes</h3>
+      <p>When prices are high, customers bring old gold. Test purity transparently, record gross and net weight, touch and fine gold on an <a href="/old-gold-purchase-voucher-format">old gold purchase voucher</a>, and adjust it on the new bill correctly. See <a href="/gst-on-old-gold">GST on old gold</a> for the tax treatment.</p>
+      <h3>3. Keep gold savings schemes running</h3>
+      <p>Monthly schemes keep customers coming back as prices move. They must follow the deposit rules, and instalments, maturity and redemption need careful tracking; our <a href="/blog/gold-savings-scheme-rules-for-jewellers">guide to gold scheme rules</a> explains them.</p>
+      <h3>4. Price every gram right, every day</h3>
+      <p>At today's rates a small error in the rate, wastage or making charge costs real money. Update rates once and let billing, estimates and tags pick them up, and show the customer a clear <a href="/jewellery-bill-format">GST bill</a> with purity, weight, rate and making charges.</p>
+      <h3>5. Stay ahead on hallmarking</h3>
+      <p>Record the HUID on every bill and in stock, and check pieces against it. See <a href="/blog/hallmarking-huid-rules-for-jewellers">hallmarking and HUID rules</a>.</p>
+
+      <h2>How Infovion JMS helps</h2>
+      <p><a href="/jewellery-management-software">Infovion JMS</a> runs billing, old gold exchange, barcode tags, girvi, gold schemes and karigar accounts in one place, in ten Indian languages, with rates updated once for the whole shop. <a href="/contact?interest=jms">Book a free demo in your language</a>, or use our free <a href="/gold-price-calculator">gold price calculator</a>.</p>
+
+      <p><small>Sources: <a href="https://www.zawya.com/en/business/commodities/india-demand-falters-as-domestic-prices-near-record-china-discounts-widen-k23pj5cm" rel="noopener" target="_blank">Zawya: India demand falters as prices near record</a>; <a href="https://www.mining.com/web/record-gold-prices-shift-indian-festive-demand-toward-coins-over-jewellery/" rel="noopener" target="_blank">Mining.com: demand shifts to coins</a>; <a href="https://www.outlookmoney.com/invest/festive-gold-demand-lightweight-jewellery-pc-jeweller-senco-gold-q2-results" rel="noopener" target="_blank">Outlook Money: lightweight jewellery and festive sales</a>; <a href="https://english.dhanamonline.com/markets/as-gold-price-keeps-rising-govt-expands-hallmarking-to-more-districts-9002866" rel="noopener" target="_blank">Dhanam: hallmarking expanded to more districts</a>.</small></p>
+    `,
+  },
+
+  {
     id: 307,
     slug: "workflow-automation-vs-rpa-vs-ai-agents",
     seoTitle: "Workflow Automation vs RPA vs AI Agents: Examples & Costs",

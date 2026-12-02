@@ -20,16 +20,28 @@
   "date": "2026-11-24"
  },
  "/blog": {
-  "hash": "937a17dc8314026b",
-  "date": "2026-11-30"
+  "hash": "4e04fd929d581c90",
+  "date": "2026-12-02"
  },
  "/blog/7-signs-your-school-needs-erp-software-india": {
-  "hash": "b9f50a2a0c06384e",
-  "date": "2026-11-24"
+  "hash": "d5300ee41b613593",
+  "date": "2026-12-02"
+ },
+ "/blog/ai-adoption-msme-india-2026": {
+  "hash": "1620c225989a5909",
+  "date": "2026-12-02"
+ },
+ "/blog/ai-for-manufacturing-msmes-india": {
+  "hash": "09d70be43f5d8c49",
+  "date": "2026-12-02"
  },
  "/blog/ai-orchestration-layer-explained": {
-  "hash": "9bf9e9fb7fb73ca3",
-  "date": "2026-11-30"
+  "hash": "36ad4fcf347ffa4d",
+  "date": "2026-12-02"
+ },
+ "/blog/apaar-id-udise-plus-school-erp-2026": {
+  "hash": "32ed2bce5fbc7cb6",
+  "date": "2026-12-02"
  },
  "/blog/cert-in-6-hour-incident-reporting-rule": {
   "hash": "3be04a7d445c64a9",
@@ -40,16 +52,20 @@
   "date": "2026-11-24"
  },
  "/blog/custom-erp-vs-off-the-shelf-erp-msme": {
-  "hash": "6fb7fcc856a5e568",
-  "date": "2026-11-30"
+  "hash": "7f6e02041711b82f",
+  "date": "2026-12-02"
  },
  "/blog/custom-software-development-cost-india": {
-  "hash": "394ed5d33f27cab3",
-  "date": "2026-11-24"
+  "hash": "fae10b7e2cace82d",
+  "date": "2026-12-02"
  },
  "/blog/dedicated-developer-vs-fixed-price-vs-freelancer": {
   "hash": "fedd80292a4a97b7",
   "date": "2026-11-24"
+ },
+ "/blog/dpdp-rules-software-compliance-checklist": {
+  "hash": "61f1ce61b8f9e981",
+  "date": "2026-12-02"
  },
  "/blog/gigw-3-government-website-guidelines-explained": {
   "hash": "f78772ae3c188e2e",
@@ -80,8 +96,8 @@
   "date": "2026-11-24"
  },
  "/blog/how-school-principals-use-erp-data-to-improve-school-performance": {
-  "hash": "7eec19e162dc7d06",
-  "date": "2026-11-24"
+  "hash": "6634b0652641ca13",
+  "date": "2026-12-02"
  },
  "/blog/how-to-choose-jewellery-software-india": {
   "hash": "1504497717efb5e6",
@@ -92,8 +108,8 @@
   "date": "2026-11-24"
  },
  "/blog/how-to-choose-software-development-company-pune": {
-  "hash": "d640c02029b1e113",
-  "date": "2026-11-24"
+  "hash": "757e476054d8bfee",
+  "date": "2026-12-02"
  },
  "/blog/how-to-outsource-software-development-to-india": {
   "hash": "cd32622f8e4de78f",
@@ -102,6 +118,10 @@
  "/blog/infovion-msme-certified-school-erp-india": {
   "hash": "0175726146d8b70e",
   "date": "2026-11-24"
+ },
+ "/blog/jewellers-high-gold-prices-strategy-2026": {
+  "hash": "eddb86ebabd1e56a",
+  "date": "2026-12-02"
  },
  "/blog/jewellery-billing-gst-making-charges-old-gold": {
   "hash": "887341526143b7eb",
@@ -115,9 +135,17 @@
   "hash": "8c090fe03614a898",
   "date": "2026-11-24"
  },
+ "/blog/model-context-protocol-mcp-for-business": {
+  "hash": "540de6e3de357bd9",
+  "date": "2026-12-02"
+ },
  "/blog/online-admission-management-for-schools-india-guide": {
   "hash": "91c106e0b468bf88",
   "date": "2026-11-24"
+ },
+ "/blog/saas-vs-custom-software-build-vs-buy-2026": {
+  "hash": "b9d3487f877d26ef",
+  "date": "2026-12-02"
  },
  "/blog/saraf-dukan-software-marathi-guide": {
   "hash": "074d137b92c8e5cc",
@@ -128,48 +156,52 @@
   "date": "2026-11-24"
  },
  "/blog/school-management-software-vs-spreadsheets-real-cost": {
-  "hash": "c8fd75ccf01211e0",
-  "date": "2026-11-24"
+  "hash": "1d9d3274752ccdca",
+  "date": "2026-12-02"
  },
  "/blog/software-developer-disappeared-project-takeover": {
-  "hash": "33ba0371698418fe",
-  "date": "2026-11-24"
+  "hash": "22d3f8996059440c",
+  "date": "2026-12-02"
  },
  "/blog/software-partner-for-government-and-private-tenders": {
   "hash": "1e1769f6330dff3c",
   "date": "2026-11-24"
  },
  "/blog/technology-partner-for-long-term-software-projects": {
-  "hash": "8f7351678accfdcc",
-  "date": "2026-11-30"
+  "hash": "2157894a0421d792",
+  "date": "2026-12-02"
  },
  "/blog/transfer-certificate-workflow-manual-vs-digital-indian-schools": {
   "hash": "bafb378f6d13744c",
   "date": "2026-11-24"
+ },
+ "/blog/uae-e-invoicing-2027-guide": {
+  "hash": "3ba107aabbdce0bc",
+  "date": "2026-12-02"
  },
  "/blog/uk-gdpr-eu-gdpr-outsourcing-to-india": {
   "hash": "eef73e7ef121fd52",
   "date": "2026-11-24"
  },
  "/blog/unified-platform-for-accounting-firms": {
-  "hash": "bd22c5b50f19ba4b",
-  "date": "2026-11-30"
+  "hash": "b6f69e6b304ef6cf",
+  "date": "2026-12-02"
  },
  "/blog/vibe-coded-app-security-checklist": {
-  "hash": "c693638dc255c775",
-  "date": "2026-11-24"
+  "hash": "c4bcf7dfc5d82cab",
+  "date": "2026-12-02"
  },
  "/blog/website-app-banwane-ka-kharcha-hindi": {
-  "hash": "83e95f74b9d72e4d",
-  "date": "2026-11-24"
+  "hash": "ba2e4e94ede0e0ea",
+  "date": "2026-12-02"
  },
  "/blog/website-app-software-banwane-ka-kharcha": {
-  "hash": "6880dd2e426d11fe",
-  "date": "2026-11-24"
+  "hash": "219ff46459afb000",
+  "date": "2026-12-02"
  },
  "/blog/website-vs-web-app-vs-mobile-app": {
-  "hash": "4c7d82f73effa48f",
-  "date": "2026-11-24"
+  "hash": "27d6c401b7707404",
+  "date": "2026-12-02"
  },
  "/blog/what-is-an-ai-soc-analyst": {
   "hash": "dfca93541f2b5de1",
@@ -179,13 +211,17 @@
   "hash": "75daa42f2c4cf4d3",
   "date": "2026-11-24"
  },
+ "/blog/whatsapp-business-ai-agent-vs-custom-ai-agent": {
+  "hash": "c88e4fd8cbf4f64b",
+  "date": "2026-12-02"
+ },
  "/blog/why-every-k12-school-in-india-needs-a-parent-portal": {
   "hash": "75d053d324f73b59",
   "date": "2026-11-24"
  },
  "/blog/workflow-automation-vs-rpa-vs-ai-agents": {
-  "hash": "8e6db3ce6c6fa674",
-  "date": "2026-11-30"
+  "hash": "3c29be0682d10da6",
+  "date": "2026-12-02"
  },
  "/case-studies": {
   "hash": "a43c241ef52c45ee",
@@ -208,8 +244,8 @@
   "date": "2026-11-24"
  },
  "/company-profile": {
-  "hash": "7a392684ed617f14",
-  "date": "2026-11-30"
+  "hash": "87ffa8e0285fd5c7",
+  "date": "2026-12-02"
  },
  "/constituency-management-software": {
   "hash": "0fd5643566fac21b",
@@ -240,8 +276,8 @@
   "date": "2026-11-30"
  },
  "/dpdp-compliance": {
-  "hash": "d1640ca6ec5fd735",
-  "date": "2026-11-24"
+  "hash": "8b37effaaf73560a",
+  "date": "2026-12-02"
  },
  "/dubai-gold-price-calculator": {
   "hash": "e9358d041ab6bad0",
@@ -256,16 +292,16 @@
   "date": "2026-11-24"
  },
  "/free-tools/bonafide-certificate": {
-  "hash": "8897a94b24f4dafd",
-  "date": "2026-11-30"
+  "hash": "5d92ecf69e6f3af6",
+  "date": "2026-12-02"
  },
  "/free-tools/school-leaving-certificate-marathi": {
-  "hash": "5426e86bddce64ab",
-  "date": "2026-11-30"
+  "hash": "ac3806510e1e1e38",
+  "date": "2026-12-02"
  },
  "/free-tools/transfer-certificate": {
-  "hash": "26d07f04884aac51",
-  "date": "2026-11-30"
+  "hash": "ac0d317d6f810e78",
+  "date": "2026-12-02"
  },
  "/free-trial": {
   "hash": "51a5e1e3a824e262",
@@ -548,16 +584,16 @@
   "date": "2026-11-30"
  },
  "/services/ai-agent-development": {
-  "hash": "5836c092f848a86d",
-  "date": "2026-11-30"
+  "hash": "22d99634d94e7b8d",
+  "date": "2026-12-02"
  },
  "/services/ai-automation": {
   "hash": "5baab6fb34747fb2",
   "date": "2026-11-30"
  },
  "/services/api-integration": {
-  "hash": "65ed86bd75d862a4",
-  "date": "2026-11-30"
+  "hash": "9a84a245252f8cbc",
+  "date": "2026-12-02"
  },
  "/services/application-security": {
   "hash": "a4034ca45e6ac127",
@@ -616,8 +652,8 @@
   "date": "2026-11-24"
  },
  "/services/whatsapp-chatbot-development": {
-  "hash": "88672afb80c334a7",
-  "date": "2026-11-30"
+  "hash": "e057ee33ffd2a03b",
+  "date": "2026-12-02"
  },
  "/software-development-cost-calculator": {
   "hash": "80f37f9fc8ebfec7",

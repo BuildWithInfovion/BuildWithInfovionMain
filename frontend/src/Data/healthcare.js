@@ -274,6 +274,7 @@ export const HEALTHCARE = [
       timeline: "Assessment in two to four weeks; implementation in one to four months, well before 13 May 2027.",
     },
     faqs: [
+      ["What is the DPDP compliance deadline?", "The DPDP Rules were notified in November 2025, and most duties for businesses, including notices, consent, security safeguards, breach reporting and erasure, apply about 18 months later, around May 2027. Software changes take time, so start now. Our blog has a full software checklist."],
       ["When does the DPDP Act apply?", "The Act was passed in 2023 and the DPDP Rules were notified on 13 November 2025. The Data Protection Board provisions apply now, consent manager provisions from November 2026, and the main obligations, including notice, consent, security, breach reporting and retention, from 13 May 2027."],
       ["What is the penalty under the DPDP Act?", "Up to ₹250 crore for failing to take reasonable security safeguards to prevent a personal data breach, with other penalties for other breaches of the Act, imposed by the Data Protection Board."],
       ["Does the DPDP Act apply to hospitals?", "Yes. Hospitals collect personal data of patients, relatives and staff, and are Data Fiduciaries under the Act. There are specific allowances, such as processing in a medical emergency and processing a child's data to provide health services."],
