@@ -19,6 +19,7 @@ export const PRERENDER_ROUTES = [
   "/hire-developers-india-cost-calculator",
   "/ai-automation-roi-calculator",
   // Unified platforms with an AI orchestration layer
+  "/ai-process-automation",
   "/unified-business-platform",
   "/practice-management-software-for-accounting-firms",
   // Cyvion (security operations)

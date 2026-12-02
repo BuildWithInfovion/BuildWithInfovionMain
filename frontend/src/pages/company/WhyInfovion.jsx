@@ -15,7 +15,7 @@ const COLS = ["Freelancer", "Typical agency", "Large IT firm", "Infovion"];
 const ROWS = [
   ["Price", "Hourly, often open-ended", "Fixed, with agency overheads built in", "High day rates and long contracts", "A written fixed price for each phase; price ranges published on this site"],
   ["Who you talk to", "The developer", "An account manager", "Several layers of managers", "The senior people who design and build it, directly"],
-  ["Range of skills", "Usually one", "Websites and design", "Everything", "Web, mobile, ERP, AI agents, unified platforms and security in one team"],
+  ["Range of skills", "Usually one", "Websites and design", "Everything", "Web, mobile, ERP, AI process automation, AI agents, unified platforms and security in one team"],
   ["Continuity", "Depends on one person", "Staff rotate between clients", "Large bench, frequent changes", "The same small team throughout, with documentation another team could take over"],
   ["Ownership", "Varies; code may sit on their machine", "Sometimes kept by the agency", "Set by the contract", "Code in your repository from week one; database and cloud accounts in your name"],
   ["How you see progress", "When it is finished", "At milestones", "Status reports", "Working software on a link every two weeks"],

@@ -301,6 +301,7 @@ export const AUDIENCE_PAGES = [
     answer: "White-label development means another company builds the websites, apps or software your agency sells, under your agency's name, while you keep the client relationship. Infovion Technologies, a software development company in India, works as a white-label development partner for digital marketing agencies, design studios and IT consultancies in India and abroad: Next.js websites, web applications, React Native apps, Shopify stores and AI and WhatsApp automation, under an NDA, with no contact with your clients unless you ask, at a fixed price per project or with developers by the month.",
     intro: "You win the client and own the relationship. We build to your brief and your quality bar, in your tools, and stay out of sight. Your client sees your name on every email, demo and handover document.",
     build: [
+      ["White-label AI automation", "n8n workflows, AI agents, WhatsApp assistants and AI integrations built for your clients under your agency name, documented so your team can present and support them."],
       ["Websites for your clients", "Fast, SEO-ready Next.js websites from your Figma designs, or work on WordPress where your client already uses it."],
       ["Web applications and portals", "Dashboards, customer portals and internal tools your clients ask for that go beyond a website."],
       ["Mobile apps", "React Native apps for Android and iPhone, published under your client's store accounts."],
@@ -324,6 +325,7 @@ export const AUDIENCE_PAGES = [
       timeline: "Two to three weeks for a business website; four to eight weeks for a web app or a first app release, depending on scope.",
     },
     faqs: [
+      ["Can you be our white-label AI automation agency?", "Yes. We build AI process automation for your clients under your brand: workflow audits, n8n and custom automations, AI agents, WhatsApp assistants and AI integrations into their existing software, with an NDA and no contact with your clients unless you want it."],
       ["What is white-label web development?", "Web development done by a partner and sold under your agency's brand. The partner builds; you own the client, the pricing and the relationship."],
       ["Will you contact our clients?", "No. We work only through you unless you ask us to join a call, and our agreement includes non-solicitation, so we never approach your clients for work."],
       ["How do you price white-label work?", "Each project gets a fixed price before work begins, so you can add your margin. Ongoing work can be done by a dedicated developer for ₹60,000 to ₹1.5 lakh a month, or $900 to $1,800 for agencies outside India."],

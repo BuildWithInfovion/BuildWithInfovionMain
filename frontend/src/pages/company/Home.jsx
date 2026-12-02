@@ -72,7 +72,7 @@ const HOME_PAGE_SCHEMA = {
   "@id": "https://www.infovion.in/#webpage",
   url: "https://www.infovion.in/",
   name: "Infovion Technologies: software development company in India",
-  description: "Infovion Technologies builds custom software, mobile apps, ERP, SaaS and AI automation for businesses in India and abroad, at a fixed price agreed upfront.",
+  description: "Infovion Technologies builds custom software, apps, ERP, AI process automation and AI-integrated platforms for founders and businesses in India and abroad.",
   isPartOf: { "@id": "https://www.infovion.in/#website" },
   about: { "@id": ORG_ID },
   inLanguage: "en-IN",
@@ -120,10 +120,11 @@ function Platforms() {
         <p className="kicker-pill">Unified platforms</p>
         <div className="mt-3 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <h2 className="font-display text-[2rem] leading-[1.08] text-white sm:text-5xl">One platform instead of a dozen tools</h2>
-          <p className="text-[15px] leading-relaxed text-slate-400">Accounting and CA firms, clinics, manufacturers and consultancies are asking for the same thing: clients, work, documents and billing in one place, connected to the tools they keep, with AI doing the routine steps and a person approving what matters.</p>
+          <p className="text-[15px] leading-relaxed text-slate-400">Founders, agencies, accounting firms, clinics and manufacturers in India and abroad are asking for the same thing: clients, work, documents and billing in one place, connected to the tools they keep, with AI doing the routine steps and a person approving what matters.</p>
         </div>
         <ToolSprawl className="mt-10" />
         <p className="mt-8 flex flex-wrap gap-x-7 gap-y-2">
+          <Link to="/ai-process-automation" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">AI process automation for founders</Link>
           <Link to="/unified-business-platform" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">How a unified platform works</Link>
           <Link to="/practice-management-software-for-accounting-firms" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">For accounting and CA firms</Link>
           <Link to="/blog/ai-orchestration-layer-explained" className="text-sm font-medium text-white underline decoration-white/25 underline-offset-4 hover:decoration-white">What an AI orchestration layer is</Link>
@@ -362,7 +363,7 @@ export default function Home() {
     <>
       <Helmet>
         <title>Infovion Technologies: Software Development Company in India</title>
-        <meta name="description" content="Infovion Technologies builds custom software, mobile apps, ERP, SaaS and AI automation for businesses in India and abroad, at a fixed price agreed upfront." />
+        <meta name="description" content="Infovion Technologies builds custom software, apps, ERP, AI process automation and AI-integrated platforms for founders and businesses in India and abroad." />
         <link rel="canonical" href="https://www.infovion.in/" />
         <meta property="og:title" content="Infovion Technologies | Software Development Company in India" />
         <meta property="og:description" content="Custom software, web and mobile applications, ERP, SaaS, AI agents and automation for businesses, institutions and government across India and abroad." />

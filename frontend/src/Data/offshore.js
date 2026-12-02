@@ -22,6 +22,7 @@ const COMMON_BUILD = (extra) => [
   ["Fixed-price projects", "Web apps, mobile apps, portals and internal tools, scoped in writing and priced before work starts."],
   ["Maintenance and takeover", "Bug fixes, updates, backups and small changes for software built by you, another vendor or with AI tools."],
   ["White-label development", "Development under your agency's name, with an NDA and no contact with your clients unless you want it."],
+  ["AI process automation", "Your current workflow mapped, scattered tools and automations consolidated, and AI integrated into the software you use, with approvals and an audit log."],
   ...extra,
 ];
 

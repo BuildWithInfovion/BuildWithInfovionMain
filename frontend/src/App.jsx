@@ -244,6 +244,7 @@ export function AppRoutes() {
             <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/case-studies/:slug" element={<CaseStudy />} />
             <Route path="/solutions/:slug" element={<Solution />} />
+            <Route path="/ai-process-automation" element={<PlatformPage slug="ai-process-automation" />} />
             <Route path="/unified-business-platform" element={<PlatformPage slug="unified-business-platform" />} />
             <Route path="/practice-management-software-for-accounting-firms" element={<PlatformPage slug="practice-management-software-for-accounting-firms" />} />
             <Route path="/cyvion" element={<Cyvion page="home" />} />

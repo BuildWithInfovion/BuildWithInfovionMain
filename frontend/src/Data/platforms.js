@@ -29,6 +29,8 @@ const LAYERS = [
 ];
 
 const READ_PLATFORM = [
+  ["/ai-process-automation", "AI process automation for founders", "We map your workflow, then rebuild it with AI."],
+  ["/blog/how-to-automate-business-processes-with-ai", "How to automate business processes with AI", "A founder's step-by-step guide."],
   ["/blog/ai-orchestration-layer-explained", "What an AI orchestration layer is", "A plain-English guide for business owners."],
   ["/blog/unified-platform-for-accounting-firms", "One platform for an accounting firm", "Where the hours go, and what to automate first."],
   ["/blog/technology-partner-for-long-term-software-projects", "Choosing a partner for a long build", "Contracts, team, ownership and red flags."],
@@ -37,7 +39,78 @@ const READ_PLATFORM = [
 
 export const PLATFORMS = [
   {
+    slug: "ai-process-automation",
+    console: { initial: "services" },
+    nav: "AI process automation",
+    serviceType: "AI process automation and AI integration",
+    audience: "Founders, startups, agencies and growing businesses in India and abroad",
+    trail: "AI process automation",
+    kicker: "For founders and agencies, in India and abroad",
+    title: "AI Process Automation & AI Integration Company | Infovion",
+    description: "We map how your business runs today, then rebuild it as one AI-integrated platform: tools consolidated, workflows automated, AI agents with approvals.",
+    h1: "AI process automation: we learn how your business runs, then rebuild it with AI",
+    sub: "For founders and agencies whose work is spread across Zapier, Make, n8n, spreadsheets, CRMs and a dozen apps. We map your current workflow, keep what works, consolidate the rest into one platform, and integrate AI where it saves real hours, in India or wherever you are.",
+    answerQ: "What is AI process automation, and how does Infovion do it?",
+    answer: "AI process automation means redesigning a business process so software and AI agents do the routine steps (reading documents, moving data between tools, drafting replies, updating records, chasing approvals) while people make the decisions. Infovion Technologies, a software development company in India, works with founders and agencies in India and abroad in four steps: a workflow audit of how the business runs today, a written automation blueprint, the build (consolidating scattered tools into one platform and integrating AI into existing software), and a retained team that runs and improves it. A workflow audit and blueprint costs ₹50,000 to 1.5 lakh ($600 to 1,800); first automations typically ₹1.5 to 6 lakh ($2,000 to 7,000); a full unified platform from ₹10 lakh ($12,000).",
+    whyTitle: "Why founders call us",
+    why: [
+      ["Automations held together with tape", "Dozens of zaps, scenarios and n8n flows built over the years. Nobody knows what depends on what, and one changed field breaks a client deliverable."],
+      ["Too many tools, no single truth", "CRM, project tool, billing, spreadsheets, WhatsApp and email each hold part of the story. Reports take a day and still disagree."],
+      ["AI pilots that never reached operations", "The team uses ChatGPT or Claude every day, but nothing is connected to the business's data, so the gains stay small and unmeasured."],
+      ["Growth means hiring for admin", "Every new client adds copying, chasing and checking. Margins shrink as the team grows."],
+      ["No one has time to redesign it", "The people who know the process are the people running it. They need a partner who can learn it quickly and rebuild it without stopping the business."],
+    ],
+    modulesTitle: "How we work: from your current workflow to an AI-integrated platform",
+    modules: [
+      ["1. Workflow audit", "We sit with the people doing the work, list every tool, sheet, automation and hand-off, and measure where the hours go. You see your business as one map, often for the first time."],
+      ["2. Automation blueprint", "A written plan: which tools to keep, which to retire, what to automate, where AI fits and where it must not, the data model, costs and a phased roadmap. Yours to keep whether or not we build it."],
+      ["3. Consolidate", "Scattered tools and fragile automations rebuilt as one platform on one database, or as clean, documented workflows in n8n or custom code where a platform is more than you need."],
+      ["4. Integrate AI", "AI agents and AI features added inside your existing software and workflows: document reading, drafting, classification, search across your data, with approval gates and an audit log."],
+      ["5. Connect what stays", "Accounting, CRM, payments, email, WhatsApp and industry systems connected through APIs and MCP servers, so data is entered once."],
+      ["6. Run and improve", "A retained team monitors, fixes and adds automations as you grow, with the hours saved measured and reported."],
+    ],
+    layersTitle: "What the finished system is made of",
+    stagesTitle: "How a process automation project runs",
+    industries: [
+      ["Agencies (marketing, design, development)", "Client onboarding, project delivery, reporting and invoicing in one system, with AI drafting client reports; or white-label automation and AI work delivered under your brand.", "/white-label-software-development", "White-label for agencies"],
+      ["Startups and SaaS companies", "Internal tools, back-office automation, customer onboarding and support agents built around your product's data.", "/services/saas-product-development", "SaaS development"],
+      ["Professional services, accounting and CA firms", "Client onboarding, document collection, recurring work, reviews and billing in one practice platform.", "/practice-management-software-for-accounting-firms", "Practice platforms"],
+      ["Clinics, distributors and manufacturers", "Referrals, orders, inventory, production and dispatch connected, with AI reading documents and answering routine questions.", "/unified-business-platform", "Unified platforms"],
+      ["Founders outside India", "A senior team in India with working hours that overlap the UK, Europe, the Gulf and Singapore, invoiced in USD.", "/services/offshore-software-development-india", "Outsourcing to India"],
+    ],
+    own: ["The workflow map and blueprint, whatever you decide next", "Source code in your repository from the first week", "Workflows, prompts and agent rules exported and documented", "Database and cloud accounts in your company's name", "Hours saved measured against the audit baseline"],
+    notFor: "If you only need one or two simple automations between popular apps, a no-code tool on its own will do, and we will tell you so in the first call. If you want AI for its own sake without a process to improve, the blueprint will say that too. The approach pays off when work crosses many tools and people, and the business is growing.",
+    ranges: [
+      ["Workflow audit and automation blueprint", "₹50,000 – 1.5 lakh · $600 – 1,800"],
+      ["First automations or AI integration into existing software", "₹1.5 – 6 lakh · $2,000 – 7,000"],
+      ["Unified platform with AI orchestration", "₹10 lakh and above · $12,000 and above"],
+      ["Retained automation team after launch", "From ₹1.5 lakh a month · from $1,800 a month"],
+    ],
+    drivers: ["How many tools, automations and teams are involved", "Whether we consolidate into one platform or clean up existing workflows", "Which steps AI handles, and the approvals around them", "Systems that need custom connectors (Tally, legacy or in-house software)", "Data to migrate and hosting requirements"],
+    reading: [
+      ["/blog/how-to-automate-business-processes-with-ai", "How to automate business processes with AI", "A founder's step-by-step guide."],
+      ["/blog/workflow-automation-vs-rpa-vs-ai-agents", "Workflow automation, RPA or AI agents?", "Which one a business needs, with examples."],
+      ["/blog/ai-orchestration-layer-explained", "What an AI orchestration layer is", "Agents, rules and approvals in one flow."],
+      ["/blog/saas-vs-custom-software-build-vs-buy-2026", "SaaS seats or software you own?", "Build vs buy in the age of AI agents."],
+    ],
+    faqs: [
+      ["What is AI process automation?", "It is the redesign of a business process so software and AI agents handle the routine steps (moving data between tools, reading documents, drafting messages, updating records and chasing approvals) while people make the decisions. It differs from simple automation because AI handles steps that need reading or writing, within rules and with human approval."],
+      ["Do you provide AI integration services for our existing software?", "Yes. We integrate AI into existing CRMs, ERPs, portals, internal tools and databases: document reading, drafting, classification, search across your own data and agents that take actions with approval. Where a system has no API, we build a connector or an MCP server for it."],
+      ["How do you start with a new founder or business?", "With a paid workflow audit. We map how the business runs today (tools, automations, hand-offs and hours spent) and deliver a written automation blueprint with costs and a phased plan. You own it whether or not we build it."],
+      ["We have many Zapier, Make and n8n automations. Can you consolidate them?", "Yes. We list every automation and what depends on it, retire duplicates, and rebuild the rest either as one platform on one database or as clean, documented workflows in self-hosted n8n or custom code, switching over one process at a time so nothing breaks."],
+      ["Are you a consultant or do you build it too?", "Both, and that is the point. The same senior team that audits your workflow designs, builds, integrates and runs the result, so nothing is lost between a strategy document and the software."],
+      ["Do you work with founders and agencies outside India?", "Yes. We work with founders and agencies in the UK, Europe, the US, the UAE, Saudi Arabia, Singapore and Australia, with working hours that overlap most of the day outside the Americas, contracts signed online and invoices in USD."],
+      ["Can agencies resell your automation and AI work?", "Yes. We deliver automation, AI agents and integrations under your agency's brand, with an NDA and no contact with your clients unless you want it."],
+      ["How long does it take?", "A workflow audit and blueprint takes two to four weeks. First automations or AI integrations go live in four to eight weeks. A unified platform has its first workflows live in six to ten weeks, then grows in fortnightly releases."],
+    ],
+    cta: ["Book a workflow audit", "Tell us which tools your team uses and where the copying, chasing and checking happens. We reply with questions and a proposal for a fixed-price workflow audit."],
+    waText: "Hello Infovion, I'd like to discuss AI process automation for my business.",
+    contact: "unified-platform",
+  },
+
+  {
     slug: "unified-business-platform",
+    serviceType: "Unified business platform development",
     console: { initial: "accounting" },
     nav: "Unified platforms",
     trail: "Unified business platform",
@@ -87,6 +160,7 @@ export const PLATFORMS = [
 
   {
     slug: "practice-management-software-for-accounting-firms",
+    serviceType: "Practice management software development",
     console: { only: "accounting" },
     nav: "Accounting & CA firms",
     trail: "Practice platforms for accounting firms",

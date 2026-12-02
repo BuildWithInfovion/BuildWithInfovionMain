@@ -1,7 +1,7 @@
 {
  "/": {
-  "hash": "29fa84e802ff74da",
-  "date": "2026-11-30"
+  "hash": "36f538908980d2d7",
+  "date": "2026-12-02"
  },
  "/abdm-integration": {
   "hash": "92cb6d818fd9deb6",
@@ -15,12 +15,16 @@
   "hash": "1f261eea67abf860",
   "date": "2026-11-24"
  },
+ "/ai-process-automation": {
+  "hash": "9af489d4d97b31f4",
+  "date": "2026-12-02"
+ },
  "/app-development-cost-calculator": {
   "hash": "50782654f16b0299",
   "date": "2026-11-24"
  },
  "/blog": {
-  "hash": "4e04fd929d581c90",
+  "hash": "1e16f1232a837f68",
   "date": "2026-12-02"
  },
  "/blog/7-signs-your-school-needs-erp-software-india": {
@@ -28,7 +32,7 @@
   "date": "2026-12-02"
  },
  "/blog/ai-adoption-msme-india-2026": {
-  "hash": "1620c225989a5909",
+  "hash": "869b23fe0c7f910f",
   "date": "2026-12-02"
  },
  "/blog/ai-for-manufacturing-msmes-india": {
@@ -99,6 +103,10 @@
   "hash": "6634b0652641ca13",
   "date": "2026-12-02"
  },
+ "/blog/how-to-automate-business-processes-with-ai": {
+  "hash": "8c0e996887d78240",
+  "date": "2026-12-02"
+ },
  "/blog/how-to-choose-jewellery-software-india": {
   "hash": "1504497717efb5e6",
   "date": "2026-11-24"
@@ -136,7 +144,7 @@
   "date": "2026-11-24"
  },
  "/blog/model-context-protocol-mcp-for-business": {
-  "hash": "540de6e3de357bd9",
+  "hash": "f7444506072c8e21",
   "date": "2026-12-02"
  },
  "/blog/online-admission-management-for-schools-india-guide": {
@@ -212,7 +220,7 @@
   "date": "2026-11-24"
  },
  "/blog/whatsapp-business-ai-agent-vs-custom-ai-agent": {
-  "hash": "c88e4fd8cbf4f64b",
+  "hash": "6fc409f878ab29f7",
   "date": "2026-12-02"
  },
  "/blog/why-every-k12-school-in-india-needs-a-parent-portal": {
@@ -220,7 +228,7 @@
   "date": "2026-11-24"
  },
  "/blog/workflow-automation-vs-rpa-vs-ai-agents": {
-  "hash": "3c29be0682d10da6",
+  "hash": "f6098f7b0537f0ec",
   "date": "2026-12-02"
  },
  "/case-studies": {
@@ -276,7 +284,7 @@
   "date": "2026-11-30"
  },
  "/dpdp-compliance": {
-  "hash": "8b37effaaf73560a",
+  "hash": "8f38e42aecfe1335",
   "date": "2026-12-02"
  },
  "/dubai-gold-price-calculator": {
@@ -484,36 +492,36 @@
   "date": "2026-11-24"
  },
  "/offshore-software-development-australia": {
-  "hash": "df906efc53f11a8d",
-  "date": "2026-11-24"
+  "hash": "8c2042eb5769fbf4",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-canada": {
-  "hash": "2f397fd7af554d8b",
-  "date": "2026-11-24"
+  "hash": "841c566f67ae716a",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-dubai-uae": {
-  "hash": "d6f6f7253ebfa16f",
-  "date": "2026-11-24"
+  "hash": "718b422eef17a921",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-europe": {
-  "hash": "06b77415a8f03602",
-  "date": "2026-11-24"
+  "hash": "5c7836ca5c15df7d",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-saudi-arabia": {
-  "hash": "b87f0fb95c51cb34",
-  "date": "2026-11-24"
+  "hash": "7d7fa87b885722bb",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-singapore": {
-  "hash": "91126ade5b958b50",
-  "date": "2026-11-30"
+  "hash": "dc840a836adb9301",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-uk": {
-  "hash": "ce33c827247cfe6b",
-  "date": "2026-11-24"
+  "hash": "054bf76c1ac5ca57",
+  "date": "2026-12-02"
  },
  "/offshore-software-development-usa": {
-  "hash": "b4ec1fae15538e51",
-  "date": "2026-11-24"
+  "hash": "d11c79831742f25e",
+  "date": "2026-12-02"
  },
  "/old-gold-purchase-voucher-format": {
   "hash": "5f50f090763b0094",
@@ -524,8 +532,8 @@
   "date": "2026-11-24"
  },
  "/practice-management-software-for-accounting-firms": {
-  "hash": "6b0550b5e18a452f",
-  "date": "2026-11-30"
+  "hash": "0eee0209b72cc6b5",
+  "date": "2026-12-02"
  },
  "/privacy-policy": {
   "hash": "5af8e13d6b2263eb",
@@ -588,8 +596,8 @@
   "date": "2026-12-02"
  },
  "/services/ai-automation": {
-  "hash": "5baab6fb34747fb2",
-  "date": "2026-11-30"
+  "hash": "e4a1d940703b40c3",
+  "date": "2026-12-02"
  },
  "/services/api-integration": {
   "hash": "9a84a245252f8cbc",
@@ -708,8 +716,8 @@
   "date": "2026-11-30"
  },
  "/unified-business-platform": {
-  "hash": "bb11d90d434571a6",
-  "date": "2026-11-30"
+  "hash": "fe6e4313fbf27d9d",
+  "date": "2026-12-02"
  },
  "/videos": {
   "hash": "3ff0639325899059",
@@ -772,11 +780,11 @@
   "date": "2026-11-24"
  },
  "/white-label-software-development": {
-  "hash": "75208f6ce02f5e50",
-  "date": "2026-11-30"
+  "hash": "7b5307b57c81e151",
+  "date": "2026-12-02"
  },
  "/why-infovion": {
-  "hash": "c87330a8f6405334",
-  "date": "2026-11-30"
+  "hash": "42ec2090b774107f",
+  "date": "2026-12-02"
  }
 }

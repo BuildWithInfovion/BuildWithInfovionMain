@@ -38,7 +38,8 @@ export default function PlatformPage({ slug }) {
     "@type": "Service",
     "@id": `${SITE}${path}#service`,
     name: p.h1,
-    serviceType: p.nav === "Unified platforms" ? "Unified business platform development" : "Practice management software development",
+    serviceType: p.serviceType,
+    ...(p.audience ? { audience: { "@type": "BusinessAudience", audienceType: p.audience } } : {}),
     description: p.answer,
     provider: { "@id": ORG_ID },
     areaServed: [{ "@type": "Country", name: "India" }, { "@type": "Country", name: "Singapore" }, { "@type": "Country", name: "United Arab Emirates" }, { "@type": "Country", name: "United Kingdom" }, { "@type": "Country", name: "United States" }],
@@ -54,6 +55,9 @@ export default function PlatformPage({ slug }) {
         <meta property="og:title" content={p.title} />
         <meta property="og:description" content={p.description} />
         <meta property="og:url" content={`${SITE}${path}`} />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:title" content={p.title} />
+        <meta name="twitter:description" content={p.description} />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
       </Helmet>
 
