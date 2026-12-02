@@ -16,7 +16,7 @@
   "date": "2026-11-24"
  },
  "/ai-process-automation": {
-  "hash": "9af489d4d97b31f4",
+  "hash": "259daf7db718e821",
   "date": "2026-12-02"
  },
  "/app-development-cost-calculator": {
@@ -546,6 +546,10 @@
  "/products": {
   "hash": "205875b3ea7c881b",
   "date": "2026-11-24"
+ },
+ "/questions": {
+  "hash": "a046b1dc9d290637",
+  "date": "2026-12-02"
  },
  "/react-development-company": {
   "hash": "fdd71253682cc656",

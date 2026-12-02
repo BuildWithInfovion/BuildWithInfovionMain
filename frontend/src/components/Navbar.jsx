@@ -19,6 +19,7 @@ const LIGHT_PAGES = ["/privacy-policy", "/terms-of-service"];
 const COMPANY_LINKS = [
   ["/about", "About us", "Who we are and how we work"],
   ["/why-infovion", "Why Infovion", "How we compare, and the proof"],
+  ["/questions", "Questions, answered", "AI, automation, costs and choosing a partner"],
   ["/how-we-work", "How we work", "Process, engagement models, guarantees"],
   ["/case-studies", "Our work", "Case studies and solution blueprints"],
   ["/free-tools", "Free tools", "Cost calculators, formats, certificates"],

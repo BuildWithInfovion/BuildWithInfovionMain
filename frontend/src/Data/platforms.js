@@ -88,6 +88,7 @@ export const PLATFORMS = [
     ],
     drivers: ["How many tools, automations and teams are involved", "Whether we consolidate into one platform or clean up existing workflows", "Which steps AI handles, and the approvals around them", "Systems that need custom connectors (Tally, legacy or in-house software)", "Data to migrate and hosting requirements"],
     reading: [
+      ["/questions", "Questions founders ask, answered", "How to start, which tools, costs, choosing a partner."],
       ["/blog/how-to-automate-business-processes-with-ai", "How to automate business processes with AI", "A founder's step-by-step guide."],
       ["/blog/workflow-automation-vs-rpa-vs-ai-agents", "Workflow automation, RPA or AI agents?", "Which one a business needs, with examples."],
       ["/blog/ai-orchestration-layer-explained", "What an AI orchestration layer is", "Agents, rules and approvals in one flow."],

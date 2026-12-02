@@ -25,6 +25,7 @@ const Solution = lazy(() => import("./pages/company/Solutions"));
 const Cyvion = lazy(() => import("./pages/cyvion/Cyvion"));
 const PlatformPage = lazy(() => import("./pages/company/PlatformPage"));
 const WhyInfovion = lazy(() => import("./pages/company/WhyInfovion"));
+const Questions = lazy(() => import("./pages/company/Questions"));
 // Free planning calculators for software buyers
 const AppCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.AppCostCalculatorPage })));
 const SoftwareCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.SoftwareCostCalculatorPage })));
@@ -261,6 +262,7 @@ export function AppRoutes() {
             <Route path="/company-profile" element={<CompanyProfile />} />
             <Route path="/about" element={<About />} />
             <Route path="/why-infovion" element={<WhyInfovion />} />
+            <Route path="/questions" element={<Questions />} />
             <Route path="/contact" element={<Contact />} />
 
             <Route path="/school-management-software" element={<SchoolHome />} />

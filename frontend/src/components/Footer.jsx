@@ -45,6 +45,7 @@ const PRODUCT_LINKS = [
 const COMPANY_LINKS = [
   ["/about", "About us"],
   ["/why-infovion", "Why Infovion"],
+  ["/questions", "Questions, answered"],
   ["/how-we-work", "How we work"],
   ["/case-studies", "Our work"],
   ["/free-tools", "Free tools"],
