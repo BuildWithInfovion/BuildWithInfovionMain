@@ -5,7 +5,7 @@ import { ArrowRight, ChevronRight, Clock3, PlayCircle } from "lucide-react";
 import { Aurora, GhostButton, GlowButton, Kicker } from "../components/fx/Fx";
 import { SITE, VIDEOS, clock, videoFile, videoPoster, videoSchema } from "../Data/videos";
 import { VIDEO_GUIDES } from "../Data/videoGuides";
-import { faqSchema } from "../lib/seo";
+import { faqSchema, fitTitle } from "../lib/seo";
 
 function VideoCard({ v }) {
   return (
@@ -108,7 +108,7 @@ export function VideoWatch() {
   return (
     <div className="bg-ink">
       <Helmet>
-        <title>{v.seoTitle || `${v.title} | Infovion video`}</title>
+        <title>{v.seoTitle || fitTitle(v.title, " | Infovion video")}</title>
         <meta name="description" content={v.description} />
         <link rel="canonical" href={url} />
         <meta property="og:type" content="video.other" />

@@ -97,7 +97,7 @@ export default function ToolSprawl({ className = "" }) {
         ))}
       </div>
 
-      <div ref={ref} aria-hidden="true" className={`ts relative mt-5 w-full overflow-hidden rounded-2xl border border-white/[0.08] bg-[#080b11] ${wide ? "aspect-[1000/620]" : "aspect-[380/780]"}`} data-unified={unified ? "" : undefined} data-live={live ? "" : undefined}>
+      <div ref={ref} aria-hidden="true" data-dark="" className={`ts relative mt-5 w-full overflow-hidden rounded-2xl border border-white/[0.08] bg-[#080b11] ${wide ? "aspect-[1000/620]" : "aspect-[380/780]"}`} data-unified={unified ? "" : undefined} data-live={live ? "" : undefined}>
         <div className="absolute inset-0 opacity-60" style={{ backgroundImage: "radial-gradient(rgba(148,163,184,.12) 1px, transparent 1px)", backgroundSize: "22px 22px" }} />
 
         {/* copy-paste arrows (today) */}

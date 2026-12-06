@@ -46,7 +46,7 @@ export default function Pricing() {
     <>
       <Helmet>
         <title>School ERP Pricing: ₹150 per Student per Year | Infovion</title>
-        <meta name="description" content="Simple pricing for Indian schools: ₹150 per student per year + GST, every module and portal included. No setup fee. 30-day free trial." />
+        <meta name="description" content="Simple pricing for Indian schools: ₹150 per student per year + GST, every module and all eight portals included. No setup fee. 30-day free trial, no card." />
         <link rel="canonical" href="https://www.infovion.in/school-management-software/pricing" />
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([["School management software", "/school-management-software"], ["Pricing", "/school-management-software/pricing"]]))}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

@@ -172,7 +172,7 @@ export const JMS_GUIDES = {
 
   // ── UAE ──────────────────────────────────────────────────────────────────
   "uae-vat-on-gold": {
-    title: "Is There VAT on Gold in Dubai? 24K, Jewellery, Tourist Refund",
+    title: "VAT on Gold in Dubai: 24K, Jewellery and Tourist Refund",
     description: "When VAT applies to gold in Dubai and the UAE: jewellery and making charges, 24K bars and coins, tourist refunds at the airport and the dealer reverse charge.",
     trail: "UAE VAT on gold",
     kicker: "Guide for UAE jewellers · VAT",

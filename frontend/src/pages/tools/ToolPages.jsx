@@ -11,7 +11,7 @@ export function LeavingCertificateTool() {
       toolKey="lc"
       seo={{
         title: "School Leaving Certificate (शाळा सोडल्याचा दाखला) Generator",
-        description: "Free school leaving certificate (शाळा सोडल्याचा दाखला) generator in Marathi or English, with date of birth in words. Print or save as PDF.",
+        description: "Free school leaving certificate (शाळा सोडल्याचा दाखला) generator in Marathi or English, with date of birth in words. Print or save as PDF, no sign-up needed.",
         h1: "शाळा सोडल्याचा दाखला — free Marathi Leaving Certificate generator",
         intro: "Fill in the student's details from the General Register and get a one-page Maharashtra School Leaving Certificate in Marathi, Marathi + English, or English — with the date of birth written in words for you. Print it or save it as a PDF. Free, no sign-up.",
         howTitle: "How to fill a school leaving certificate (LC)",
@@ -40,8 +40,8 @@ export function TransferCertificateTool() {
     <CertificateTool
       toolKey="tc"
       seo={{
-        title: "Transfer Certificate (TC) Format and Free Generator | Infovion",
-        description: "Free transfer certificate (TC) generator in the format CBSE and English-medium schools use, with date of birth in words. Print or save as PDF.",
+        title: "Transfer Certificate (TC) Format and Free Generator",
+        description: "Free transfer certificate (TC) generator in the format CBSE and English-medium schools use, with date of birth in words. Print or save as PDF, no sign-up.",
         h1: "Free Transfer Certificate (TC) generator for schools",
         intro: "Make a one-page school Transfer Certificate in the standard format — date of birth in words is written for you, then print it on your letterhead or save it as a PDF. Free, no sign-up, nothing uploaded.",
         howTitle: "How to fill a school transfer certificate",
@@ -71,7 +71,7 @@ export function BonafideCertificateTool() {
       toolKey="bonafide"
       seo={{
         title: "Bonafide Certificate Format and Free Generator | Infovion",
-        description: "Free bonafide certificate generator for schools: enter the student's name, class and purpose, then print on your letterhead or save as PDF.",
+        description: "Free bonafide certificate generator for schools: enter the student's name, class and purpose, then print on your letterhead or save as PDF. No sign-up.",
         h1: "Free bonafide certificate generator for school students",
         intro: "Parents ask for bonafide certificates for bank accounts, scholarships, passports and bus passes. Fill in a few details and print a clean one-page bonafide certificate — free, no sign-up.",
         howTitle: "How to write a bonafide certificate",
@@ -138,7 +138,7 @@ export function ToolsIndex() {
   return (
     <>
       <Helmet>
-        <title>Free Tools: App Cost, Gold Price, School Certificates | Infovion</title>
+        <title>Free Tools: App Cost, Gold Price, School Certificates</title>
         <meta name="description" content="Free online tools: app and software development cost calculators, AI automation ROI, gold price calculator, jewellery bill formats and school certificates." />
         <link rel="canonical" href={`${SITE}/free-tools`} />
         <meta property="og:title" content="Free tools by Infovion Technologies" />

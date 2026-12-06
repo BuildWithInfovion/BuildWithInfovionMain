@@ -164,19 +164,20 @@ const CRUMBS = {
 
 function NotFound() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-ink px-6">
+    <div className="flex min-h-[70vh] items-center justify-center px-6 py-32">
       <Helmet>
         <title>Page not found | Infovion Technologies</title>
         <meta name="description" content="This page does not exist. Visit Infovion Technologies for software development services, Infovion School ERP and Infovion JMS." />
         <meta name="robots" content="noindex" />
       </Helmet>
       <div className="text-center">
-        <h1 className="font-display text-8xl font-extrabold text-white/10">404</h1>
-        <p className="mt-2 text-xl text-slate-300">This page doesn't exist.</p>
+        <p className="font-mono text-[13px] text-[#64748B]">Error 404</p>
+        <h1 className="mt-3 text-4xl font-semibold tracking-[-0.03em] text-[#0F172A] sm:text-5xl">This page doesn't exist</h1>
+        <p className="mt-3 text-[16px] text-[#475569]">The address may be mistyped, or the page may have moved.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link to="/" className="rounded-full bg-gradient-to-r from-teal-400 via-cyan-400 to-indigo-400 px-6 py-3 font-semibold text-[#04121a]">Go to the homepage</Link>
-          <Link to="/services" className="rounded-full glass px-6 py-3 font-semibold text-white">Our services</Link>
-          <Link to="/school-management-software" className="rounded-full glass px-6 py-3 font-semibold text-white">School ERP</Link>
+          <Link to="/" className="btn-a px-6 py-3 text-[14px]">Go to the homepage</Link>
+          <Link to="/services" className="btn-b px-6 py-3 text-[14px]">Our services</Link>
+          <Link to="/school-management-software" className="btn-b px-6 py-3 text-[14px]">School ERP</Link>
         </div>
       </div>
     </div>
@@ -219,13 +220,17 @@ export function AppRoutes() {
         <meta property="og:site_name" content="Infovion Technologies" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:image" content={ogImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Infovion Technologies, software development company in India" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Infovion Technologies — Software Development Company in India" />
         <meta name="twitter:description" content="Custom software, web & mobile apps, ERP, SaaS and AI automation for clients across India and abroad. Makers of Infovion School ERP, JMS and Cyvion." />
         <meta name="twitter:image" content={ogImage} />
+        <meta name="twitter:image:alt" content="Infovion Technologies, software development company in India" />
 
-        <meta name="theme-color" content="#05070D" />
+        <meta name="theme-color" content={productOf(pathname) === "cyvion" ? "#05070D" : "#FAF9F6"} />
         <script type="application/ld+json">{JSON.stringify(globalSchema)}</script>
         {CRUMBS[pathname.replace(/\/+$/, "")] && <script type="application/ld+json">{JSON.stringify(breadcrumbSchema(CRUMBS[pathname.replace(/\/+$/, "")]))}</script>}
       </Helmet>

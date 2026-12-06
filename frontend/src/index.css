@@ -53,15 +53,15 @@
 
 @layer base {
   html {
-    background-color: #000105;
+    background-color: #FAF9F6;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
 
   body {
     color: #0B1220;
-    /* Near-black base: the brand animation plays on top of it (true black at its edges) */
-    background-color: #000105;
+    /* Light canvas; Cyvion pages paint their own dark background (layouts/MainLayout.jsx) */
+    background-color: #FAF9F6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     font-feature-settings: "kern" 1, "liga" 1;
@@ -626,3 +626,202 @@ h3.font-display, h4.font-display, p.font-display, span.font-display, dd.font-dis
 .ts-flow { animation: tsFlow 1.6s linear infinite paused; }
 @keyframes tsFlow { to { stroke-dashoffset: 12; } }
 @media (prefers-reduced-motion: reduce) { .ts-flow { animation: none; } .ts-wires { transition: none; } }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   ARCHITECTURAL LIGHT SYSTEM (December 2026)
+   Warm off-white canvas, charcoal ink, white elevated surfaces, 1px structural hairlines and
+   one accent (the logo's orbit blue, deepened to pass AA). Geist for type with tight display
+   tracking; JetBrains Mono only for indices, telemetry, codes and status tags.
+   Every page except Cyvion sits inside .lt (layouts/MainLayout.jsx). Cyvion keeps its own dark
+   product world. Inside .lt, anything marked [data-dark] (product screens, the one dark section)
+   gets the dark tokens back.
+   ════════════════════════════════════════════════════════════════════════════ */
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 100 800; font-display: swap; src: url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 100 800; font-display: swap; src: url(/fonts/jetbrains-mono-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+.font-mono, .mock-ui { font-family: "JetBrains Mono", "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+html.lt-doc, html.lt-doc body { background-color: #FAF9F6; }
+.lt {
+  --bg: #FAF9F6; --surface: #FFFFFF; --surface-2: #F4F3EF;
+  --ink: #0F172A; --muted: #475569; --subtle: #64748B;
+  --line: #E2E8F0; --line-strong: #CBD5E1;
+  --brand: #0B66B8; --brand-deep: #084F8F; --orbit: #0A7BD1;
+  --ease: cubic-bezier(.215, .61, .355, 1); /* power3.out */
+  background-color: var(--bg);
+  color: var(--muted);
+}
+.lt [data-dark], .lt .is-dark {
+  --bg: #0B1120; --surface: #0F172A; --surface-2: #111A2E;
+  --ink: #F4F6F8; --muted: #A3ADBD; --subtle: #8792A3;
+  --line: rgba(255,255,255,.09); --line-strong: rgba(255,255,255,.18);
+  --brand: #7CC4FF; --orbit: #38B6FF;
+}
+.lt ::selection { background-color: #0B66B8; color: #fff; }
+.lt h1, .lt h2 { letter-spacing: -0.03em; }
+
+/* ── Logo (components/site/InfovionLogo.jsx) ─────────────────────────────── */
+.ivl { display: block; overflow: visible; }
+.ivl-orbit { stroke-dasharray: 98.8 101.2; stroke-dashoffset: 0; }
+.ivl-orbit.ivl-anim { animation: ivl-draw .5s cubic-bezier(.215,.61,.355,1) .05s both; }
+@keyframes ivl-draw { from { stroke-dashoffset: 98.8; } to { stroke-dashoffset: 0; } }
+.ivl-brace { transform-box: fill-box; transform-origin: 50% 50%; transition: transform .45s cubic-bezier(.215,.61,.355,1); }
+.ivl-brace.ivl-anim { animation: ivl-open .5s cubic-bezier(.215,.61,.355,1) .12s both; }
+@keyframes ivl-open { from { clip-path: inset(50% 0 50% 0); } to { clip-path: inset(0 0 0 0); } }
+.ivl-letter { transform-box: fill-box; animation: ivl-rise .5s cubic-bezier(.215,.61,.355,1) both; animation-delay: calc(.18s + var(--i, 0) * .04s); }
+@keyframes ivl-rise { from { transform: translateY(105%); } to { transform: none; } }
+.ivl-mark { transform-box: fill-box; transform-origin: 50% 50%; transition: transform .45s cubic-bezier(.215,.61,.355,1); }
+/* Hover: the braces open a little round the orbit, as if making room. Transform only. */
+@media (hover: hover) and (pointer: fine) {
+  .logo-link:hover .ivl-brace-l, .logo-link:focus-visible .ivl-brace-l { transform: translateX(-4.5%); }
+  /* the right brace is drawn rotated 180°, so its own x axis points left */
+  .logo-link:hover .ivl-brace-r, .logo-link:focus-visible .ivl-brace-r { transform: translateX(-4.5%); }
+  .logo-link:hover .ivl-mark { transform: rotate(-1.2deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ivl-orbit.ivl-anim, .ivl-brace.ivl-anim, .ivl-letter { animation: none !important; }
+  .ivl-brace, .ivl-mark { transition: none; }
+}
+
+/* ── Header (components/Navbar.jsx) ──────────────────────────────────────── */
+.hdr { --h-bg: rgba(250,249,246,0); --h-ink: #0F172A; --h-muted: #475569; --h-line: transparent; --orbit: #0A7BD1; color: var(--h-ink); }
+.hdr[data-theme="dark"] { --h-ink: #F4F6F8; --h-muted: #B6C0CE; --orbit: #38B6FF; }
+.hdr[data-solid] { --h-bg: #FAF9F6; --h-line: #E2E8F0; }
+.hdr[data-theme="dark"][data-solid] { --h-bg: #05070D; --h-line: rgba(148,163,184,.16); }
+.hdr-bar { background: var(--h-bg); border-bottom: 1px solid var(--h-line); transition: background-color .3s ease, border-color .3s ease; }
+.hdr-row { height: 76px; transition: height .35s cubic-bezier(.215,.61,.355,1); }
+.hdr[data-compact] .hdr-row { height: 60px; }
+.hdr-logo { height: 34px; width: auto; transform-origin: 0 50%; transition: transform .35s cubic-bezier(.215,.61,.355,1); }
+.hdr[data-compact] .hdr-logo { transform: scale(.86); }
+.hdr-link { color: var(--h-muted); transition: color .2s ease; }
+.hdr-link:hover, .hdr-link[aria-expanded="true"], .hdr-link.active { color: var(--h-ink); }
+.hdr-cta { background: #0B66B8; color: #fff; border-radius: 6px; transition: background-color .2s ease; }
+.hdr-cta:hover { background: #084F8F; }
+.hdr-quick { color: var(--h-muted); border: 1px solid var(--h-line-strong, #CBD5E1); border-radius: 6px; transition: color .2s, border-color .2s; }
+.hdr[data-theme="dark"] .hdr-quick { --h-line-strong: rgba(255,255,255,.2); }
+.hdr-quick:hover { color: var(--h-ink); border-color: currentColor; }
+.hdr-menu { background: #fff; border: 1px solid #E2E8F0; border-radius: 6px; box-shadow: 0 24px 48px -24px rgba(15,23,42,.18); color: #0F172A; }
+.hdr[data-theme="dark"] .hdr-menu { background: #070a12; border-color: rgba(255,255,255,.1); color: #F4F6F8; box-shadow: 0 30px 80px -20px rgba(0,0,0,.8); }
+.hdr-menu-item { border-radius: 4px; transition: background-color .15s ease; }
+.hdr-menu-item:hover, .hdr-menu-item:focus-visible { background: #F4F3EF; }
+.hdr[data-theme="dark"] .hdr-menu-item:hover { background: rgba(255,255,255,.05); }
+.hdr-sub { border-top: 1px solid var(--h-line, #E2E8F0); background: var(--h-bg); }
+.hdr[data-theme="light"]:not([data-solid]) .hdr-sub { border-top-color: #E2E8F0; background: rgba(250,249,246,.9); }
+
+/* ── Grid, hairlines, indices ────────────────────────────────────────────── */
+.arch-wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 20px; }
+@media (min-width: 640px) { .arch-wrap { padding-inline: 32px; } }
+.arch-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; }
+/* The page frame: two vertical rails, sections ruled between them, a registration tick where
+   each rule meets a rail. Structural, like a drawing sheet. */
+.arch-frame { position: relative; max-width: 1280px; margin-inline: auto; border-inline: 1px solid #E2E8F0; }
+.arch-sec { position: relative; border-top: 1px solid #E2E8F0; }
+.arch-sec::before, .arch-sec::after { content: ""; position: absolute; top: -4px; width: 7px; height: 7px; border: 1px solid #CBD5E1; background: #FAF9F6; }
+.arch-sec::before { left: -4px; } .arch-sec::after { right: -4px; }
+.arch-sec.is-dark::before, .arch-sec.is-dark::after { background: #0B1120; border-color: rgba(255,255,255,.25); }
+@media (max-width: 639px) { .arch-frame { border-inline: 0; } .arch-sec::before, .arch-sec::after { display: none; } }
+.idx { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; line-height: 1; letter-spacing: .02em; color: #64748B; font-feature-settings: "zero" 1; }
+.is-dark .idx { color: #8792A3; }
+.tag { display: inline-flex; align-items: center; gap: 6px; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11px; line-height: 1; padding: 5px 7px; border: 1px solid #E2E8F0; border-radius: 3px; color: #475569; background: #fff; }
+.tag-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #0E9F6E; }
+.display { font-family: "Geist", "Geist Fallback", system-ui, sans-serif; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); }
+.surface { background: #fff; border: 1px solid #E2E8F0; border-radius: 6px; }
+.is-dark .surface { background: #0F172A; border-color: rgba(255,255,255,.1); }
+
+/* Buttons (sharp, flat, one accent) */
+.lt .btn-primary, .btn-a { background: #0B66B8; color: #fff; border-radius: 6px; font-weight: 500; transition: background-color .2s ease, transform .2s ease; }
+.lt .btn-ghost, .btn-b { background: #fff; color: #0F172A; border: 1px solid #CBD5E1; border-radius: 6px; font-weight: 500; transition: border-color .2s ease, background-color .2s ease; }
+@media (hover: hover) and (pointer: fine) {
+  .lt .btn-primary:hover, .btn-a:hover { background: #084F8F; }
+  .lt .btn-ghost:hover, .btn-b:hover { border-color: #0F172A; background: #fff; }
+}
+.lt [data-dark] .btn-ghost, .is-dark .btn-b { background: transparent; color: #F4F6F8; border-color: rgba(255,255,255,.22); }
+.lt [data-dark] .btn-ghost:hover, .is-dark .btn-b:hover { border-color: #fff; background: transparent; }
+.lt :focus-visible { outline: 2px solid #0B66B8; outline-offset: 2px; }
+.lt [data-dark] :focus-visible, .is-dark :focus-visible { outline-color: #7CC4FF; }
+
+/* Masked line reveal for headings: text is in the HTML and visible without JavaScript; only its
+   position animates (yPercent 100 → 0, power3.out), and it starts partly in view so the first
+   frame already paints it */
+.mask-line { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.mask-line > span { display: block; animation: mask-up .9s cubic-bezier(.215,.61,.355,1) both; animation-delay: calc(var(--i, 0) * 70ms + 80ms); }
+@keyframes mask-up { from { transform: translate3d(0, 70%, 0); } to { transform: none; } }
+.fade-in-up { animation: fade-in-up .8s cubic-bezier(.215,.61,.355,1) both; animation-delay: var(--d, 0ms); }
+@keyframes fade-in-up { from { opacity: .01; transform: translate3d(0, 14px, 0); } to { opacity: 1; transform: none; } }
+/* Run-once staggered reveals (lib/motion.js useStagger): only blocks below the fold after load
+   are marked data-pending; without JavaScript nothing is hidden */
+[data-stagger][data-pending] > * { opacity: 0; transform: translate3d(0, 16px, 0); }
+[data-stagger][data-pending][data-in] > * { opacity: 1; transform: none; transition: opacity .7s cubic-bezier(.215,.61,.355,1), transform .7s cubic-bezier(.215,.61,.355,1); transition-delay: calc(var(--s, 0) * 70ms); }
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .mask-line > span, .fade-in-up { animation: none !important; }
+  [data-stagger][data-pending] > * { opacity: 1 !important; transform: none !important; }
+}
+
+/* ── Legacy classes on the light theme ───────────────────────────────────── */
+.lt .panel { background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+@media (hover: hover) and (pointer: fine) { .lt a.panel:hover, .lt .panel.lift:hover { border-color: #94A3B8; } }
+.lt .glass, .lt .bg-cell, .lt .mesh { background: #fff; border-color: var(--line); }
+.lt .text-gradient-aurora { color: #64748B; }
+.lt .kicker-pill { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; font-weight: 500; color: #0B66B8; letter-spacing: .01em; }
+.lt .text-outline { -webkit-text-stroke: 1px rgba(15,23,42,.25); }
+.lt .icon-chip { color: #64748B; }
+.lt .stat-num { color: #0F172A; }
+.lt .scroll-progress { background: #0B66B8; box-shadow: none; height: 2px; }
+.lt .hero-cue { background: #E2E8F0; }
+.lt .rounded-3xl, .lt .rounded-2xl, .lt .rounded-\[22px\] { border-radius: 8px; }
+.lt .rounded-xl { border-radius: 6px; }
+.lt [data-dark].rounded-xl, .lt [data-dark] .rounded-xl { border-radius: 8px; }
+.lt .article-dark { color: #334155; }
+.lt .article-dark p, .lt .article-dark li, .lt .article-dark td { color: #334155 !important; }
+.lt .article-dark h2, .lt .article-dark h3, .lt .article-dark strong, .lt .article-dark b, .lt .article-dark th { color: #0F172A !important; }
+.lt .article-dark a { color: #0B66B8 !important; }
+.lt .article-dark li::marker { color: #0B66B8; }
+.lt .article-dark blockquote { border-left-color: #0B66B8; color: #1E293B; background: #fff; border-radius: 0 4px 4px 0; }
+.lt .article-dark th, .lt .article-dark td { border-color: #E2E8F0; }
+.lt .article-dark th { background: #F4F3EF; }
+.lt .article-dark [class*="bg-"] { background-color: #fff !important; }
+.lt .article-dark [class*="border-"] { border-color: #E2E8F0 !important; }
+.lt .article-dark small { color: #64748B; }
+
+/* ── Footer (components/Footer.jsx) ──────────────────────────────────────── */
+.ftr { --f-bg: #F4F3EF; --f-ink: #0F172A; --f-text: #475569; --f-line: #E2E8F0; --f-word: #E4E1DA; --orbit: #0A7BD1; background: var(--f-bg); color: var(--f-text); border-top: 1px solid var(--f-line); }
+.ftr[data-theme="dark"] { --f-bg: #03050A; --f-ink: #F4F6F8; --f-text: #A3ADBD; --f-line: rgba(255,255,255,.09); --f-word: rgba(255,255,255,.06); --orbit: #38B6FF; }
+.ftr-ink, .ftr-strong { color: var(--f-ink); }
+.ftr-line { border-color: var(--f-line); }
+.ftr-row { border-color: var(--f-line); }
+.ftr-sep { color: var(--f-line); }
+.ftr[data-theme="light"] .ftr-sep { color: #94A3B8; }
+.ftr-link { color: var(--f-text); text-decoration-color: transparent; transition: color .15s ease; }
+.ftr-link:hover { color: var(--f-ink); text-decoration: underline; text-underline-offset: 3px; }
+.ftr-link.ftr-strong { color: var(--f-ink); }
+.ftr-icon { border-color: var(--f-line); color: var(--f-text); transition: color .15s, border-color .15s; }
+.ftr-icon:hover { color: var(--f-ink); border-color: var(--f-ink); }
+.ftr .idx { color: var(--f-text); }
+.ftr-word { color: var(--f-word); }
+.ftr-word svg { overflow: hidden; }
+.ftr :focus-visible { outline: 2px solid #0B66B8; outline-offset: 2px; }
+.ftr[data-theme="dark"] :focus-visible { outline-color: #7CC4FF; }
+
+/* ---- Unified platforms canvas (React Flow, dark section) ---- */
+.pf-canvas .react-flow__node { font-family: inherit; }
+.pf-tool, .pf-layer { background: #0F172A; }
+.pf-orch { background: #0D1B2E; }
+.pf-scan { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(124,196,255,.14) 50%, transparent); width: 40%; transform: translateX(-110%); animation: pf-scan 3.2s cubic-bezier(.215,.61,.355,1) infinite; }
+@keyframes pf-scan { to { transform: translateX(260%); } }
+.react-flow__node.pf-enter { animation: pf-enter .45s cubic-bezier(.215,.61,.355,1) both; }
+@keyframes pf-enter { from { opacity: 0; transform: translateY(6px); } }
+.pf-canvas .react-flow__node.selected .pf-tool, .pf-canvas .react-flow__node:focus-visible .pf-tool { outline: 1px solid #7CC4FF; outline-offset: 2px; }
+.pf-canvas .react-flow__edge-text { font-family: "JetBrains Mono", ui-monospace, monospace; }
+.pf-canvas .react-flow__edge-path { transition: opacity .3s ease; }
+.pf-canvas .react-flow__attribution { background: transparent; padding: 2px 6px; }
+.pf-canvas .react-flow__attribution a { color: #64748B; font-size: 9px; }
+.pf-canvas .react-flow__node { cursor: grab; }
+@media (prefers-reduced-motion: reduce) {
+  .pf-scan { animation: none; opacity: 0; }
+  .react-flow__node.pf-enter { animation: none; }
+  .pf-canvas .react-flow__edge.animated path { animation: none; }
+}

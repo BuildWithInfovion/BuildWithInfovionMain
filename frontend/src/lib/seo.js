@@ -5,6 +5,9 @@ export const abs = (path) => (path.startsWith("http") ? path : `${SITE}${path ==
 
 export const ORG_ID = `${SITE}/#organization`;
 
+/** A page title with the brand suffix only when the whole still fits in 60 characters. */
+export const fitTitle = (base, suffix = " | Infovion") => ((base + suffix).length <= 60 ? base + suffix : base);
+
 /** [["Services", "/services"], ["Web development", "/services/web-development"]] → BreadcrumbList */
 export const breadcrumbSchema = (trail) => ({
   "@context": "https://schema.org",

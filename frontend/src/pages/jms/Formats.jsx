@@ -19,7 +19,7 @@ const FORMATS = {
   "jewellery-bill-format": {
     kind: "bill",
     name: "Jewellery GST bill format",
-    title: "Gold Jewellery Bill Format with GST: Free PDF & Excel | Infovion",
+    title: "Gold Jewellery Bill Format with GST: Free PDF & Excel",
     description: "Free jewellery GST bill format: your shop name and GSTIN, HSN, HUID, weight, rate, making charges, 3% GST, old gold and amount in words. Print, PDF or Excel.",
     h1: "Jewellery bill format with GST",
     sub: "A GST tax invoice for a jewellery shop, worked out as you type: weight × rate, making charges, stones, discount, 3% GST split into CGST and SGST (or IGST), old gold and advance, and the amount in words. Print it, save it as a PDF, print a blank pad with your shop's name, or download it for Excel.",
@@ -48,7 +48,7 @@ const FORMATS = {
   "jewellery-estimate-format": {
     kind: "estimate",
     name: "Jewellery estimate format",
-    title: "Jewellery Estimate Format: Free Printable and Excel | Infovion",
+    title: "Jewellery Estimate Format: Free Printable and Excel",
     description: "Free jewellery estimate (quotation) format with your shop's name: weight, today's rate, making charges and estimated GST. Print, save as PDF or download Excel.",
     h1: "Jewellery estimate format",
     sub: "A clear written estimate for a customer who is still deciding or has placed an order: weight, today's rate, making charges, stones and the estimated GST, with the date the rate applies to. Print it, save it as a PDF, or download it for Excel.",
@@ -71,8 +71,8 @@ const FORMATS = {
   "girvi-receipt-format": {
     kind: "girvi",
     name: "Girvi receipt format",
-    title: "Girvi Receipt Format (Gahan Pavti): Free PDF and Excel | Infovion",
-    description: "Free girvi (gahan) receipt format: pledger, ID, ornaments with weight and purity, loan, interest rate, due date, terms and a release slip. Hindi, Marathi, English.",
+    title: "Girvi Receipt Format (Gahan Pavti): Free PDF and Excel",
+    description: "Free girvi (gahan) receipt format: pledger, ID, ornaments with weight and purity, loan, interest, due date, terms and a release slip. Hindi, Marathi, English.",
     h1: "Girvi receipt format",
     sub: "A girvi (gahan) pledge receipt with your shop's name: the pledger and their ID, each ornament with its weight and purity, the loan in figures and words, the monthly interest and due date, the terms, and a release slip at the bottom. In English, English + हिन्दी or English + मराठी.",
     answerQ: "What should a girvi receipt contain?",
@@ -96,7 +96,7 @@ const FORMATS = {
   "old-gold-purchase-voucher-format": {
     kind: "oldGold",
     name: "Old gold purchase voucher format",
-    title: "Old Gold Purchase Bill Format: Free Voucher, PDF, Excel | Infovion",
+    title: "Old Gold Purchase Bill Format: Free Voucher, PDF, Excel",
     description: "Free old gold purchase voucher for jewellers: seller and ID, gross and less weight, touch, fine gold, 24K rate, deduction, amount paid and seller's declaration.",
     h1: "Old gold purchase voucher format",
     sub: "For buying old gold from a customer: the seller and their ID, each piece's gross weight, stones and dirt deducted, the tested touch and fine weight, the 24K rate, your deduction, the amount paid in words, and the seller's declaration that the gold is theirs.",
@@ -119,8 +119,8 @@ const FORMATS = {
   "karigar-issue-slip-format": {
     kind: "karigar",
     name: "Karigar issue and receipt slip",
-    title: "Karigar Slip Format: Gold Issue and Receipt, Fine Gold | Infovion",
-    description: "Free karigar slip format: gold issued with weight, touch and fine gold, work received with wastage, fine gold credited, balance with the karigar and labour payable.",
+    title: "Karigar Slip Format: Gold Issue and Receipt, Fine Gold",
+    description: "Free karigar slip format: gold issued with weight, touch and fine gold, work received with wastage, fine gold credited, and the balance with the karigar.",
     h1: "Karigar issue and receipt slip format",
     sub: "One slip for every job given to a karigar: the gold issued in weight, touch and fine gold, the work received back with the agreed wastage, the fine gold credited, the balance still with the karigar, and the labour payable.",
     answerQ: "How is a karigar's fine gold balance worked out?",
@@ -143,8 +143,8 @@ const FORMATS = {
   "uae-jewellery-tax-invoice-format": {
     kind: "uae",
     name: "UAE jewellery tax invoice format",
-    title: "UAE Jewellery Tax Invoice Format: AED, 5% VAT, TRN | Infovion",
-    description: "Free UAE VAT tax invoice for jewellery shops: TRN, AED rate per gram by karat, making, stones, 5% VAT, reverse charge for dealers, amount in words. Print or Excel.",
+    title: "UAE Jewellery Tax Invoice Format: AED, 5% VAT, TRN",
+    description: "Free UAE VAT tax invoice for jewellery shops: TRN, AED rate per gram by karat, making, stones, 5% VAT, reverse charge for dealers and amount in words.",
     h1: "UAE jewellery tax invoice format",
     sub: "A VAT tax invoice for jewellery shops in Dubai and across the UAE: your TRN, the customer's TRN for business buyers, each piece by karat, weight and AED rate per gram, making and stones, 5% VAT on the full value, old gold, and the amount in words. With a reverse-charge option for sales to registered dealers.",
     answerQ: "What must a UAE tax invoice for jewellery show?",
@@ -423,7 +423,7 @@ function FormatTool({ slug }) {
             <iframe title={`${f.name} preview`} srcDoc={html} className="h-[620px] w-full sm:h-[780px]" />
           </div>
           <div className="mt-4 grid gap-2 sm:grid-cols-3">
-            <button type="button" onClick={() => print(false)} className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-200">
+            <button type="button" onClick={() => print(false)} className="inline-flex items-center justify-center gap-2 btn-primary px-4 py-2.5 text-sm">
               <Printer className="h-4 w-4" /> Print / PDF
             </button>
             <button type="button" onClick={() => print(true)} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/5">
@@ -509,8 +509,8 @@ export function FormatsHub() {
   return (
     <>
       <Helmet>
-        <title>Free Jewellery Bill Formats: GST Bill, Girvi Receipt, Excel | Infovion</title>
-        <meta name="description" content="Free jewellery shop formats: GST bill, estimate, girvi receipt, old gold purchase voucher, karigar slip and UAE VAT invoice. Print, PDF or Excel; Hindi and Marathi." />
+        <title>Free Jewellery Bill Formats: GST Bill, Girvi Receipt, Excel</title>
+        <meta name="description" content="Free jewellery shop formats: GST bill, estimate, girvi receipt, old gold voucher, karigar slip and UAE VAT invoice. Print, PDF or Excel; Hindi and Marathi." />
         <link rel="canonical" href={`${SITE}${path}`} />
         <meta property="og:title" content="Free jewellery bill formats" />
         <meta property="og:url" content={`${SITE}${path}`} />

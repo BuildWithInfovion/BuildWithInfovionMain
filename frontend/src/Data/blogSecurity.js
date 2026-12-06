@@ -7,7 +7,7 @@ export const securityPosts = [
   {
     id: 301,
     slug: "cert-in-6-hour-incident-reporting-rule",
-    seoTitle: "CERT-In 6-Hour Incident Reporting Rule: What to Report | Infovion",
+    seoTitle: "CERT-In 6-Hour Incident Reporting Rule: What to Report",
     title: "The CERT-In 6-Hour Rule: What Must Be Reported, How, and How to Be Ready",
     excerpt: "CERT-In's 2022 Directions give Indian organisations six hours to report 20 kinds of cyber incident and require 180 days of logs kept in India. A plain guide.",
     category: "security",
@@ -101,7 +101,7 @@ export const securityPosts = [
   {
     id: 302,
     slug: "what-is-an-ai-soc-analyst",
-    seoTitle: "What Is an AI SOC Analyst? How Alert Triage Is Automated | Infovion",
+    seoTitle: "What Is an AI SOC Analyst? How Alert Triage Is Automated",
     title: "What Is an AI SOC Analyst? How Automated Alert Triage Works and How to Judge One",
     excerpt: "An AI SOC analyst does the first-line work of a security operations centre: it investigates each alert, gives a verdict with evidence and proposes a response.",
     category: "security",

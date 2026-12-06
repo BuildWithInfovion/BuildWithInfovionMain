@@ -30,7 +30,7 @@ export default function CompanyProfile() {
   return (
     <div className="pb-24 pt-32 print:bg-white print:p-0 sm:pt-36">
       <Helmet>
-        <title>Company Profile | Infovion Technologies, India | MSME Registered</title>
+        <title>Company Profile</title>
         <meta name="description" content="Company profile of Infovion Technologies, an MSME software company in India (head office Pune): registration, services, products and compliance. Printable." />
         <link rel="canonical" href={`${SITE}/company-profile`} />
         <meta property="og:url" content={`${SITE}/company-profile`} />
@@ -43,7 +43,7 @@ export default function CompanyProfile() {
           <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm text-slate-300">Printable capability statement for tenders, vendor registration and procurement.</p>
             <div className="flex gap-2">
-              <button type="button" onClick={() => window.print()} className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-[#020409] hover:bg-sky-100">
+              <button type="button" onClick={() => window.print()} className="inline-flex items-center gap-2 btn-primary px-5 py-2.5 text-sm">
                 <Printer className="h-4 w-4" /> Print or save as PDF
               </button>
               <a href={`mailto:${COMPANY.email}?subject=${encodeURIComponent("Request for company documents")}`} className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-black/20 px-5 py-2.5 text-sm font-semibold text-white hover:border-white/50"><Mail className="h-4 w-4" /> Request documents</a>

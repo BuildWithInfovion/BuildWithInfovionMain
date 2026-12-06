@@ -9,7 +9,7 @@ const PrivacyPolicy = () => {
         <title>Privacy Policy | Infovion Technologies, Pune, India</title>
         <meta
           name="description"
-          content="Privacy Policy of Infovion Technologies: what personal data we collect on this website and in our software, how it is used, stored and protected, and your rights."
+          content="Privacy Policy of Infovion Technologies: what personal data we collect on this website and in our software, how it is used, stored and protected, your rights."
         />
         <link rel="canonical" href="https://www.infovion.in/privacy-policy" />
       </Helmet>

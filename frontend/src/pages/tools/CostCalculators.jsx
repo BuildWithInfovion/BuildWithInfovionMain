@@ -113,7 +113,7 @@ function Estimate({ tool, headline, big, sub, rows, shareTitle, contactTo, note 
         </table>
         <div className="space-y-2 border-t border-white/10 p-4">
           <a href={wa(`Hello Infovion, I used your calculator and would like an exact quote.\n\n${text}`)} target="_blank" rel="noopener noreferrer" onClick={() => track("calculator_lead", { tool })}
-            className="flex items-center justify-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-slate-900 hover:bg-sky-100">
+            className="flex items-center justify-center gap-2 btn-primary px-5 py-3 text-sm">
             <MessageCircle className="h-4 w-4" /> Get an exact quote on WhatsApp
           </a>
           <div className="grid grid-cols-2 gap-2">
@@ -263,7 +263,7 @@ export function AppCostCalculatorPage() {
   return (
     <>
       <Head path={path} name="App development cost calculator"
-        title="App Development Cost in India (2026): Free Calculator | Infovion"
+        title="App Development Cost in India (2026): Free Calculator"
         description="Free app development cost calculator: choose Android, iOS or PWA, screens and features, and get a budget range in INR, USD, AED or GBP with a timeline." />
       <PageHero trail={[["Free tools", "/free-tools"], ["App cost calculator", path]]} kicker="Free tool"
         title="App development cost calculator"
@@ -368,7 +368,7 @@ export function SoftwareCostCalculatorPage() {
   return (
     <>
       <Head path={path} name="Software development cost calculator"
-        title="Software Development Cost Calculator India: ERP, CRM | Infovion"
+        title="Software Development Cost Calculator India: ERP, CRM"
         description="Free software development cost calculator for India: website, web app, CRM, ERP or SaaS. Enter modules, roles and integrations for a budget range and timeline." />
       <PageHero trail={[["Free tools", "/free-tools"], ["Software cost calculator", path]]} kicker="Free tool"
         title="Software development cost calculator"
@@ -479,7 +479,7 @@ export function DeveloperCostCalculatorPage() {
   return (
     <>
       <Head path={path} name="Hire developers in India: cost calculator"
-        title="Hire Developers in India: Cost Calculator vs In-House | Infovion"
+        title="Hire Developers in India: Cost Calculator vs In-House"
         description="Compare the cost of a dedicated developer in India ($900 to $1,800 a month) with hiring in the US, UK, UAE, Australia, Canada or Europe. Free calculator." />
       <PageHero trail={[["Free tools", "/free-tools"], ["Developer cost calculator", path]]} kicker="Free tool for companies outside India"
         title="Hire developers in India: cost calculator"

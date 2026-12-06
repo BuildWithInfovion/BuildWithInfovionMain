@@ -3,6 +3,7 @@ import { CheckCircle2, AlertTriangle, Loader2, Send } from "lucide-react";
 import { beacon, firstTouch, track } from "../lib/analytics";
 import { ALL_SERVICES } from "../Data/services";
 import { COMPANY } from "../Data/company";
+import { SHOWCASE } from "../Data/showcase";
 
 const FORMSPREE = "https://formspree.io/f/xnngvgpd";
 
@@ -38,6 +39,9 @@ export default function ContactForm({ defaultInterest }) {
     const q = new URLSearchParams(window.location.search);
     const pick = q.get("service") || q.get("interest");
     if (pick && INTERESTS.some(([k]) => k === pick)) setForm((f) => ({ ...f, interest: pick }));
+    // From a solution blueprint ("Discuss a similar system"): a new project, with the blueprint named
+    const bp = pick && SHOWCASE.find((p) => p.slug === pick);
+    if (bp) setForm((f) => ({ ...f, interest: "project", message: f.message || `I would like a system like your "${bp.short}" blueprint. ` }));
   }, []);
 
   const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
@@ -143,7 +147,7 @@ export default function ContactForm({ defaultInterest }) {
       )}
 
       <button type="submit" disabled={state === "sending"}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-white px-6 py-3.5 text-sm font-semibold text-[#020409] transition-colors hover:bg-sky-100 disabled:opacity-60">
+        className="inline-flex w-full items-center justify-center gap-2 btn-primary px-6 py-3.5 text-sm disabled:opacity-60">
         {state === "sending" ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending</> : <><Send className="h-4 w-4" /> {isProduct ? "Request a demonstration" : "Send enquiry"}</>}
       </button>
       <p className="text-center text-xs text-slate-400">Your details are used only to respond to this enquiry.</p>

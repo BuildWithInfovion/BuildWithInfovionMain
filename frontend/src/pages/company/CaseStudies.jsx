@@ -7,7 +7,7 @@ import { GhostButton, GlowButton, Kicker, Reveal } from "../../components/fx/Fx"
 import { Breadcrumbs, CtaBand, LinkRow, PageHero, Section } from "../../components/site/Ui";
 import { CASE_STUDIES, caseStudyBySlug } from "../../Data/caseStudies";
 import { PRODUCTS, SITE } from "../../Data/company";
-import { ORG_ID } from "../../lib/seo";
+import { ORG_ID, fitTitle } from "../../lib/seo";
 import { SolutionCards } from "./Solutions";
 
 export function CaseStudiesIndex() {
@@ -78,7 +78,7 @@ export function CaseStudyPage() {
   return (
     <>
       <Helmet>
-        <title>{c.seoTitle || `${c.title} | Case Study | Infovion Technologies`}</title>
+        <title>{c.seoTitle || fitTitle(`${c.title} | Case Study`)}</title>
         <meta name="description" content={c.summary} />
         <link rel="canonical" href={url} />
         <meta property="og:title" content={c.title} />

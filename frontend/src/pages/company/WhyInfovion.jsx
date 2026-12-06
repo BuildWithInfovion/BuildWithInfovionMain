@@ -60,7 +60,7 @@ export default function WhyInfovion() {
     <>
       <Helmet>
         <title>Why Choose Infovion: How We Compare With Agencies | Infovion</title>
-        <meta name="description" content="How Infovion compares with freelancers, agencies and large IT firms on price, ownership, continuity and delivery, the proof you can check, and when to choose others." />
+        <meta name="description" content="How Infovion compares with freelancers, agencies and large IT firms on price, code ownership, continuity and delivery, with the proof you can check." />
         <link rel="canonical" href={`${SITE}/why-infovion`} />
         <meta property="og:title" content="Why choose Infovion Technologies" />
         <meta property="og:url" content={`${SITE}/why-infovion`} />

@@ -1,32 +1,49 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import { AnimatePresence, motion as Motion } from "framer-motion";
-import { HeartPulse, ArrowRight, ChevronDown, FileSignature, Gem, GraduationCap, Landmark, Layers, Phone, ShieldCheck } from "lucide-react";
-import { SERVICE_LINKS as SERVICES } from "../Data/siteIndex";
+import { AnimatePresence, motion as Motion } from "motion/react";
+import { ArrowUpRight, ChevronDown, Gem, GraduationCap, Phone, ShieldCheck } from "lucide-react";
 import { COMPANY, PRODUCTS, jmsTrial } from "../Data/company";
+import { SHOWCASE, showcasePath } from "../Data/showcase";
+import { PILLARS } from "../Data/pillars";
 import { productOf } from "../lib/sections";
-import { Icon } from "./site/Ui";
-import HeaderLogo from "./site/HeaderLogo";
-
+import InfovionLogo from "./site/InfovionLogo";
 
 /** A link that may point to another site (the JMS app). */
 const Go = ({ to, className, children }) =>
   to.startsWith("http") ? <a href={to} className={className}>{children}</a> : <Link to={to} className={className}>{children}</Link>;
 
-// Pages that still have a light top: the bar must be solid there
-const LIGHT_PAGES = ["/privacy-policy", "/terms-of-service"];
-
 const COMPANY_LINKS = [
   ["/about", "About us", "Who we are and how we work"],
   ["/why-infovion", "Why Infovion", "How we compare, and the proof"],
-  ["/questions", "Questions, answered", "AI, automation, costs and choosing a partner"],
   ["/how-we-work", "How we work", "Process, engagement models, guarantees"],
   ["/case-studies", "Our work", "Case studies and solution blueprints"],
+  ["/questions", "Questions, answered", "AI, automation, costs and choosing a partner"],
   ["/free-tools", "Free tools", "Cost calculators, formats, certificates"],
-  ["/government", "Government", "E-governance & public sector"],
-  ["/company-profile", "Company profile", "Printable, for tenders & vendors"],
-  ["/blog", "Blog & guides", "Practical articles and how-tos"],
+  ["/company-profile", "Company profile", "Printable, for tenders and vendor registration"],
+  ["/blog", "Blog and guides", "Practical articles and how-tos"],
   ["/contact", "Contact", "Get a free quote"],
+];
+
+const SOLUTION_LINKS = [
+  ...SHOWCASE.map((p) => [showcasePath(p), p.short, p.industry]),
+];
+const PLATFORM_LINKS = [
+  ["/unified-business-platform", "Unified platforms", "Scattered tools into one AI-integrated platform"],
+  ["/ai-process-automation", "AI process automation", "For founders and agencies, in India and abroad"],
+  ["/practice-management-software-for-accounting-firms", "Accounting and CA firms", "Practice management with an AI layer"],
+];
+
+const INDUSTRY_LINKS = [
+  ["/manufacturing-software-development", "Manufacturing"],
+  ["/healthcare-software-development", "Healthcare"],
+  ["/government", "Government and PSUs"],
+  ["/software-partner-for-government-tenders", "Tender bidders and SIs"],
+  ["/school-management-software", "Education"],
+  ["/jewellery-management-software", "Jewellery and bullion"],
+  ["/cyvion/banks-financial-services", "Banks and financial services"],
+  ["/robotics-software-development", "Robotics"],
+  ["/csr-software-development", "CSR programmes and NGOs"],
+  ["/industries", "All industries"],
 ];
 
 // Second bar shown inside each product's pages
@@ -48,31 +65,53 @@ const SUBNAV = {
   },
 };
 
-const MENUS = ["services", "products", "company"];
+const MENUS = [
+  ["services", "Services"],
+  ["products", "Products"],
+  ["solutions", "Solutions"],
+  ["industries", "Industries"],
+  ["company", "Company"],
+];
 
-function Dropdown({ id, open, children, className = "" }) {
+const ease = [0.215, 0.61, 0.355, 1];
+
+// The outer box holds the position (Motion owns the inner box's transform); its top padding
+// bridges the gap under the trigger so the pointer can travel into the menu.
+function Panel({ id, open, children, className = "" }) {
   return (
-    <AnimatePresence>
-      {open && (
-        <Motion.div
-          id={`menu-${id}`}
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 6 }}
-          transition={{ duration: 0.18 }}
-          className={`absolute left-1/2 top-full z-50 mt-2 -translate-x-1/2 rounded-xl border border-white/10 bg-[#04070f]/[0.98] p-5 shadow-[0_30px_90px_-20px_rgba(0,0,0,0.8)] ${className}`}
-        >
-          {children}
-        </Motion.div>
-      )}
-    </AnimatePresence>
+    <div className={`absolute top-full z-50 pt-2 ${className}`} style={{ pointerEvents: open ? "auto" : "none" }}>
+      <AnimatePresence>
+        {open && (
+          <Motion.div
+            id={`menu-${id}`}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 4 }}
+            transition={{ duration: 0.18, ease }}
+            className="hdr-menu p-2"
+          >
+            {children}
+          </Motion.div>
+        )}
+      </AnimatePresence>
+    </div>
   );
 }
 
-export default function Navbar() {
+const Item = ({ to, title, line, index }) => (
+  <Link to={to} className="hdr-menu-item group grid grid-cols-[1.75rem_1fr] gap-x-2 px-3 py-2.5">
+    <span className="idx pt-[3px]" aria-hidden="true">{index}</span>
+    <span>
+      <span className="block text-[14px] font-medium leading-snug">{title}</span>
+      {line && <span className="mt-0.5 line-clamp-1 block text-[12.5px] leading-snug opacity-70">{line}</span>}
+    </span>
+  </Link>
+);
+
+export default function Navbar({ theme = "light" }) {
   const [isOpen, setIsOpen] = useState(false);
   const [menu, setMenu] = useState(null);
-  const [isScrolled, setIsScrolled] = useState(false);
+  const [scroll, setScroll] = useState({ solid: false, compact: false });
   const [mobileSection, setMobileSection] = useState(null);
   const location = useLocation();
   const navRef = useRef(null);
@@ -80,13 +119,24 @@ export default function Navbar() {
 
   const section = productOf(location.pathname);
   const sub = section ? SUBNAV[section] : null;
-  const cta = sub ? sub.cta : ["/contact", "Contact us"];
+  const cta = sub ? sub.cta : ["/contact", "Discuss a project"];
+  const home = location.pathname === "/";
 
+  // Solid once the page moves; tighter once the visitor is past the hero (home) or the title
   useEffect(() => {
-    const onScroll = () => setIsScrolled(window.scrollY > 24);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const y = window.scrollY;
+      const past = home ? window.innerHeight * 0.55 : 120;
+      setScroll((s) => (s.solid === y > 8 && s.compact === y > past ? s : { solid: y > 8, compact: y > past }));
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(update); };
+    update();
+    window.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => { window.removeEventListener("scroll", on); window.removeEventListener("resize", on); cancelAnimationFrame(raf); };
+  }, [home]);
 
   useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "";
@@ -104,9 +154,6 @@ export default function Navbar() {
     return () => { document.removeEventListener("keydown", onKey); document.removeEventListener("mousedown", onClick); };
   }, []);
 
-  const onLight = LIGHT_PAGES.some((p) => location.pathname === p || location.pathname.startsWith(`${p}/`));
-  const solid = isScrolled || onLight || !!menu;
-
   const hoverOpen = (m) => { clearTimeout(closeTimer.current); setMenu(m); };
   const hoverClose = () => { clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setMenu(null), 160); };
 
@@ -116,144 +163,149 @@ export default function Navbar() {
       aria-expanded={menu === m}
       aria-controls={`menu-${m}`}
       onClick={() => setMenu(menu === m ? null : m)}
-      className={`inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${menu === m ? "text-white" : "text-gray-300/90 hover:text-white"}`}
+      className="hdr-link relative inline-flex items-center gap-1 px-3 py-2 text-[14px] font-medium"
     >
       {label}
-      <ChevronDown className={`h-3.5 w-3.5 transition-transform ${menu === m ? "rotate-180" : ""}`} aria-hidden="true" />
+      <ChevronDown className={`h-3.5 w-3.5 transition-transform duration-200 ${menu === m ? "rotate-180" : ""}`} strokeWidth={1.75} aria-hidden="true" />
+      {menu === m && <Motion.span layoutId="hdr-underline" transition={{ duration: 0.25, ease }} className="absolute inset-x-3 -bottom-px h-px bg-current" aria-hidden="true" />}
     </button>
-  );
-
-  const navLink = (to, label) => (
-    <NavLink to={to} className={({ isActive }) => `rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${isActive ? "text-brand-accent" : "text-gray-300/90 hover:text-white"}`}>
-      {label}
-    </NavLink>
   );
 
   return (
     <>
       <header
         ref={navRef}
-        className="fixed left-0 right-0 top-0 z-50 transition-[background-color,box-shadow,border-color] duration-300 print:hidden"
-        style={{
-          backgroundColor: onLight || menu ? "rgba(2,4,9,0.98)" : isScrolled ? "rgba(3,5,10,0.985)" : "rgba(2,4,9,0)",
-          borderBottom: solid ? "1px solid rgba(148,163,184,0.14)" : "1px solid transparent",
-          boxShadow: solid ? "0 4px 32px rgba(0,0,0,0.28)" : "none",
-        }}
+        className="hdr fixed left-0 right-0 top-0 z-50 print:hidden"
+        data-theme={theme}
+        data-solid={scroll.solid || menu || isOpen ? "" : undefined}
+        data-compact={scroll.compact ? "" : undefined}
       >
-        <div className="mx-auto max-w-7xl px-5 sm:px-6">
-          <div className="flex h-[72px] items-center justify-between gap-4">
-            {/* Official logo artwork (mark + wordmark), see public/brand */}
-            <Link to="/" className="flex flex-shrink-0 items-center" aria-label="Infovion Technologies, home">
-              <HeaderLogo />
-            </Link>
+        <div className="hdr-bar">
+          <div className="arch-wrap">
+            <div className="hdr-row flex items-center justify-between gap-4">
+              <Link to="/" className="logo-link -ml-1 flex flex-shrink-0 items-center rounded-[4px] p-1" aria-label="Infovion Technologies — Home">
+                <InfovionLogo variant="lockup" animate className="hdr-logo" />
+              </Link>
 
-            <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
-              <div className="relative" onMouseEnter={() => hoverOpen("services")} onMouseLeave={hoverClose}>
-                {trigger("services", "Services")}
-                <Dropdown id="services" open={menu === "services"} className="w-[760px]">
-                  <div className="grid grid-cols-2 gap-1">
-                    {SERVICES.map((s) => (
-                      <Link key={s.slug} to={`/services/${s.slug}`} className="group flex gap-3 rounded-lg p-3 transition-colors hover:bg-white/[0.05] focus-visible:bg-white/[0.05]">
-                        <Icon name={s.icon} className="mt-0.5 h-5 w-5 flex-shrink-0 text-sky-300" />
-                        <span>
-                          <span className="block text-sm font-semibold text-white group-hover:text-sky-200">{s.name}</span>
-                          <span className="mt-0.5 line-clamp-1 block text-xs text-slate-400">{s.card}</span>
-                        </span>
+              <nav aria-label="Main" className="hidden items-center lg:flex">
+                <div className="relative" onMouseEnter={() => hoverOpen("services")} onMouseLeave={hoverClose}>
+                  {trigger("services", "Services")}
+                  <Panel id="services" open={menu === "services"} className="left-1/2 w-[920px] -translate-x-[38%]">
+                    <div className="grid grid-cols-4 gap-px bg-[#E2E8F0]" style={theme === "dark" ? { background: "rgba(255,255,255,.08)" } : undefined}>
+                      {PILLARS.map((p, pi) => (
+                        <div key={p.key} className={theme === "dark" ? "bg-[#070a12] p-2" : "bg-[#fff] p-2"}>
+                          <p className="px-3 pb-2 pt-2">
+                            <span className="idx">{String(pi + 1).padStart(2, "0")} / 04</span>
+                            <span className="mt-2 block text-[13px] font-semibold">{p.name}</span>
+                          </p>
+                          {p.items.slice(0, 6).map(([to, t]) => (
+                            <Link key={to} to={to} className="hdr-menu-item block px-3 py-1.5 text-[13.5px] leading-snug opacity-85 hover:opacity-100">{t}</Link>
+                          ))}
+                          {p.items.length > 6 && (
+                            <Link to="/services" className="hdr-menu-item block px-3 py-1.5 text-[13px] text-[#0B66B8]">{p.items.length - 6} more</Link>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                    <div className="flex items-center justify-between px-3 pb-1 pt-3">
+                      <span className="idx">18 services · 4 pillars</span>
+                      <Link to="/services" className="inline-flex items-center gap-1 text-[13px] font-medium text-[#0B66B8] hover:underline">All services <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+                    </div>
+                  </Panel>
+                </div>
+
+                <div className="relative" onMouseEnter={() => hoverOpen("products")} onMouseLeave={hoverClose}>
+                  {trigger("products", "Products")}
+                  <Panel id="products" open={menu === "products"} className="left-1/2 w-[440px] -translate-x-1/2">
+                    {PRODUCTS.map((p, i) => (
+                      <Item key={p.slug} to={p.to} index={String(i + 1).padStart(2, "0")} title={p.name} line={`${p.short} · ${p.status}`} />
+                    ))}
+                    <div className="mt-1 border-t border-[#E2E8F0] px-3 pb-1 pt-2.5" style={theme === "dark" ? { borderColor: "rgba(255,255,255,.08)" } : undefined}>
+                      <Link to="/products" className="text-[13px] font-medium text-[#0B66B8] hover:underline">All products</Link>
+                    </div>
+                  </Panel>
+                </div>
+
+                <div className="relative" onMouseEnter={() => hoverOpen("solutions")} onMouseLeave={hoverClose}>
+                  {trigger("solutions", "Solutions")}
+                  <Panel id="solutions" open={menu === "solutions"} className="left-1/2 w-[640px] -translate-x-1/2">
+                    <div className="grid grid-cols-2 gap-x-2">
+                      <div>
+                        <p className="idx px-3 pb-1 pt-2">Blueprints</p>
+                        {SOLUTION_LINKS.map(([to, t, l], i) => <Item key={to} to={to} index={String(i + 1).padStart(2, "0")} title={t} line={l} />)}
+                      </div>
+                      <div>
+                        <p className="idx px-3 pb-1 pt-2">Platforms</p>
+                        {PLATFORM_LINKS.map(([to, t, l], i) => <Item key={to} to={to} index={String.fromCharCode(65 + i)} title={t} line={l} />)}
+                        <div className="px-3 pt-3">
+                          <Link to="/case-studies#blueprints" className="text-[13px] font-medium text-[#0B66B8] hover:underline">Case studies and blueprints</Link>
+                        </div>
+                      </div>
+                    </div>
+                  </Panel>
+                </div>
+
+                <div className="relative" onMouseEnter={() => hoverOpen("industries")} onMouseLeave={hoverClose}>
+                  {trigger("industries", "Industries")}
+                  <Panel id="industries" open={menu === "industries"} className="left-1/2 w-[300px] -translate-x-1/2">
+                    {INDUSTRY_LINKS.map(([to, t]) => (
+                      <Link key={to} to={to} className={`hdr-menu-item block px-3 py-2 text-[14px] ${to === "/industries" ? "text-[#0B66B8]" : ""}`}>{t}</Link>
+                    ))}
+                  </Panel>
+                </div>
+
+                <div className="relative" onMouseEnter={() => hoverOpen("company")} onMouseLeave={hoverClose}>
+                  {trigger("company", "Company")}
+                  <Panel id="company" open={menu === "company"} className="right-0 w-[360px]">
+                    {COMPANY_LINKS.map(([to, t, d]) => (
+                      <Link key={to} to={to} className="hdr-menu-item block px-3 py-2">
+                        <span className="block text-[14px] font-medium">{t}</span>
+                        <span className="block text-[12.5px] opacity-70">{d}</span>
                       </Link>
                     ))}
-                  </div>
-                  <div className="mt-3 flex items-center justify-between border-t border-white/[0.07] pt-4">
-                    <span className="flex flex-wrap items-center gap-x-5 gap-y-2">
-                      <Link to="/ai-process-automation" className="inline-flex items-center gap-2 text-sm font-semibold text-teal-200 hover:text-teal-100"><Layers className="h-4 w-4" /> AI process automation</Link>
-                      <Link to="/unified-business-platform" className="inline-flex items-center gap-2 text-sm font-semibold text-teal-200 hover:text-teal-100">Unified platforms</Link>
-                      <Link to="/government" className="inline-flex items-center gap-2 text-sm font-semibold text-amber-200 hover:text-amber-100"><Landmark className="h-4 w-4" /> Government & e-governance</Link>
-                      <Link to="/healthcare-software-development" className="inline-flex items-center gap-2 text-sm font-semibold text-rose-200 hover:text-rose-100"><HeartPulse className="h-4 w-4" /> Healthcare</Link>
-                      <Link to="/software-partner-for-government-tenders" className="inline-flex items-center gap-2 text-sm font-semibold text-sky-200 hover:text-sky-100"><FileSignature className="h-4 w-4" /> Tender partners</Link>
-                      <Link to="/private-software-development" className="inline-flex items-center gap-2 text-sm font-semibold text-violet-200 hover:text-violet-100"><Gem className="h-4 w-4" /> Private clients</Link>
-                    </span>
-                    <Link to="/services" className="inline-flex items-center gap-1.5 text-sm font-semibold text-teal-300 hover:text-teal-200">All services <ArrowRight className="h-4 w-4" /></Link>
-                  </div>
-                </Dropdown>
+                  </Panel>
+                </div>
+              </nav>
+
+              <div className="flex items-center gap-2">
+                <a href={COMPANY.phoneHref} aria-label={`Call Infovion on ${COMPANY.phone}`}
+                  className="hdr-quick hidden items-center gap-2 whitespace-nowrap px-3 py-2 font-mono text-[12.5px] xl:inline-flex">
+                  <Phone className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />{COMPANY.phone}
+                </a>
+                <Go to={cta[0]} className="hdr-cta hidden items-center gap-2 px-4 py-2.5 text-[14px] font-medium sm:inline-flex">
+                  {cta[1]}
+                </Go>
+                <button
+                  type="button"
+                  onClick={() => setIsOpen(!isOpen)}
+                  className="relative z-50 -mr-2 p-2.5 lg:hidden"
+                  aria-label={isOpen ? "Close menu" : "Open menu"}
+                  aria-expanded={isOpen}
+                  aria-controls="mobile-menu"
+                >
+                  <span className="flex w-6 flex-col gap-[6px]" aria-hidden="true">
+                    <span className={`block h-[1.5px] w-full bg-current transition-transform duration-200 ${isOpen ? "translate-y-[7.5px] rotate-45" : ""}`} />
+                    <span className={`block h-[1.5px] w-full bg-current transition-opacity duration-200 ${isOpen ? "opacity-0" : ""}`} />
+                    <span className={`block h-[1.5px] w-full bg-current transition-transform duration-200 ${isOpen ? "-translate-y-[7.5px] -rotate-45" : ""}`} />
+                  </span>
+                </button>
               </div>
-
-              <div className="relative" onMouseEnter={() => hoverOpen("products")} onMouseLeave={hoverClose}>
-                {trigger("products", "Products")}
-                <Dropdown id="products" open={menu === "products"} className="w-[480px]">
-                  <div className="space-y-1">
-                    {PRODUCTS.map((p) => {
-                      const I = { school: GraduationCap, jms: Gem, cyvion: ShieldCheck }[p.slug] ?? Gem;
-                      return (
-                        <Link key={p.slug} to={p.to} className="group flex gap-4 rounded-lg p-3.5 transition-colors hover:bg-white/[0.05]">
-                          <I className="mt-0.5 h-6 w-6 flex-shrink-0 text-sky-300" strokeWidth={1.6} />
-                          <span>
-                            <span className="block font-semibold text-white group-hover:text-teal-200">{p.name}</span>
-                            <span className="block text-xs uppercase tracking-[0.14em] text-slate-400">{p.short}</span>
-                            <span className="mt-1 block text-xs leading-relaxed text-slate-400">{p.status}</span>
-                          </span>
-                        </Link>
-                      );
-                    })}
-                  </div>
-                  <div className="mt-3 border-t border-white/[0.07] pt-3">
-                    <Link to="/products" className="inline-flex items-center gap-1.5 px-3 text-sm font-semibold text-teal-300 hover:text-teal-200">All products <ArrowRight className="h-4 w-4" /></Link>
-                  </div>
-                </Dropdown>
-              </div>
-
-              {navLink("/industries", "Industries")}
-              {navLink("/case-studies", "Work")}
-
-              <div className="relative" onMouseEnter={() => hoverOpen("company")} onMouseLeave={hoverClose}>
-                {trigger("company", "Company")}
-                <Dropdown id="company" open={menu === "company"} className="w-[340px]">
-                  {COMPANY_LINKS.map(([to, t, d]) => (
-                    <Link key={to} to={to} className="block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-white/[0.05]">
-                      <span className="block text-sm font-semibold text-white">{t}</span>
-                      <span className="block text-xs text-slate-400">{d}</span>
-                    </Link>
-                  ))}
-                </Dropdown>
-              </div>
-            </nav>
-
-            <div className="flex items-center gap-2">
-              <a href={COMPANY.phoneHref} aria-label={`Call Infovion on ${COMPANY.phone}`}
-                className="hidden items-center gap-2 whitespace-nowrap px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:text-white xl:inline-flex">
-                <Phone className="h-4 w-4 text-teal-300" aria-hidden="true" />{COMPANY.phone}
-              </a>
-              <Go to={cta[0]} className="btn-primary hidden items-center gap-2 px-5 py-2.5 text-sm font-semibold sm:inline-flex">
-                {cta[1]}
-              </Go>
-              <button
-                type="button"
-                onClick={() => setIsOpen(!isOpen)}
-                className="relative z-50 rounded-lg p-2.5 transition-colors hover:bg-white/10 lg:hidden"
-                aria-label={isOpen ? "Close menu" : "Open menu"}
-                aria-expanded={isOpen}
-                aria-controls="mobile-menu"
-              >
-                <span className="flex w-6 flex-col gap-[5px]" aria-hidden="true">
-                  <span className={`block h-[2px] w-full rounded-full bg-white transition-transform duration-200 ${isOpen ? "translate-y-[7px] rotate-45" : ""}`} />
-                  <span className={`block h-[2px] w-full rounded-full bg-white transition-opacity duration-200 ${isOpen ? "opacity-0" : ""}`} />
-                  <span className={`block h-[2px] w-full rounded-full bg-white transition-transform duration-200 ${isOpen ? "-translate-y-[7px] -rotate-45" : ""}`} />
-                </span>
-              </button>
             </div>
           </div>
         </div>
 
         {sub && (
-          <div className="border-t border-white/[0.06] bg-[#05070d]/70">
-            <div className="mx-auto flex h-10 max-w-7xl items-center gap-4 px-5 sm:px-6">
-              <Link to={sub.home} aria-label={sub.name} className="flex flex-shrink-0 items-center gap-2 text-xs font-semibold text-white">
-                <sub.icon className="h-4 w-4 text-teal-300" aria-hidden="true" /> <span className="hidden sm:inline">{sub.name}</span>
+          <div className="hdr-sub">
+            <div className="arch-wrap flex h-10 items-center gap-4">
+              <Link to={sub.home} aria-label={sub.name} className="flex flex-shrink-0 items-center gap-2 text-[12.5px] font-semibold">
+                <sub.icon className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" /> <span className="hidden sm:inline">{sub.name}</span>
               </Link>
               <nav aria-label={`${sub.name} pages`} className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
                 {sub.links.map(([to, label]) => (
-                  <NavLink key={to} to={to} end className={({ isActive }) => `whitespace-nowrap rounded-full px-3 py-1 text-xs font-medium transition-colors ${isActive ? "bg-teal-400/10 text-teal-200" : "text-slate-300 hover:text-white"}`}>{label}</NavLink>
+                  <NavLink key={to} to={to} end className={({ isActive }) => `hdr-link whitespace-nowrap px-2.5 py-1 text-[12.5px] font-medium ${isActive ? "active underline decoration-[#0B66B8] decoration-2 underline-offset-[11px]" : ""}`}>{label}</NavLink>
                 ))}
               </nav>
-              <Go to={sub.cta[0]} className="hidden flex-shrink-0 text-xs font-semibold text-teal-300 hover:text-teal-200 md:inline">{sub.cta[1]}</Go>
+              <Go to={sub.cta[0]} className="hidden flex-shrink-0 text-[12.5px] font-semibold text-[#0B66B8] hover:underline md:inline">{sub.cta[1]}</Go>
             </div>
           </div>
         )}
@@ -263,43 +315,50 @@ export default function Navbar() {
         {isOpen && (
           <Motion.div
             id="mobile-menu"
-            initial={{ opacity: 0, x: "100%" }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: "100%" }}
-            transition={{ duration: 0.3, ease: [0.33, 1, 0.68, 1] }}
-            className="fixed inset-0 z-40 overflow-y-auto bg-[#070b14] lg:hidden"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.25, ease }}
+            className={`fixed inset-0 z-40 overflow-y-auto lg:hidden ${theme === "dark" ? "bg-[#070b14] text-[#F4F6F8]" : "bg-[#FAF9F6] text-[#0F172A]"}`}
           >
-            <nav aria-label="Mobile" className="px-5 pb-16 pt-24">
-              {MENUS.map((m) => (
-                <div key={m} className="border-b border-white/[0.07]">
+            <nav aria-label="Mobile" className="arch-wrap pb-16 pt-24">
+              {MENUS.map(([m, label], i) => (
+                <div key={m} className={`border-b ${theme === "dark" ? "border-[rgba(255,255,255,.08)]" : "border-[#E2E8F0]"}`}>
                   <button type="button" onClick={() => setMobileSection(mobileSection === m ? null : m)} aria-expanded={mobileSection === m}
-                    className="flex w-full items-center justify-between py-4 text-left font-display text-xl font-extrabold capitalize text-white">
-                    {m}
-                    <ChevronDown className={`h-5 w-5 text-teal-300 transition-transform ${mobileSection === m ? "rotate-180" : ""}`} aria-hidden="true" />
+                    className="flex w-full items-baseline gap-4 py-4 text-left">
+                    <span className="idx">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="flex-1 text-[22px] font-semibold tracking-[-0.02em]">{label}</span>
+                    <ChevronDown className={`h-5 w-5 self-center transition-transform ${mobileSection === m ? "rotate-180" : ""}`} strokeWidth={1.5} aria-hidden="true" />
                   </button>
                   {mobileSection === m && (
-                    <div className="space-y-1 pb-4">
-                      {m === "services" && [["/ai-process-automation", "AI process automation for founders and agencies"], ["/unified-business-platform", "Unified platforms with AI orchestration"], ...SERVICES.map((s) => [`/services/${s.slug}`, s.name]), ["/practice-management-software-for-accounting-firms", "Accounting and CA firms: practice platforms"], ["/healthcare-software-development", "Healthcare: hospitals and pharma"], ["/government", "Government & e-governance"], ["/software-partner-for-government-tenders", "Tender partners: government and private tenders"], ["/private-software-development", "Private clients: personal and family office software"], ["/services", "All services →"]].map(([to, t]) => (
-                        <Link key={to} to={to} className="block rounded-xl px-3 py-2.5 text-[15px] text-slate-200 active:bg-white/10">{t}</Link>
+                    <div className="space-y-0.5 pb-4 pl-8">
+                      {m === "services" && PILLARS.map((p) => (
+                        <div key={p.key} className="pb-3">
+                          <p className="idx py-2">{p.name}</p>
+                          {p.items.map(([to, t]) => <Link key={to} to={to} className="block py-2 text-[15px] opacity-85">{t}</Link>)}
+                        </div>
                       ))}
                       {m === "products" && [...PRODUCTS.map((p) => [p.to, `${p.name}: ${p.short}`]), ["/products", "All products"]].map(([to, t]) => (
-                        <Link key={to} to={to} className="block rounded-xl px-3 py-2.5 text-[15px] text-slate-200 active:bg-white/10">{t}</Link>
+                        <Link key={to} to={to} className="block py-2 text-[15px] opacity-85">{t}</Link>
+                      ))}
+                      {m === "solutions" && [...SOLUTION_LINKS, ...PLATFORM_LINKS].map(([to, t]) => (
+                        <Link key={to} to={to} className="block py-2 text-[15px] opacity-85">{t}</Link>
+                      ))}
+                      {m === "industries" && INDUSTRY_LINKS.map(([to, t]) => (
+                        <Link key={to} to={to} className="block py-2 text-[15px] opacity-85">{t}</Link>
                       ))}
                       {m === "company" && COMPANY_LINKS.map(([to, t]) => (
-                        <Link key={to} to={to} className="block rounded-xl px-3 py-2.5 text-[15px] text-slate-200 active:bg-white/10">{t}</Link>
+                        <Link key={to} to={to} className="block py-2 text-[15px] opacity-85">{t}</Link>
                       ))}
                     </div>
                   )}
                 </div>
               ))}
-              {[["/industries", "Industries"], ["/case-studies", "Work"]].map(([to, t]) => (
-                <Link key={to} to={to} className="block border-b border-white/[0.07] py-4 font-display text-xl font-extrabold text-white">{t}</Link>
-              ))}
               <div className="mt-8 flex flex-col gap-3">
-                <Go to={cta[0]} className="btn-primary inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-semibold">
-                  {cta[1]}
-                </Go>
-                <a href={COMPANY.phoneHref} className="text-center text-sm font-semibold text-slate-300">Call {COMPANY.phone}</a>
+                <Go to={cta[0]} className="hdr-cta inline-flex items-center justify-center px-6 py-4 text-base font-medium">{cta[1]}</Go>
+                <a href={COMPANY.phoneHref} className="hdr-quick inline-flex items-center justify-center gap-2 px-6 py-3.5 font-mono text-sm">
+                  <Phone className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" /> {COMPANY.phone}
+                </a>
               </div>
             </nav>
           </Motion.div>

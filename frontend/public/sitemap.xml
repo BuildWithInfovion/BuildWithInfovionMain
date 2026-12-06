@@ -1,162 +1,201 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Core pages -->
-  <url>
-    <loc>https://www.infovion.in/</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/free-trial</loc>
-    <lastmod>2026-10-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/features</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/portals</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/for-schools</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/pricing</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/about</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/contact</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Blog index -->
-  <url>
-    <loc>https://www.infovion.in/blog</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Blog posts -->
-  <url>
-    <loc>https://www.infovion.in/blog/how-indian-schools-can-replace-paper-attendance-registers</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/school-fee-management-moving-from-ledgers-to-cloud</loc>
-    <lastmod>2026-04-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/why-every-k12-school-in-india-needs-a-parent-portal</loc>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/transfer-certificate-workflow-manual-vs-digital-indian-schools</loc>
-    <lastmod>2026-03-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/what-is-multi-tenant-school-erp-explained-for-school-directors</loc>
-    <lastmod>2026-03-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/school-management-software-vs-spreadsheets-real-cost</loc>
-    <lastmod>2026-03-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/how-to-choose-school-erp-software-india</loc>
-    <lastmod>2026-04-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/7-signs-your-school-needs-erp-software-india</loc>
-    <lastmod>2026-04-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/online-admission-management-for-schools-india-guide</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/how-school-principals-use-erp-data-to-improve-school-performance</loc>
-    <lastmod>2026-03-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/blog/infovion-msme-certified-school-erp-india</loc>
-    <lastmod>2026-05-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Legal -->
-  <url>
-    <loc>https://www.infovion.in/privacy-policy</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://www.infovion.in/terms-of-service</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://www.infovion.in/</loc><lastmod>2026-12-06</lastmod><priority>1.0</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/industries</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/case-studies</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/products</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/government</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/how-we-work</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/company-profile</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/about</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/why-infovion</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/questions</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/contact</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/app-development-cost-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/software-development-cost-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/hire-developers-india-cost-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/ai-automation-roi-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/ai-process-automation</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/unified-business-platform</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/practice-management-software-for-accounting-firms</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/cyvion</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/overview.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/cyvion/ai-soc-analyst</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/case.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/cyvion/exposure-management</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/exposure.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/cyvion/banks-financial-services</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/case.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-management-software</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-management-software/features</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-management-software/portals</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-management-software/pricing</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/free-trial</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/free-tools</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-management-software-maharashtra</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/fee-management-software-for-schools</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-attendance-app</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/school-transport-management-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/free-tools/school-leaving-certificate-marathi</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/free-tools/transfer-certificate</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/free-tools/bonafide-certificate</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/videos</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-school.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-management-software</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-billing-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-barcode-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-uae</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/girvi-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/money-lending-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-with-tally</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/infovion-jms-features</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/gold-scheme-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/karigar-management-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-gst-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/multi-branch-jewellery-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offline-jewellery-billing-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-in-indian-languages</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-hindi</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-marathi</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-gujarati</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-tamil</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-telugu</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-kannada</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-malayalam</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-bengali</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-punjabi</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/gold-price-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/dubai-gold-price-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/girvi-interest-calculator</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-bill-formats</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-bill-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-estimate-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/girvi-receipt-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/old-gold-purchase-voucher-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/karigar-issue-slip-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/uae-jewellery-tax-invoice-format</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/gst-on-gold-jewellery</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/hsn-code-for-jewellery</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/gst-on-old-gold</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/uae-vat-on-gold</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/jewellery-software-comparison</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/tally-for-jewellers</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/vyapar-vs-infovion-jms</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/marg-vs-infovion-jms</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-jms.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/privacy-policy</loc><lastmod>2026-12-06</lastmod><priority>0.3</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/terms-of-service</loc><lastmod>2026-12-06</lastmod><priority>0.3</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/custom-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/offshore-software-development-india</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/on-demand-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/web-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/mobile-app-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/erp-crm-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/saas-product-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/ui-ux-design</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/ecommerce-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/ai-automation</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/ai-agent-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/whatsapp-chatbot-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/cloud-devops</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/api-integration</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/dashboards-mis-reporting</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/vibe-coding-help</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/application-security</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/services/software-maintenance-support</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/healthcare-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.9</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/hospital-management-system-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/abdm-integration</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/wcag-accessibility-audit</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/dpdp-compliance</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/pharma-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-usa</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-uk</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-dubai-uae</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-saudi-arabia</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-australia</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-singapore</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-canada</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/offshore-software-development-europe</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/manufacturing-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/robotics-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/csr-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/software-partner-for-government-tenders</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/constituency-management-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/private-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/react-development-company</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/nodejs-development-company</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/react-native-app-development-company</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/n8n-automation-agency</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/software-development-for-small-business</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/white-label-software-development</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/case-studies/school-erp-platform</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/product/dashboard.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/case-studies/jewellery-management-system</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/product/jms/gahan.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/case-studies/cyvion-security-operations-platform</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/overview.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/case-studies/infovion-website</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/product/website-home.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/ai-whatsapp-assistant-for-clinics</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/ai-invoice-processing-tally</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/stone-crusher-erp-software</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/hospital-management-system</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/ai-customer-support-agent-saas</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/solutions/real-estate-crm-ai-lead-management</loc><lastmod>2026-12-06</lastmod><priority>0.8</priority><image:image><image:loc>https://www.infovion.in/og-image.jpg</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/cert-in-6-hour-incident-reporting-rule</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/case.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/what-is-an-ai-soc-analyst</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/product/cyvion/overview.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-to-outsource-software-development-to-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/how-to-outsource-software-development-to-india.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/cost-of-hiring-developers-india-vs-usa-uk-uae</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/cost-of-hiring-developers-india-vs-usa-uk-uae.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/hire-software-developers-india-from-dubai-uae</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/hire-software-developers-india-from-dubai-uae.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/uk-gdpr-eu-gdpr-outsourcing-to-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/uk-gdpr-eu-gdpr-outsourcing-to-india.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/vibe-coded-app-security-checklist</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/vibe-coded-app-security-checklist.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/dedicated-developer-vs-fixed-price-vs-freelancer</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/dedicated-developer-vs-fixed-price-vs-freelancer.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/software-developer-disappeared-project-takeover</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/software-developer-disappeared-project-takeover.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/hospital-app-wcag-dpdp-compliance-checklist</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/hospital-app-wcag-dpdp-compliance-checklist.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/gold-savings-scheme-rules-for-jewellers</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/gold-savings-scheme-rules-for-jewellers.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/karigar-fine-gold-touch-wastage-calculation</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/karigar-fine-gold-touch-wastage-calculation.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/hallmarking-huid-rules-for-jewellers</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/hallmarking-huid-rules-for-jewellers.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-to-choose-jewellery-software-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/how-to-choose-jewellery-software-india.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/jewellery-shop-software-hindi-guide</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/jewellery-shop-software-hindi-guide.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/saraf-dukan-software-marathi-guide</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/saraf-dukan-software-marathi-guide.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-to-automate-business-processes-with-ai</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/how-to-automate-business-processes-with-ai.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/dpdp-rules-software-compliance-checklist</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/dpdp-rules-software-compliance-checklist.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/uae-e-invoicing-2027-guide</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/uae-e-invoicing-2027-guide.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/apaar-id-udise-plus-school-erp-2026</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/apaar-id-udise-plus-school-erp-2026.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/whatsapp-business-ai-agent-vs-custom-ai-agent</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/whatsapp-business-ai-agent-vs-custom-ai-agent.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/model-context-protocol-mcp-for-business</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/model-context-protocol-mcp-for-business.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/saas-vs-custom-software-build-vs-buy-2026</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/saas-vs-custom-software-build-vs-buy-2026.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/ai-adoption-msme-india-2026</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/ai-adoption-msme-india-2026.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/ai-for-manufacturing-msmes-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/ai-for-manufacturing-msmes-india.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/jewellers-high-gold-prices-strategy-2026</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/jewellers-high-gold-prices-strategy-2026.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/workflow-automation-vs-rpa-vs-ai-agents</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/workflow-automation-vs-rpa-vs-ai-agents.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/unified-platform-for-accounting-firms</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/unified-platform-for-accounting-firms.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/ai-orchestration-layer-explained</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/ai-orchestration-layer-explained.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/technology-partner-for-long-term-software-projects</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/technology-partner-for-long-term-software-projects.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/custom-software-development-cost-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/custom-software-development-cost-india.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-to-choose-software-development-company-pune</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/how-to-choose-software-development-company-pune.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/website-vs-web-app-vs-mobile-app</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/website-vs-web-app-vs-mobile-app.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/custom-erp-vs-off-the-shelf-erp-msme</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/custom-erp-vs-off-the-shelf-erp-msme.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/jewellery-billing-gst-making-charges-old-gold</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/jewellery-billing-gst-making-charges-old-gold.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/girvi-register-guide-for-jewellers</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/girvi-register-guide-for-jewellers.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/software-partner-for-government-and-private-tenders</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/software-partner-for-government-and-private-tenders.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/gigw-3-government-website-guidelines-explained</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/gigw-3-government-website-guidelines-explained.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/website-app-software-banwane-ka-kharcha</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/website-app-software-banwane-ka-kharcha.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/website-app-banwane-ka-kharcha-hindi</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/blog/website-app-banwane-ka-kharcha-hindi.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-indian-schools-can-replace-paper-attendance-registers</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&amp;amp;w=2532&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/school-fee-management-moving-from-ledgers-to-cloud</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&amp;amp;w=2511&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/why-every-k12-school-in-india-needs-a-parent-portal</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1491841573634-28140fc7ced7?q=80&amp;amp;w=2670&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/transfer-certificate-workflow-manual-vs-digital-indian-schools</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/documents.webp</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/what-is-multi-tenant-school-erp-explained-for-school-directors</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1639322537228-f710d846310a?q=80&amp;amp;w=2532&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/school-management-software-vs-spreadsheets-real-cost</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&amp;amp;w=2426&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-to-choose-school-erp-software-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&amp;amp;w=2670&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/7-signs-your-school-needs-erp-software-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&amp;amp;w=2670&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/online-admission-management-for-schools-india-guide</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&amp;amp;w=2673&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/how-school-principals-use-erp-data-to-improve-school-performance</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&amp;amp;w=2670&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/blog/infovion-msme-certified-school-erp-india</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://images.unsplash.com/photo-1560179707-f14e90ef3623?q=80&amp;amp;w=2673&amp;amp;auto=format&amp;amp;fit=crop</image:loc></image:image></url>
+  <url><loc>https://www.infovion.in/videos/infovion-product-film</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/infovion-film-poster.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/infovion-film-poster.webp</video:thumbnail_loc><video:title>Infovion school management software — the 4-minute product film</video:title><video:description>A tour of a whole school run on Infovion School ERP, from admissions and attendance to fees, report cards, certificates and the principal's dashboard.</video:description><video:content_loc>https://www.infovion.in/film/infovion-film-v2.mp4</video:content_loc><video:duration>269</video:duration><video:publication_date>2026-09-29T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-attendance-app-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/attendance.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/attendance.webp</video:thumbnail_loc><video:title>School attendance app: mark a class in a few taps</video:title><video:description>How teachers mark attendance class by class on a phone in Infovion. Each teacher sees only their own classes, and parents see it the same day. Short demo.</video:description><video:content_loc>https://www.infovion.in/film/attendance.mp4</video:content_loc><video:duration>11</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-fee-management-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/fees.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/fees.webp</video:thumbnail_loc><video:title>School fee management: instalments, concessions, UPI and receipts</video:title><video:description>Set fee plans with instalments and concessions, collect by cash, UPI, cheque or Razorpay with a receipt every time, and see defaulters in one click.</video:description><video:content_loc>https://www.infovion.in/film/fees.mp4</video:content_loc><video:duration>24</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-admission-management-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/admission.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/admission.webp</video:thumbnail_loc><video:title>School admission management: from first enquiry to enrolled student</video:title><video:description>Track every admission enquiry from the first call to an enrolled student, admit students in minutes, or import a whole school from Excel or CSV. Demo.</video:description><video:content_loc>https://www.infovion.in/film/admission.mp4</video:content_loc><video:duration>15</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/parent-portal-for-schools-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/parent.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/parent.webp</video:thumbnail_loc><video:title>Parent portal for schools: attendance, marks and fees the same day</video:title><video:description>What parents see in Infovion's parent portal: attendance, marks, fee status and announcements the same day, and messages to the class teacher, in a demo.</video:description><video:content_loc>https://www.infovion.in/film/parent.mp4</video:content_loc><video:duration>13</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/exam-marks-and-report-cards-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/exams.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/exams.webp</video:thumbnail_loc><video:title>Exam marks entry and automatic report cards for schools</video:title><video:description>Create exams, enter marks subject by subject, and get report cards generated automatically on the school's own letterhead. A short Infovion School ERP demo.</video:description><video:content_loc>https://www.infovion.in/film/exams.mp4</video:content_loc><video:duration>10</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/transfer-certificate-and-id-cards-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/documents.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/documents.webp</video:thumbnail_loc><video:title>Print transfer certificates, bonafide certificates and student ID cards</video:title><video:description>Transfer, bonafide and character certificates ready to print in seconds, and student ID cards with the school's branding, from the student's record.</video:description><video:content_loc>https://www.infovion.in/film/documents.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-timetable-and-substitution-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/timetable.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/timetable.webp</video:thumbnail_loc><video:title>School timetable and substitute teacher covers in seconds</video:title><video:description>Build the weekly school timetable once, and when a teacher is absent, assign a substitute cover in seconds. A short demo of Infovion School ERP timetables.</video:description><video:content_loc>https://www.infovion.in/film/timetable.mp4</video:content_loc><video:duration>8</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-announcements-and-calendar-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/calendar.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/calendar.webp</video:thumbnail_loc><video:title>School announcements and one shared calendar for every portal</video:title><video:description>Send one announcement to every portal at once, and keep holidays, exams and events on one shared school calendar. A short demo of Infovion School ERP.</video:description><video:content_loc>https://www.infovion.in/film/calendar.mp4</video:content_loc><video:duration>9</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/staff-attendance-and-salary-slips-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/staff.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/staff.webp</video:thumbnail_loc><video:title>Staff attendance and monthly salary slips for schools</video:title><video:description>Track staff attendance, set salary structures for every employee, and get monthly salary slips generated without spreadsheets. Infovion School ERP demo.</video:description><video:content_loc>https://www.infovion.in/film/staff.mp4</video:content_loc><video:duration>11</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/principal-dashboard-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/leaders.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/leaders.webp</video:thumbnail_loc><video:title>Principal and director dashboard: the whole school at a glance</video:title><video:description>What a principal or director sees in Infovion: today's attendance, pending requests, class-wise exam averages, and which teachers haven't marked attendance yet.</video:description><video:content_loc>https://www.infovion.in/film/leaders.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://www.infovion.in/videos/school-erp-roles-and-security-demo</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority><image:image><image:loc>https://www.infovion.in/film/security.webp</image:loc></image:image><video:video><video:thumbnail_loc>https://www.infovion.in/film/security.webp</video:thumbnail_loc><video:title>School ERP security: a portal per role, audit log and two-step sign-in</video:title><video:description>Eight dedicated portals, one for every role in the school, every change recorded in the audit log, and two-factor login to keep accounts secure. Demo.</video:description><video:content_loc>https://www.infovion.in/film/security.mp4</video:content_loc><video:duration>12</video:duration><video:publication_date>2026-10-03T00:00:00+05:30</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
 </urlset>

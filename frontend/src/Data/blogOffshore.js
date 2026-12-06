@@ -453,7 +453,7 @@ export const offshorePosts = [
     slug: "software-developer-disappeared-project-takeover",
     seoTitle: "Your Developer Disappeared? How to Take Over a Project",
     title: "Your Software Developer Disappeared: How to Take Over the Project in 7 Steps",
-    excerpt: "When a freelancer or agency stops responding: secure your accounts, recover the code, get it reviewed, then decide to finish, repair or rebuild.",
+    excerpt: "When a freelancer or agency stops responding: secure your accounts, recover the code, get it reviewed, then decide to finish, repair or rebuild the app.",
     category: "development",
     author: "Infovion Team",
     date: "2026-11-05",

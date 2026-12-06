@@ -61,14 +61,25 @@ for (const url of routes) {
     const { html, helmet } = await render(url);
     const h = contentHash(html, helmet);
     if (lastmod[url]?.hash !== h) lastmod[url] = { hash: h, date: new Date().toISOString().slice(0, 10) };
-    const head = helmet
+    let head = helmet
       ? [helmet.title, helmet.meta, helmet.link, helmet.script].map((x) => x?.toString() ?? "").join("\n    ")
       : "";
+    // Link previews on X follow the page's own Open Graph title and description, not the site default
+    for (const k of ["title", "description"]) {
+      const v = head.match(new RegExp(`<meta[^>]*property="og:${k}"[^>]*content="([^"]*)"`))?.[1];
+      if (v) head = head.replace(new RegExp(`(<meta[^>]*name="twitter:${k}"[^>]*content=")[^"]*(")`), (_, a, b) => a + v + b);
+    }
     const og = head.match(/property="og:image" content="([^"]+)"/)?.[1];
     if (og) pageImages[url] = og;
     let base = stripHead(template);
     if (/property="og:image"/.test(head)) base = base.replace(/<meta\s+property="og:image(:width|:height)?"[^>]*\/>/gi, "");
     if (/property="og:type"/.test(head)) base = base.replace(/<meta\s+property="og:type"[^>]*\/>/i, "");
+    // Any other tag the page sets itself (theme colour, author, og:locale, twitter:card…) replaces
+    // the template's copy rather than appearing twice
+    for (const [, attr, key] of head.matchAll(/<meta[^>]*\s(name|property)="([^"]+)"/g)) {
+      const esc = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      base = base.replace(new RegExp(`\\s*<meta\\s+${attr}="${esc}"[^>]*\\/>`, "gi"), "");
+    }
     let page = base.replace("</head>", `    ${head}\n  </head>`);
     // A page in another language (a Hindi or Marathi article) says so on <html>
     const lang = helmet?.htmlAttributes?.toString().match(/lang="([^"]+)"/)?.[1];

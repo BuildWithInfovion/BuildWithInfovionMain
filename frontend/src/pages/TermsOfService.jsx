@@ -9,7 +9,7 @@ const TermsOfService = () => {
         <title>Terms of Service | Infovion Technologies, Pune, India</title>
         <meta
           name="description"
-          content="Read the Terms of Service for Infovion. Understand the rules and guidelines for using our website and services."
+          content="Terms of Service for Infovion Technologies: the rules and conditions for using this website and our services and software, and the legal terms that apply."
         />
         <link rel="canonical" href="https://www.infovion.in/terms-of-service" />
       </Helmet>

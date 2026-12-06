@@ -63,7 +63,7 @@ export default function Blog() {
   return (
     <div>
       <Helmet>
-        <title>Guides on Software, School ERP and Jewellery Billing | Infovion</title>
+        <title>Guides on Software, School ERP and Jewellery Billing</title>
         <meta name="description" content="Practical guides from Infovion Technologies on software costs, choosing a development partner, school management, jewellery billing and government websites." />
         <link rel="canonical" href="https://www.infovion.in/blog" />
       </Helmet>

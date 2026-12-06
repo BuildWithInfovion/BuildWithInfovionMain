@@ -86,7 +86,7 @@ export default function Industries() {
   return (
     <>
       <Helmet>
-        <title>Industries: Banking, Healthcare, Mining, Education | Infovion</title>
+        <title>Industries: Banking, Healthcare, Mining, Education</title>
         <meta name="description" content="Software for banks and financial services, hospitals, schools, jewellers, quarries, government, retail, manufacturing and startups, by Infovion Technologies." />
         <link rel="canonical" href={`${SITE}/industries`} />
         <meta property="og:url" content={`${SITE}/industries`} />

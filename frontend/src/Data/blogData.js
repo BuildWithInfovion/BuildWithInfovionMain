@@ -107,7 +107,7 @@ const schoolPosts = [
     seoTitle: "What Is Multi-Tenant School ERP? | Infovion",
     title: "What is Multi-Tenant School ERP? A Simple Explanation for School Directors",
     excerpt:
-      "What multi-tenant school ERP means for a school director: one platform for many schools, with your school's data kept completely separate.",
+      "What multi-tenant school ERP means for a school director: one platform for many schools or branches, with your school's data kept completely separate.",
     category: "technology",
     author: "Infovion Team",
     date: "2026-03-12",
@@ -238,7 +238,7 @@ const schoolPosts = [
     seoTitle: "Online Admission Management for Indian Schools | Infovion",
     title: "Online Admission Management for Schools in India: A Complete Guide",
     excerpt:
-      "How a digital admission system works, from enquiry to enrolment, and why Indian schools are replacing paper admission forms.",
+      "How a digital admission system works, from first enquiry to enrolment, why Indian schools are replacing paper admission forms, and what to look for in one.",
     category: "admissions",
     author: "Infovion Team",
     date: "2026-04-01",
@@ -275,7 +275,7 @@ const schoolPosts = [
     seoTitle: "How Principals Use School ERP Data | Infovion",
     title: "How School Principals Use ERP Data to Improve School Performance",
     excerpt:
-      "How principals use school ERP data on attendance trends, fee defaulters and exam results to spot problems early and act faster.",
+      "How principals use school ERP data on attendance trends, fee defaulters and exam results to spot problems early, act faster and report to management.",
     category: "operations",
     author: "Infovion Team",
     date: "2026-03-25",
@@ -311,7 +311,7 @@ const schoolPosts = [
     seoTitle: "Why MSME Registration Matters When Choosing a School ERP",
     title: "Infovion is MSME Certified: Why It Matters for Schools Choosing ERP Software",
     excerpt:
-      "What MSME registration means for schools choosing school management software, and why buying from a registered vendor matters.",
+      "What MSME (Udyam) registration means for schools choosing school management software, why buying from a registered vendor matters, and what to check.",
     category: "company",
     author: "Infovion Team",
     date: "2026-05-13",

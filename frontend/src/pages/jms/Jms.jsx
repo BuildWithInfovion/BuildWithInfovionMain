@@ -7,6 +7,7 @@ import { GhostButton, GlowButton, Kicker, Reveal } from "../../components/fx/Fx"
 import { AnswerBox, CtaBand, FaqList, LinkRow, PageHero, Section } from "../../components/site/Ui";
 import { JMS, SITE, jmsTrial } from "../../Data/company";
 import { JMS_GUIDES } from "../../Data/jmsGuides";
+import { fitTitle } from "../../lib/seo";
 
 const [TRIAL_HREF, TRIAL_LABEL] = jmsTrial();
 
@@ -311,8 +312,8 @@ export function JmsHome() {
   return (
     <>
       <Helmet>
-        <title>Jewellery Software: Billing, Girvi, Gold Schemes | Infovion JMS</title>
-        <meta name="description" content={`Jewellery shop software: billing, barcode tags, girvi, gold schemes, orders and karigar, GSTR-1, branches, 10 Indian languages. From ${PRICE}.`} />
+        <title>Jewellery Software: Billing, Girvi, Gold Schemes</title>
+        <meta name="description" content={`Jewellery shop software: billing, barcode tags, girvi, gold schemes, orders and karigar, GSTR-1, branches, 10 Indian languages. From ${PRICE}, free demo.`} />
         <link rel="canonical" href={`${SITE}/jewellery-management-software`} />
         <meta property="og:title" content="Infovion JMS | Jewellery Management Software" />
         <meta property="og:description" content="Billing by weight and purity, barcode tags, girvi, gold savings schemes, orders and karigar, repairs, GSTR-1 and GSTR-3B, branches and offline billing, in 10 Indian languages." />
@@ -672,7 +673,7 @@ export function JmsFeatureListPage() {
     <>
       <Helmet>
         <title>Infovion JMS Features: Complete List (November 2026)</title>
-        <meta name="description" content="Every Infovion JMS feature and its status: billing, advances, RFID, girvi, schemes, karigar, branches, stock register, GSTR-1, 10 languages, and what is not yet." />
+        <meta name="description" content="Every Infovion JMS feature and its status: billing, advances, RFID, girvi, schemes, karigar, branches, stock register, GSTR-1, 10 languages, what is not yet." />
         <link rel="canonical" href={url} />
         <meta property="og:title" content="Infovion JMS Features: Complete List" />
         <meta property="og:url" content={url} />
@@ -744,7 +745,7 @@ export function JmsFeatureListPage() {
 
 const LANDINGS = {
   "jewellery-software-uae": {
-    title: "Jewellery & Gold Software Dubai, UAE: AED, VAT | Infovion JMS",
+    title: "Jewellery & Gold Software Dubai, UAE: AED, VAT",
     description: "Jewellery and gold shop software for Dubai and the UAE: jewelry billing by weight and karat in AED, 5% VAT invoices with TRN, barcode tags, stock audit.",
     trail: "Jewellery software UAE",
     kicker: "Infovion JMS · United Arab Emirates",
@@ -779,7 +780,7 @@ const LANDINGS = {
     whatsappText: "Hello Infovion, I would like to know more about Infovion JMS for our jewellery shop in the UAE.",
   },
   "jewellery-billing-software": {
-    title: "Jewellery Billing Software with GST and Old Gold | Infovion JMS",
+    title: "Jewellery Billing Software with GST and Old Gold",
     description: "Jewellery billing software that prices items by weight, purity, rate and making charges, adjusts old gold and produces GST invoices. Part of Infovion JMS.",
     trail: "Jewellery billing software",
     kicker: "Infovion JMS",
@@ -813,7 +814,7 @@ const LANDINGS = {
     sources: [["CBIC: Sectoral FAQ on Gems and Jewellery", "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-fq-gems-jewellery.pdf"]],
   },
   "jewellery-barcode-software": {
-    title: "Jewellery Barcode Software: Tags, Scanning, Audit | Infovion JMS",
+    title: "Jewellery Barcode Software: Tags, Scanning, Audit",
     description: "Jewellery barcode software: tag every piece, print barcode or QR tags on TSC, Zebra or Argox printers, bill by scanning and audit stock by scanning.",
     trail: "Jewellery barcode software",
     kicker: "Infovion JMS",
@@ -841,7 +842,7 @@ const LANDINGS = {
     ],
   },
   "girvi-software": {
-    title: "Girvi Software for Jewellers: Gold Loan Register | Infovion JMS",
+    title: "Girvi Software for Jewellers: Gold Loan Register",
     description: "Girvi (gahan) software for jewellers: record gold loans with weight, purity, amount and interest, take part-payments, track overdue pledges, print receipts.",
     trail: "Girvi software",
     kicker: "Infovion JMS",
@@ -865,7 +866,7 @@ const LANDINGS = {
     ],
   },
   "money-lending-software": {
-    title: "Money Lending Software for Jewellers and Finance | Infovion JMS",
+    title: "Money Lending Software for Jewellers and Finance",
     description: "Money lending software: finance files with daily or weekly collections, interest loans, late fees, due list, partners, cash book, day close and profit and loss.",
     trail: "Money lending software",
     kicker: "Infovion JMS · Finance add-on",
@@ -898,8 +899,8 @@ const LANDINGS = {
     whatsappText: "Hello Infovion, I would like to know more about the money lending (Finance) add-on in Infovion JMS.",
   },
   "jewellery-software-with-tally": {
-    title: "Jewellery Software with Tally Export (TallyPrime) | Infovion JMS",
-    description: "Jewellery software with TallyPrime export: ledgers and vouchers for sales with GST, receipts, old gold, udhaar and girvi, imported by your accountant in 2 steps.",
+    title: "Jewellery Software with Tally Export (TallyPrime)",
+    description: "Jewellery software with TallyPrime export: ledgers and vouchers for GST sales, receipts, old gold, udhaar and girvi, imported by your accountant in 2 steps.",
     trail: "Jewellery software with Tally",
     kicker: "Infovion JMS",
     h1: "Jewellery software with Tally export",
@@ -922,7 +923,7 @@ const LANDINGS = {
     ],
   },
   "gold-scheme-software": {
-    title: "Gold Scheme Software for Jewellers: 11-Month Plans | Infovion JMS",
+    title: "Gold Scheme Software for Jewellers: 11-Month Plans",
     description: "Gold savings scheme software for jewellers: 11-month plans, bonus month, 22K weight plans, instalment receipts, late reminders and redemption on the bill.",
     trail: "Gold scheme software",
     kicker: "Infovion JMS",
@@ -953,7 +954,7 @@ const LANDINGS = {
     whatsappText: "Hello Infovion, I would like to know more about gold savings schemes in Infovion JMS.",
   },
   "karigar-management-software": {
-    title: "Karigar & Order Management Software for Jewellers | Infovion JMS",
+    title: "Karigar & Order Management Software for Jewellers",
     description: "Jewellery order and karigar software: customer orders with advance and booked rate, karigar jobs with fine gold issued and received, repairs with job slips.",
     trail: "Orders and karigar",
     kicker: "Infovion JMS",
@@ -980,7 +981,7 @@ const LANDINGS = {
     whatsappText: "Hello Infovion, I would like to know more about orders and karigar management in Infovion JMS.",
   },
   "jewellery-gst-software": {
-    title: "Jewellery GST Software: 3% GST, GSTR-1, GSTR-3B | Infovion JMS",
+    title: "Jewellery GST Software: 3% GST, GSTR-1, GSTR-3B",
     description: "GST software for jewellers: 3% GST invoices with HUID, GSTR-1 files for the GST Offline Tool, GSTR-3B summary, credit notes, HSN summary and input tax.",
     trail: "GST software for jewellers",
     kicker: "Infovion JMS",
@@ -1008,7 +1009,7 @@ const LANDINGS = {
     links: [["/blog/jewellery-billing-gst-making-charges-old-gold", "Guide: GST on jewellery bills", "3% GST, making charges, discount and old gold, worked out."], ["/gold-price-calculator", "Gold price calculator", "Weight, purity, making charges and 3% GST."], ["/jewellery-billing-software", "Jewellery billing", "How a jewellery bill and its GST are calculated."], ["/jewellery-software-with-tally", "Tally export", "Ledgers and vouchers for TallyPrime."]],
   },
   "multi-branch-jewellery-software": {
-    title: "Multi-Branch Jewellery Software: Stock Transfer | Infovion JMS",
+    title: "Multi-Branch Jewellery Software: Stock Transfer",
     description: "Jewellery software for shops with branches: stock, bills, invoice series and staff per branch, stock transfer notes between branches and reports side by side.",
     trail: "Multi-branch",
     kicker: "Infovion JMS",
@@ -1031,7 +1032,7 @@ const LANDINGS = {
     whatsappText: "Hello Infovion, I would like to know more about Infovion JMS for our jewellery shop with branches.",
   },
   "offline-jewellery-billing-software": {
-    title: "Offline Jewellery Billing Software, No Internet | Infovion JMS",
+    title: "Offline Jewellery Billing Software, No Internet",
     description: "Jewellery billing that keeps working when the internet drops: bills made from the stock and rates the counter keeps, printed, and sent when back online.",
     trail: "Offline billing",
     kicker: "Infovion JMS",
@@ -1097,7 +1098,7 @@ const MENU_EN = ["New bill", "Girvi", "Savings schemes", "Stock", "Udhaar", "Ord
 
 for (const [slug, name, native, code, menu, region, girvi, labels] of LANGS) {
   LANDINGS[`jewellery-software-${slug}`] = {
-    title: `Jewellery Software in ${name}: Billing & Girvi | Infovion JMS`,
+    title: fitTitle(`Jewellery Software in ${name}: Billing & Girvi`, " | Infovion JMS"),
     description: `Jewellery shop software in ${name} (${native}): billing, girvi, gold schemes, stock, udhaar, orders and repairs, every screen in ${name}. Free demo on a call.`,
     trail: `In ${name}`,
     kicker: `Infovion JMS · ${native}`,

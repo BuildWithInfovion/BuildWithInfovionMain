@@ -5,6 +5,16 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Architectural light system (December 2026). One accent: the logo's orbit blue, deepened
+        // until white text on it and it on the canvas both pass WCAG AA (5.8:1 and 5.5:1).
+        paper: "#FAF9F6",      // canvas
+        ink: "#0F172A",        // text and dark surfaces
+        line: "#E2E8F0",       // structural hairlines
+        line2: "#CBD5E1",      // stronger hairline (hover, inputs)
+        muted: "#475569",      // secondary text, 7.2:1 on the canvas
+        faint: "#64748B",      // tertiary text, 4.5:1 on the canvas
+        accent: { DEFAULT: "#0B66B8", deep: "#084F8F", wash: "#EAF2FB", orbit: "#0A7BD1" },
+        night: "#0B1120",      // the one dark section
         // The accent follows the logo's orbit blue (#38B6FF). "teal" is remapped to that blue so
         // every existing teal-* class on the site picks up the brand colour.
         teal: {
@@ -31,7 +41,7 @@ export default {
       fontFamily: {
         sans: ["Geist", '"Geist Fallback"', "system-ui", "sans-serif"],
         display: ["Geist", '"Geist Fallback"', "system-ui", "sans-serif"],
-        mono: ['"Geist Mono"', "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
+        mono: ['"JetBrains Mono"', '"Geist Mono"', "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
         serif: ['"Instrument Serif"', "Georgia", "serif"],
       },
       backgroundImage: {

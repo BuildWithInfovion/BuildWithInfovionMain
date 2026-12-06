@@ -172,7 +172,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
         </div>
       )}
 
-      <div ref={ref} aria-hidden="true" className="uc-window overflow-hidden rounded-2xl border border-white/[0.09] bg-[#0b0e15] shadow-[0_40px_120px_-40px_rgba(0,0,0,.9)]">
+      <div ref={ref} aria-hidden="true" data-dark="" className="uc-window overflow-hidden rounded-2xl border border-white/[0.09] bg-[#0b0e15] shadow-[0_40px_120px_-40px_rgba(0,0,0,.9)]">
         {/* window chrome */}
         <div className="flex items-center gap-3 border-b border-white/[0.07] bg-[#0d1119] px-4 py-2.5">
           <span className="flex gap-1.5"><i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" /><i className="h-2.5 w-2.5 rounded-full bg-white/15" /></span>
@@ -209,7 +209,7 @@ export default function UnifiedConsole({ only, initial = "accounting", caption =
           <section className="min-w-0 p-4 sm:p-6">
             <p className="text-[11px] uppercase tracking-wider text-slate-400">{v.recordKind}</p>
             <div className="mt-1 flex flex-wrap items-center gap-3">
-              <h4 className="font-display text-lg font-semibold text-white sm:text-xl">{v.record}</h4>
+              <p className="font-display text-lg font-semibold text-white sm:text-xl">{v.record}</p>
               <span className="rounded-full px-2 py-0.5 text-[11px] font-medium text-[#0a0d14]" style={{ background: v.hue }}>{done >= v.steps.length ? "Complete" : "In progress"}</span>
             </div>
 

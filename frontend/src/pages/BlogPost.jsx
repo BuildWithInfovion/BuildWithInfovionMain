@@ -6,7 +6,7 @@ import { blogPosts } from "../Data/blogData";
 import { CATEGORY_LABEL, CTA, audienceOf } from "../Data/blogCategories";
 import { GlowButton } from "../components/fx/Fx";
 import PreferredSourceBadge from "../components/PreferredSourceBadge";
-import { faqSchema, ORG_ID } from "../lib/seo";
+import { faqSchema, ORG_ID, fitTitle } from "../lib/seo";
 import { COMPANY } from "../Data/company";
 import { Breadcrumbs } from "../components/site/Ui";
 
@@ -58,7 +58,7 @@ export default function BlogPost() {
     <div className="bg-ink">
       <Helmet>
         {post.lang && <html lang={post.lang} />}
-        <title>{post.seoTitle || `${post.title} | Infovion`}</title>
+        <title>{post.seoTitle || fitTitle(post.title)}</title>
         <meta name="description" content={post.description ?? post.excerpt} />
         <link rel="canonical" href={url} />
         <meta property="og:title" content={post.title} />

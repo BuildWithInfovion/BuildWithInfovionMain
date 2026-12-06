@@ -91,7 +91,7 @@ export const HEALTHCARE = [
     noun: "hospital management system development",
     card: "Custom HMS/HIS for hospitals and chains: OPD, IPD, EMR, pharmacy, lab, billing, insurance and ABDM.",
     icon: "HeartPulse",
-    title: "Hospital Management Software Development for Chains | Infovion",
+    title: "Hospital Management Software Development for Chains",
     description: "Custom hospital management system (HMS/HIS) for hospitals and chains: OPD, IPD, EMR, pharmacy, lab, billing, insurance, ABDM and one record across branches.",
     h1: "Hospital management system development for hospitals and hospital chains",
     updated: UPDATED,

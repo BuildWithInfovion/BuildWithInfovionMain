@@ -96,7 +96,7 @@ function Result({ rows, total, empty, shareTitle, tool }) {
       </table>
       <div className="flex flex-col gap-2 border-t border-white/10 p-4 sm:flex-row">
         <a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer" onClick={() => track("calculator_share", { tool })}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-200">
+          className="inline-flex items-center justify-center gap-2 btn-primary px-5 py-2.5 text-sm">
           <MessageCircle className="h-4 w-4" /> Share on WhatsApp
         </a>
         <button type="button" onClick={copy} className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/5">
@@ -281,7 +281,7 @@ export function GoldPriceCalculatorPage() {
     <>
       <Head path={path} name="Gold price calculator (India)"
         title="Gold Price Calculator 22K/24K with Making & GST | Infovion"
-        description="Free gold price calculator for India: 22K, 24K or 18K rate per gram, making charges per gram or %, 3% GST and old gold exchange, with a purity table and example." />
+        description="Free gold price calculator for India: 22K, 24K or 18K rate per gram, making charges per gram or %, 3% GST and old gold exchange, with a purity table." />
       <PageHero trail={[["Infovion JMS", "/jewellery-management-software"], ["Gold price calculator", path]]} kicker="Free tool for jewellers and buyers"
         title="Gold price calculator: 22K, 24K and 18K with making charges and GST"
         sub="Work out the price of gold jewellery the way a jeweller's bill does: weight × today's gold rate for the purity, making charges per gram or as a percentage, stones, discount, 3% GST and old gold taken in exchange. Share the result on WhatsApp." />
@@ -395,7 +395,7 @@ export function GirviInterestCalculatorPage() {
   return (
     <>
       <Head path={path} name="Girvi interest calculator"
-        title="Girvi Interest Calculator: Gold Loan Interest by Days | Infovion"
+        title="Girvi Interest Calculator: Gold Loan Interest by Days"
         description="Free girvi (gahan) interest calculator: enter the loan, monthly rate and dates to get simple interest counted by days, with an optional minimum period." />
       <PageHero trail={[["Infovion JMS", "/jewellery-management-software"], ["Girvi interest calculator", path]]} kicker="Free tool for jewellers and gold loan desks"
         title="Girvi interest calculator"

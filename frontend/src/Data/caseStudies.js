@@ -2,7 +2,7 @@
 export const CASE_STUDIES = [
   {
     slug: "school-erp-platform",
-    seoTitle: "Case Study: Multi-Tenant School ERP with 8 Portals | Infovion",
+    seoTitle: "Case Study: Multi-Tenant School ERP with 8 Portals",
     title: "A multi-tenant school ERP with eight role portals",
     short: "School ERP platform",
     client: "Infovion School ERP (Infovion product)",
@@ -33,7 +33,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: "jewellery-management-system",
-    seoTitle: "Case Study: Jewellery Billing, Girvi and Stock System | Infovion",
+    seoTitle: "Case Study: Jewellery Billing, Girvi and Stock System",
     title: "Billing, girvi and stock management for a jewellery retailer",
     short: "Jewellery management system",
     client: "A family-owned jewellery store in Maharashtra (name withheld)",
@@ -41,7 +41,7 @@ export const CASE_STUDIES = [
     services: ["Custom software development", "UI/UX design", "Software maintenance"],
     stack: ["React 19", "Vite", "Tailwind CSS", "Node.js", "Express 5", "MongoDB", "JWT authentication", "jsPDF", "TallyPrime XML"],
     image: ["/product/jms/gahan.webp", "/product/jms/gahan-900.webp", "Girvi register in Infovion JMS with amounts, interest rates and due dates"],
-    summary: "A web-based system bringing billing, girvi loans, customer credit and stock for a jewellery store into one place. It became Infovion JMS.",
+    summary: "A web-based system that brought a jewellery retailer's billing, girvi loans, customer credit and stock into one place, and later became Infovion JMS.",
     facts: [["6", "modules: billing, stock, girvi, credit, reports, settings"], ["2", "user roles: owner and staff"], ["A4", "GST invoices, printed or shared as PDF"], ["0", "installation required: runs in the browser"]],
     challenge: [
       "Jewellery billing differs from ordinary retail billing. Each item is priced from its weight, purity, the day's rate per gram and a making charge, with old gold, advances and GST applied on top. Many stores still calculate this manually, record girvi loans in registers and track customer credit separately.",
@@ -66,7 +66,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: "cyvion-security-operations-platform",
-    seoTitle: "Case Study: Cyvion, an AI SOC and Exposure Platform | Infovion",
+    seoTitle: "Case Study: Cyvion, an AI SOC and Exposure Platform",
     title: "Cyvion: building an AI security operations and exposure management platform",
     short: "Cyvion security platform",
     client: "Cyvion (Infovion product, in early access)",
@@ -97,7 +97,7 @@ export const CASE_STUDIES = [
   },
   {
     slug: "infovion-website",
-    seoTitle: "Case Study: Company Website Built for Search and AI | Infovion",
+    seoTitle: "Case Study: Company Website Built for Search and AI",
     title: "A company website engineered for search engines and AI assistants",
     short: "Website, SEO and AI visibility",
     client: "Infovion Technologies (www.infovion.in)",
@@ -105,7 +105,7 @@ export const CASE_STUDIES = [
     services: ["Website development", "Technical SEO", "Performance optimisation"],
     stack: ["React", "Vite", "Server-side prerendering", "Tailwind CSS", "Schema.org JSON-LD", "llms.txt", "Vercel"],
     image: ["/product/website-home.webp", "/product/website-home-900.webp", "The Infovion Technologies homepage at www.infovion.in"],
-    summary: "How we built our own website: every page prerendered to HTML, fast on mobile networks, with structured data and pages AI assistants can read.",
+    summary: "How we built our own website: every page prerendered to HTML, fast on mobile networks, with structured data, accessible markup and pages AI assistants read.",
     facts: [["100%", "of pages prerendered to HTML"], ["95+", "mobile Lighthouse performance score"], ["80/100", "AI visibility (GEO) audit score"], ["12", "videos with transcripts and a video sitemap"]],
     challenge: [
       "Single-page React websites often present an empty page to search engines until JavaScript runs, load slowly on mobile networks, and give AI assistants little structured content to cite.",

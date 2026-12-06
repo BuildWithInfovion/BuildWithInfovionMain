@@ -124,9 +124,9 @@ export default function Mock({ project, compact = false, bare = false, live = fa
   const Side = { chat: Chat, fields: Fields, list: AlertList, beds: Beds }[m.side.type];
   if (compact) {
     return (
-      <div role="img" aria-label={`Design mockup: ${m.app} dashboard for ${project.short.toLowerCase()}, with sample data`} className="h-full bg-[#070c17] p-4">
+      <div role="img" aria-label={`Design mockup: ${m.app} dashboard for ${project.short.toLowerCase()}, with sample data`} data-dark="" className="h-full bg-[#070c17] p-4">
         <div aria-hidden="true">
-          <p className="flex items-center gap-2 text-[11px] font-semibold text-white"><span className="h-4 w-4 rounded bg-gradient-to-br from-sky-300 to-indigo-400" />{m.app}</p>
+          <p className="flex items-center gap-2 text-[11px] font-semibold text-white"><span className="h-4 w-4 rounded bg-[#0A7BD1]" />{m.app}</p>
           <div className="mt-3 grid grid-cols-2 gap-2">
             {m.kpis.slice(0, 4).map(([l, v]) => (
               <div key={l} className="rounded-lg border border-white/[0.07] bg-white/[0.03] p-2.5">
@@ -141,10 +141,10 @@ export default function Mock({ project, compact = false, bare = false, live = fa
     );
   }
   const body = (
-      <div role="img" aria-label={`Design mockup: ${m.app} dashboard for ${project.short.toLowerCase()}, with sample data`}>
+      <div role="img" data-dark="" aria-label={`Design mockup: ${m.app} dashboard for ${project.short.toLowerCase()}, with sample data`}>
         <div aria-hidden="true" className="grid bg-[#070c17] text-left md:grid-cols-[10.5rem_1fr]">
           <aside className="hidden border-r border-white/[0.06] p-4 md:block">
-            <p className="flex items-center gap-2 text-xs font-bold text-white"><span className="h-5 w-5 rounded-md bg-gradient-to-br from-sky-300 to-indigo-400" />{m.app}</p>
+            <p className="flex items-center gap-2 text-xs font-bold text-white"><span className="h-5 w-5 rounded-md bg-[#0A7BD1]" />{m.app}</p>
             <ul className="mt-5 space-y-0.5">
               {m.nav.map((n, i) => <li key={n} className={`rounded-md px-2.5 py-1.5 text-[11px] ${i === 0 ? "bg-sky-400/10 font-semibold text-sky-200" : "text-slate-400"}`}>{n}</li>)}
             </ul>

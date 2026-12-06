@@ -148,7 +148,7 @@ const MarathiBlock = (
 const PAGES = {
   maharashtra: {
     slug: "school-management-software-maharashtra",
-    title: "School ERP for Maharashtra: Marathi LC, State Board | Infovion",
+    title: "School ERP for Maharashtra: Marathi LC, State Board",
     description: "School ERP for Maharashtra: Marathi leaving certificates with G.R. No., State Board ready, fees, attendance and a parent portal. ₹150 per student a year.",
     kicker: "Made in Pune, for Maharashtra",
     h1: "School management software for",
@@ -184,7 +184,7 @@ const PAGES = {
   },
   fees: {
     slug: "fee-management-software-for-schools",
-    title: "School Fee Management Software with UPI and Receipts | Infovion",
+    title: "School Fee Management Software with UPI and Receipts",
     description: "Fee management software for Indian schools: instalments, concessions, instant receipts, defaulter lists and UPI payments to the school's account.",
     kicker: "Fee management",
     h1: "School fee management,",
@@ -254,7 +254,7 @@ const PAGES = {
   },
   transport: {
     slug: "school-transport-management-software",
-    title: "School Transport Software: Routes, Fees, Bus Tracking | Infovion",
+    title: "School Transport Software: Routes, Fees, Bus Tracking",
     description: "School transport management: routes and stops, per-stop monthly fares, bus attendance, live bus location for parents and vehicle document reminders.",
     kicker: "School transport",
     h1: "School transport,",
