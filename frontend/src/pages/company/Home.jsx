@@ -114,7 +114,7 @@ function HowWeWork() {
           sub="You review working software at the end of every two-week sprint, on a link you can open at any time." />
         <ol className="mt-14 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3" data-stagger>
           {PROCESS.map(([t, b, when], i) => (
-            <li key={t} className="bg-[#FAF9F6] p-6 sm:p-7">
+            <li key={t} className="bg-paper p-6 sm:p-7">
               <p className="flex items-baseline justify-between gap-3"><span className="idx">{String(i + 1).padStart(2, "0")}</span><span className="font-mono text-[11.5px] text-faint">{when}</span></p>
               <h3 className="mt-5 text-[1.15rem] font-semibold tracking-[-0.02em] text-ink">{t}</h3>
               <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{b}</p>
@@ -125,7 +125,7 @@ function HowWeWork() {
         <h3 className="idx mt-16">Engagement models</h3>
         <div className="mt-4 grid gap-px border border-line bg-line lg:grid-cols-3" data-stagger>
           {ENGAGEMENT.map(([t, b, pts]) => (
-            <div key={t} className="bg-[#fff] p-6 sm:p-7">
+            <div key={t} className="bg-surface p-6 sm:p-7">
               <h4 className="text-[1.1rem] font-semibold tracking-[-0.02em] text-ink">{t}</h4>
               <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{b}</p>
               <ul className="mt-5 border-t border-line text-[14px] text-ink">{pts.map((x) => <li key={x} className="border-b border-line py-2.5">{x}</li>)}</ul>
@@ -170,10 +170,10 @@ function Government() {
         <ul className="col-span-12 grid self-start border border-line bg-line [gap:1px] sm:grid-cols-2 lg:col-span-7 lg:col-start-6" data-stagger>
           {PUBLIC_SECTOR.map(([code, t, to]) => (
             <li key={code}>
-              <Link to={to} className="group flex h-full flex-col justify-between gap-6 bg-[#fff] p-5 transition-colors hover:bg-[#FAF9F6]">
+              <Link to={to} className="group flex h-full flex-col justify-between gap-6 bg-surface p-5 transition-colors hover:bg-surface2">
                 <span className="flex items-start justify-between gap-3">
                   <span className="font-mono text-[13px] font-medium text-ink">{code}</span>
-                  <ArrowUpRight className="h-4 w-4 flex-shrink-0 text-faint transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#0B66B8]" aria-hidden="true" />
+                  <ArrowUpRight className="h-4 w-4 flex-shrink-0 text-faint transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-text" aria-hidden="true" />
                 </span>
                 <span className="text-[14px] leading-snug text-muted">{t}</span>
               </Link>
@@ -194,7 +194,7 @@ function Sectors() {
         <ul className="mt-12 grid border-l border-t border-line sm:grid-cols-2 lg:grid-cols-4">
           {INDUSTRIES.map(([t, to], i) => (
             <li key={t} className="border-b border-r border-line">
-              <Link to={to} className="group flex items-baseline justify-between gap-4 px-5 py-4 transition-colors hover:bg-[#fff]">
+              <Link to={to} className="group flex items-baseline justify-between gap-4 px-5 py-4 transition-colors hover:bg-surface2">
                 <span className="flex items-baseline gap-4"><span className="idx">{String(i + 1).padStart(2, "0")}</span><span className="text-[15px] text-ink">{t}</span></span>
                 <ArrowUpRight className="h-3.5 w-3.5 flex-shrink-0 text-faint opacity-0 transition-opacity group-hover:opacity-100" aria-hidden="true" />
               </Link>
@@ -214,10 +214,10 @@ function Tools() {
           sub="Free calculators built on our own 2026 prices. No sign-up; share the result on WhatsApp or send it to us for an exact quote." />
         <div className="mt-12 grid gap-px border border-line bg-line md:grid-cols-2" data-stagger>
           {TOOLS.map(([to, t, b], i) => (
-            <Link key={to} to={to} className="group bg-[#fff] p-6 transition-colors hover:bg-[#FAF9F6] sm:p-7">
+            <Link key={to} to={to} className="group bg-surface p-6 transition-colors hover:bg-surface2 sm:p-7">
               <span className="flex items-start justify-between gap-4">
                 <span><span className="idx">T{i + 1}</span><span className="mt-3 block text-[1.1rem] font-semibold tracking-[-0.02em] text-ink">{t}</span></span>
-                <ArrowUpRight className="mt-1 h-4 w-4 flex-shrink-0 text-faint transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#0B66B8]" aria-hidden="true" />
+                <ArrowUpRight className="mt-1 h-4 w-4 flex-shrink-0 text-faint transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-text" aria-hidden="true" />
               </span>
               <span className="mt-2 block text-[14.5px] leading-relaxed text-muted">{b}</span>
             </Link>
@@ -265,8 +265,8 @@ function Faq() {
               <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5">
                 <h3 className="flex gap-4 text-left text-[15.5px] font-semibold leading-snug text-ink sm:text-[16.5px]"><span className="idx pt-0.5">{String(i + 1).padStart(2, "0")}</span>{q}</h3>
                 <span className="relative mt-1.5 h-3 w-3 flex-shrink-0" aria-hidden="true">
-                  <span className="absolute left-0 top-1/2 h-px w-3 bg-ink" />
-                  <span className="absolute left-1/2 top-0 h-3 w-px bg-ink transition-transform duration-300 group-open:scale-y-0" />
+                  <span className="absolute left-0 top-1/2 h-px w-3 bg-current" />
+                  <span className="absolute left-1/2 top-0 h-3 w-px bg-current transition-transform duration-300 group-open:scale-y-0" />
                 </span>
               </summary>
               <p className="pb-6 pl-9 pr-8 text-[15px] leading-relaxed text-muted">{a}</p>

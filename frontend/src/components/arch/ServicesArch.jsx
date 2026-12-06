@@ -10,7 +10,7 @@ import { motion as Motion, useInView, useReducedMotion } from "motion/react";
 import { PILLARS } from "../../Data/pillars";
 
 const ease = [0.215, 0.61, 0.355, 1];
-const tick = <Check className="h-3.5 w-3.5 flex-shrink-0 text-[#047857]" strokeWidth={2.2} aria-hidden="true" />;
+const tick = <Check className="h-3.5 w-3.5 flex-shrink-0 text-[#34D399]" strokeWidth={2.2} aria-hidden="true" />;
 
 function Demo({ to, index, title, body, label, children }) {
   const ref = useRef(null);
@@ -18,7 +18,7 @@ function Demo({ to, index, title, body, label, children }) {
   const reduce = useReducedMotion();
   const on = seen || reduce;
   return (
-    <Link ref={ref} to={to} className="group flex flex-col bg-[#FAF9F6] transition-colors duration-300 hover:bg-[#fff] focus-visible:relative focus-visible:z-10">
+    <Link ref={ref} to={to} className="group flex flex-col bg-paper transition-colors duration-300 hover:bg-surface2 focus-visible:relative focus-visible:z-10">
       <div aria-hidden="true" className="relative flex h-[17.5rem] items-center justify-center overflow-hidden border-b border-line px-6 py-6">
         {children(on)}
       </div>
@@ -38,10 +38,10 @@ function ChatScene({ on }) {
     <div className="flex w-full max-w-sm flex-col gap-1.5">
       {CHAT.map(([who, t], i) => (
         <Motion.p key={t} initial={{ opacity: 0, y: 10 }} animate={on ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.5, ease, delay: 0.15 + i * 0.4 }}
-          className={`max-w-[85%] rounded-[6px] px-3 py-1.5 text-[12.5px] leading-snug ${who === "in" ? "border border-line bg-[#fff] text-ink" : "ml-auto bg-accent text-[#fff]"}`}>{t}</Motion.p>
+          className={`max-w-[85%] rounded-[6px] px-3 py-1.5 text-[12.5px] leading-snug ${who === "in" ? "border border-line bg-surface text-ink" : "ml-auto bg-accent text-[#fff]"}`}>{t}</Motion.p>
       ))}
       <Motion.p initial={{ opacity: 0 }} animate={on ? { opacity: 1 } : {}} transition={{ duration: 0.4, delay: 1.9 }}
-        className="mt-1 flex w-fit items-center gap-1.5 border border-line bg-[#fff] px-2 py-1 font-mono text-[10.5px] text-ink">{tick}Written to the clinic's calendar</Motion.p>
+        className="mt-1 flex w-fit items-center gap-1.5 border border-line bg-surface px-2 py-1 font-mono text-[10.5px] text-ink">{tick}Written to the clinic's calendar</Motion.p>
     </div>
   );
 }
@@ -50,7 +50,7 @@ const FIELDS = [["Supplier", "Shree Polymers Pvt Ltd"], ["GSTIN", "27ABCDS1234F1
 function InvoiceScene({ on }) {
   return (
     <div className="grid w-full max-w-sm grid-cols-[0.8fr_1fr] items-center gap-4">
-      <div className="relative overflow-hidden border border-line bg-[#fff] p-3">
+      <div className="relative overflow-hidden border border-line bg-surface p-3">
         <div className="h-1.5 w-1/2 bg-line2" />
         <div className="mt-3 space-y-1.5">{[90, 70, 80, 60, 85, 50, 75].map((w, i) => <div key={i} className="h-1 bg-line" style={{ width: `${w}%` }} />)}</div>
         <div className="ml-auto mt-3 h-1.5 w-1/3 bg-line2" />
@@ -66,7 +66,7 @@ function InvoiceScene({ on }) {
           ))}
         </dl>
         <Motion.p initial={{ opacity: 0 }} animate={on ? { opacity: 1 } : {}} transition={{ duration: 0.4, delay: 1.7 }}
-          className="mt-2 flex w-fit items-center gap-1.5 border border-line bg-[#fff] px-2 py-1 font-mono text-[10.5px] text-ink">{tick}Posted to Tally</Motion.p>
+          className="mt-2 flex w-fit items-center gap-1.5 border border-line bg-surface px-2 py-1 font-mono text-[10.5px] text-ink">{tick}Posted to Tally</Motion.p>
       </div>
     </div>
   );
@@ -78,7 +78,7 @@ function ClockScene({ on }) {
   useEffect(() => { setNow(new Date()); const t = setInterval(() => setNow(new Date()), 30000); return () => clearInterval(t); }, []);
   const hourIn = (tz) => (now ? Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hour12: false, timeZone: tz }).format(now)) % 24 : 0);
   return (
-    <ul className="w-full max-w-xs space-y-3 border border-line bg-[#fff] p-4">
+    <ul className="w-full max-w-xs space-y-3 border border-line bg-surface p-4">
       {CITIES.map(([city, tz], i) => {
         const h = hourIn(tz);
         const working = now && h >= 9 && h < 18;
@@ -108,12 +108,12 @@ function LedgerScene({ on }) {
   }, [on]);
   const total = TRUCKS.slice(0, shown).reduce((s, t) => s + t[2], 0);
   return (
-    <div className="w-full max-w-sm border border-line bg-[#fff] p-4 font-mono text-[11px]">
+    <div className="w-full max-w-sm border border-line bg-surface p-4 font-mono text-[11px]">
       <p className="flex items-center justify-between text-faint"><span>Weighbridge, today</span><span className="text-ink tabular-nums">{total.toFixed(2)} t</span></p>
       <ul className="mt-2.5 divide-y divide-line">
         {TRUCKS.map(([v, m, w], i) => (
           <Motion.li key={v} initial={{ opacity: 0, x: -10 }} animate={i < shown ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.35, ease }}
-            className="grid grid-cols-[1fr_auto_auto] gap-3 py-1.5"><span className="text-ink">{v}</span><span className="text-faint">{m}</span><span className="text-[#0B66B8] tabular-nums">{w.toFixed(2)} t</span></Motion.li>
+            className="grid grid-cols-[1fr_auto_auto] gap-3 py-1.5"><span className="text-ink">{v}</span><span className="text-faint">{m}</span><span className="text-accent-text tabular-nums">{w.toFixed(2)} t</span></Motion.li>
         ))}
       </ul>
     </div>
@@ -123,7 +123,7 @@ function LedgerScene({ on }) {
 function PhoneScene({ on }) {
   return (
     <Motion.div initial={{ y: 80, opacity: 0 }} animate={on ? { y: 34, opacity: 1 } : {}} transition={{ duration: 0.9, ease }}
-      className="w-44 self-end overflow-hidden rounded-t-[1.4rem] border border-b-0 border-line2 bg-[#fff] p-1.5 pb-0">
+      className="w-44 self-end overflow-hidden rounded-t-[1.4rem] border border-b-0 border-line2 bg-surface p-1.5 pb-0">
       <img src="/product/parent-home-360.webp" alt="" width="360" height="780" loading="lazy" decoding="async" className="block w-full rounded-t-[1rem]" />
     </Motion.div>
   );
@@ -138,18 +138,18 @@ function UptimeScene({ on }) {
     return () => clearTimeout(t);
   }, [on]);
   return (
-    <div className="w-full max-w-sm border border-line bg-[#fff] p-4">
+    <div className="w-full max-w-sm border border-line bg-surface p-4">
       <div className="flex h-9 items-end gap-[3px]">
         {Array.from({ length: 30 }, (_, i) => (
           <Motion.span key={i} initial={{ scaleY: 0 }} animate={on ? { scaleY: 1 } : {}} transition={{ duration: 0.45, ease, delay: 0.2 + i * 0.02 }}
-            className={`flex-1 origin-bottom ${i === 17 && !resolved ? "h-1/2 bg-[#F59E0B]" : "h-full bg-[#9CC7EC]"}`} />
+            className={`flex-1 origin-bottom ${i === 17 && !resolved ? "h-1/2 bg-[#F59E0B]" : "h-full bg-[rgba(59,130,246,.55)]"}`} />
         ))}
       </div>
       <ul className="mt-3 text-[12.5px] text-muted">
         {CHECKS.map((c, i) => (
           <li key={c} className="flex items-center justify-between gap-3 border-t border-line py-1.5">
-            <span className="flex items-center gap-2">{i === 1 && !resolved ? <span className="h-3.5 w-3.5 rounded-full border border-[#B45309]" /> : tick}{c}</span>
-            {i === 1 && <span className={`px-1.5 py-0.5 font-mono text-[10px] ${resolved ? "border border-line text-muted" : "bg-[#FEF3C7] text-[#92400E]"}`}>{resolved ? "Resolved" : "Checking"}</span>}
+            <span className="flex items-center gap-2">{i === 1 && !resolved ? <span className="h-3.5 w-3.5 rounded-full border border-[#FBBF24]" /> : tick}{c}</span>
+            {i === 1 && <span className={`px-1.5 py-0.5 font-mono text-[10px] ${resolved ? "border border-line text-muted" : "bg-[rgba(251,191,36,.12)] text-[#FCD34D]"}`}>{resolved ? "Resolved" : "Checking"}</span>}
           </li>
         ))}
       </ul>

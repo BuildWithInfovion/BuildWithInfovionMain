@@ -11,7 +11,7 @@ import { AxisBottom, AxisLeft } from "@visx/axis";
 import { HeatmapRect } from "@visx/heatmap";
 
 const VW = 560, VH = 248;
-const INK = "#0F172A", MUTED = "#64748B", LINE = "#E2E8F0", ACC = "#0B66B8", SOFT = "#B9D3EE", WARN = "#B45309";
+const INK = "#F8FAFC", MUTED = "#94A3B8", LINE = "rgba(255,255,255,.1)", ACC = "#3B82F6", SOFT = "#1E3A5F", WARN = "#FBBF24";
 const tickLabel = () => ({ fill: MUTED, fontSize: 10, fontFamily: "JetBrains Mono, monospace", textAnchor: "middle" });
 const tickLabelLeft = () => ({ fill: MUTED, fontSize: 10, fontFamily: "JetBrains Mono, monospace", textAnchor: "end", dx: -4, dy: 3 });
 
@@ -48,7 +48,7 @@ function Heatmap({ chart }) {
   const bw = (VW - m.l - m.r) / HOURS.length, bh = (VH - m.t - m.b) / DAYS.length;
   const x = scaleLinear({ domain: [0, HOURS.length], range: [0, VW - m.l - m.r] });
   const y = scaleLinear({ domain: [0, DAYS.length], range: [0, VH - m.t - m.b] });
-  const color = scaleLinear({ domain: [0, max], range: ["#EEF4FB", "#0B66B8"] });
+  const color = scaleLinear({ domain: [0, max], range: ["#111827", "#3B82F6"] });
   const close = x(12); // the front desk closes at 20:00
   return (
     <Frame label="Heatmap of WhatsApp messages to the clinic by hour and weekday, busiest on Saturday evenings" idle="41% of messages arrive after the front desk closes at 20:00"
@@ -87,7 +87,7 @@ function Funnel() {
         return (
           <g key={s} onMouseEnter={() => setHover(i)} onMouseLeave={() => setHover(null)}>
             <text x={m.l - 12} y={y(s) + y.bandwidth() / 2 + 4} textAnchor="end" fontSize="11.5" fill={INK}>{s}</text>
-            <Bar x={mid - bw / 2} y={y(s)} width={bw} height={y.bandwidth()} fill={i === FUNNEL.length - 1 ? ACC : hover === i ? "#7FAAD6" : SOFT} />
+            <Bar x={mid - bw / 2} y={y(s)} width={bw} height={y.bandwidth()} fill={i === FUNNEL.length - 1 ? ACC : hover === i ? "#2B5C99" : SOFT} />
             <text x={VW - m.r + 10} y={y(s) + y.bandwidth() / 2 + 4} fontSize="11" fontFamily="JetBrains Mono, monospace" fill={INK}>{v.toLocaleString("en-IN")}</text>
           </g>
         );
@@ -108,7 +108,7 @@ function Columns({ chart, unit = "t", idle, label }) {
       {chart.labels.map((l, i) => {
         const v = chart.values[i], top = y(v);
         return (
-          <Bar key={l} x={x(l)} y={top} width={x.bandwidth()} height={VH - m.b - top} fill={hover === i ? ACC : i === chart.values.indexOf(Math.max(...chart.values)) ? "#5C93CB" : SOFT}
+          <Bar key={l} x={x(l)} y={top} width={x.bandwidth()} height={VH - m.b - top} fill={hover === i ? ACC : i === chart.values.indexOf(Math.max(...chart.values)) ? "#2F6DC0" : SOFT}
             onMouseEnter={() => setHover(i)} onMouseLeave={() => setHover(null)} />
         );
       })}
@@ -138,10 +138,10 @@ function Beds() {
           <text x={left - 12} y={cell - 3} textAnchor="end" fontSize="11.5" fill={INK}>{ward}</text>
           {Array.from({ length: beds }, (_, i) => {
             const s = i < occ - due ? "occupied" : i < occ ? "occupied · discharge due" : "free";
-            const fill = s === "free" ? "#fff" : s === "occupied" ? ACC : "#F59E0B";
+            const fill = s === "free" ? "#0E1015" : s === "occupied" ? ACC : "#F59E0B";
             return (
               <rect key={i} x={left + (i % perRow) * (cell + gap)} y={Math.floor(i / perRow) * (cell + gap)} width={cell} height={cell} rx="1.5"
-                fill={fill} stroke={hover && hover.ward === ward && hover.n === i + 1 ? INK : s === "free" ? "#CBD5E1" : "none"}
+                fill={fill} stroke={hover && hover.ward === ward && hover.n === i + 1 ? INK : s === "free" ? "#475569" : "none"}
                 onMouseEnter={() => setHover({ ward, n: i + 1, s })} onMouseLeave={() => setHover(null)} />
             );
           })}
@@ -151,7 +151,7 @@ function Beds() {
       <g transform={`translate(${left}, ${VH - 10})`} fontSize="10" fontFamily="JetBrains Mono, monospace" fill={MUTED}>
         <rect width="9" height="9" y="-8" fill={ACC} /><text x="14">occupied</text>
         <rect x="90" width="9" height="9" y="-8" fill="#F59E0B" /><text x="104">discharge due</text>
-        <rect x="210" width="9" height="9" y="-8" fill="#fff" stroke="#CBD5E1" /><text x="224">free</text>
+        <rect x="210" width="9" height="9" y="-8" fill="#0E1015" stroke="#475569" /><text x="224">free</text>
       </g>
     </Frame>
   );

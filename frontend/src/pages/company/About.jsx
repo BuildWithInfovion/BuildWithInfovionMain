@@ -87,6 +87,7 @@ export default function About() {
             ["Registered office", fullAddress()],
             ["Service area", "All of India, and clients in the US, UK, Europe, the Gulf and Australia; head office in Pune"],
             ["Contact", `${COMPANY.email} · ${COMPANY.phone}`],
+            ["Working hours", "9 am to 10 pm India time (IST), seven days a week: live overlap with the Gulf, Singapore, the UK, Europe and US East Coast mornings"],
           ].map(([k, v]) => (
             <div key={k} className="bg-cell p-6">
               <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">{k}</dt>

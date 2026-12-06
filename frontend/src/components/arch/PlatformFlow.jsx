@@ -25,7 +25,7 @@ function StaticDiagram({ unified }) {
         })}
       </svg>
       {unified && LAYERS.map(([id, name, kind, sub]) => (
-        <div key={id} className={`absolute flex items-center justify-center gap-3 border bg-[#0F172A] px-3 text-center text-[12.5px] text-[#CBD5E1] ${kind === "orch" ? "flex-col border-[#7CC4FF]" : "border-[rgba(255,255,255,.18)]"}`}
+        <div key={id} className={`absolute flex items-center justify-center gap-3 border bg-surface2 px-3 text-center text-[12.5px] text-[#CBD5E1] ${kind === "orch" ? "flex-col border-[#7CC4FF]" : "border-[rgba(255,255,255,.18)]"}`}
           style={{ left: pct(pos[id].x, W), top: pct(pos[id].y, H), width: pct(pos[id].w, W), height: pct(pos[id].h, H) }}>
           <b className="font-semibold text-[#fff]">{name}</b>
           {kind === "orch" && <span className="font-mono text-[10.5px] text-[#BFE0FF]">{ORCH_CHIPS.join(" · ")}</span>}
@@ -33,7 +33,7 @@ function StaticDiagram({ unified }) {
         </div>
       ))}
       {TOOLS.map(([id, name, short, kind]) => (
-        <div key={id} className="absolute flex flex-col justify-center border border-[rgba(255,255,255,.16)] bg-[#0F172A] px-2.5 text-[12px] font-medium text-[#F1F5F9]"
+        <div key={id} className="absolute flex flex-col justify-center border border-[rgba(255,255,255,.16)] bg-surface2 px-2.5 text-[12px] font-medium text-[#F1F5F9]"
           style={{ left: pct(pos[id].x, W), top: pct(pos[id].y, H), width: pct(pos[id].w, W), height: pct(pos[id].h, H) }}>
           <span className="truncate">{unified ? short : name}</span>
           {!unified && <span className="font-mono text-[10px] text-[#8792A3]">{kind}</span>}
@@ -72,7 +72,7 @@ export default function PlatformFlow() {
   const pick = (u) => { touched.current = true; setUnified(u); };
 
   return (
-    <section id="platforms" data-dark="" className="arch-sec is-dark scroll-mt-24 bg-[#0B1120] py-24 text-[#A3ADBD] sm:py-28" data-rv="">
+    <section id="platforms" data-dark="" className="arch-sec is-dark scroll-mt-24 bg-surface py-24 text-[#A3ADBD] sm:py-28" data-rv="">
       <div className="arch-wrap">
         <div className="arch-grid items-end gap-y-5">
           <div className="col-span-12 lg:col-span-7">
@@ -89,8 +89,8 @@ export default function PlatformFlow() {
           <div className="inline-flex border border-[rgba(255,255,255,.14)] p-1" role="group" aria-label="Show the business before or after one platform">
             {[[false, "Today: scattered tools"], [true, "With one platform"]].map(([u, label]) => (
               <button key={label} type="button" aria-pressed={unified === u} onClick={() => pick(u)}
-                className={`relative px-4 py-2 text-[13px] font-medium transition-colors ${unified === u ? "text-[#0B1120]" : "text-[#A3ADBD] hover:text-[#fff]"}`}>
-                {unified === u && <Motion.span layoutId="pf-toggle" transition={{ duration: 0.3, ease }} className="absolute inset-0 bg-[#F4F6F8]" aria-hidden="true" />}
+                className={`relative px-4 py-2 text-[13px] font-medium transition-colors ${unified === u ? "text-white" : "text-[#A3ADBD] hover:text-[#fff]"}`}>
+                {unified === u && <Motion.span layoutId="pf-toggle" transition={{ duration: 0.3, ease }} className="absolute inset-0 bg-[#2563EB]" aria-hidden="true" />}
                 <span className="relative">{label}</span>
               </button>
             ))}
@@ -98,7 +98,7 @@ export default function PlatformFlow() {
           <p className="font-mono text-[11.5px] text-[#8792A3]">{unified ? `${PIPES.length} automated pipelines · 0 manual hand-offs` : `${HANDOFFS.length} manual hand-offs · each one a person copying data`}</p>
         </div>
 
-        <div ref={box} className="relative mt-5 w-full border border-[rgba(255,255,255,.1)] bg-[#0B1120]" style={{ aspectRatio: wide ? `${W} / ${H}` : "4 / 5" }}>
+        <div ref={box} className="relative mt-5 w-full border border-[rgba(255,255,255,.1)] bg-surface" style={{ aspectRatio: wide ? `${W} / ${H}` : "4 / 5" }}>
           <div aria-hidden="true" className="absolute inset-0" style={{ backgroundImage: "radial-gradient(rgba(148,163,184,.16) 1px, transparent 1px)", backgroundSize: "24px 24px" }} />
           {wide ? (
             near ? (

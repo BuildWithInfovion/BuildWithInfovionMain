@@ -13,6 +13,7 @@ export const PRERENDER_ROUTES = [
   "/about",
   "/why-infovion",
   "/questions",
+  "/sitemap",
   "/contact",
   // Free planning calculators for software buyers
   "/app-development-cost-calculator",

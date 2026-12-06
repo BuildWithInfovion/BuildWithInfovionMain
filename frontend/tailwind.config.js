@@ -5,16 +5,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Architectural light system (December 2026). One accent: the logo's orbit blue, deepened
-        // until white text on it and it on the canvas both pass WCAG AA (5.8:1 and 5.5:1).
-        paper: "#FAF9F6",      // canvas
-        ink: "#0F172A",        // text and dark surfaces
-        line: "#E2E8F0",       // structural hairlines
-        line2: "#CBD5E1",      // stronger hairline (hover, inputs)
-        muted: "#475569",      // secondary text, 7.2:1 on the canvas
-        faint: "#64748B",      // tertiary text, 4.5:1 on the canvas
-        accent: { DEFAULT: "#0B66B8", deep: "#084F8F", wash: "#EAF2FB", orbit: "#0A7BD1" },
-        night: "#0B1120",      // the one dark section
+        // Architectural dark system (December 2026); values live in CSS variables (index.css, :root)
+        // so opacity modifiers work (bg-surface/80). One accent: cobalt, white labels on it.
+        paper: "rgb(var(--c-bg) / <alpha-value>)",          // canvas #07080A
+        surface: "rgb(var(--c-surface) / <alpha-value>)",   // elevated #0E1015
+        surface2: "rgb(var(--c-surface2) / <alpha-value>)", // raised #14171F
+        ink: "rgb(var(--c-ink) / <alpha-value>)",           // headings #F8FAFC (never use bg-ink: legacy transparent utility)
+        line: "var(--c-line)",                              // hairline rgba(255,255,255,.08)
+        line2: "var(--c-line2)",                            // hover hairline rgba(255,255,255,.16)
+        muted: "rgb(var(--c-muted) / <alpha-value>)",       // body #94A3B8
+        faint: "rgb(var(--c-faint) / <alpha-value>)",       // labels #788598 (AA on the canvas)
+        accent: { DEFAULT: "#2563EB", deep: "#1D4ED8", text: "#60A5FA", wash: "rgba(37,99,235,.14)", orbit: "#38B6FF" },
+        night: "#0E1015",
         // The accent follows the logo's orbit blue (#38B6FF). "teal" is remapped to that blue so
         // every existing teal-* class on the site picks up the brand colour.
         teal: {

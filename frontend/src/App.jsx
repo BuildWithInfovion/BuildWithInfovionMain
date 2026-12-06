@@ -26,6 +26,7 @@ const Cyvion = lazy(() => import("./pages/cyvion/Cyvion"));
 const PlatformPage = lazy(() => import("./pages/company/PlatformPage"));
 const WhyInfovion = lazy(() => import("./pages/company/WhyInfovion"));
 const Questions = lazy(() => import("./pages/company/Questions"));
+const SiteMap = lazy(() => import("./pages/company/SiteMap"));
 // Free planning calculators for software buyers
 const AppCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.AppCostCalculatorPage })));
 const SoftwareCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.SoftwareCostCalculatorPage })));
@@ -171,9 +172,9 @@ function NotFound() {
         <meta name="robots" content="noindex" />
       </Helmet>
       <div className="text-center">
-        <p className="font-mono text-[13px] text-[#64748B]">Error 404</p>
-        <h1 className="mt-3 text-4xl font-semibold tracking-[-0.03em] text-[#0F172A] sm:text-5xl">This page doesn't exist</h1>
-        <p className="mt-3 text-[16px] text-[#475569]">The address may be mistyped, or the page may have moved.</p>
+        <p className="font-mono text-[13px] text-[#788598]">Error 404</p>
+        <h1 className="mt-3 text-4xl font-semibold tracking-[-0.03em] text-[#F8FAFC] sm:text-5xl">This page doesn't exist</h1>
+        <p className="mt-3 text-[16px] text-[#94A3B8]">The address may be mistyped, or the page may have moved.</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link to="/" className="btn-a px-6 py-3 text-[14px]">Go to the homepage</Link>
           <Link to="/services" className="btn-b px-6 py-3 text-[14px]">Our services</Link>
@@ -230,7 +231,7 @@ export function AppRoutes() {
         <meta name="twitter:image" content={ogImage} />
         <meta name="twitter:image:alt" content="Infovion Technologies, software development company in India" />
 
-        <meta name="theme-color" content={productOf(pathname) === "cyvion" ? "#05070D" : "#FAF9F6"} />
+        <meta name="theme-color" content={productOf(pathname) === "cyvion" ? "#05070D" : "#07080A"} />
         <script type="application/ld+json">{JSON.stringify(globalSchema)}</script>
         {CRUMBS[pathname.replace(/\/+$/, "")] && <script type="application/ld+json">{JSON.stringify(breadcrumbSchema(CRUMBS[pathname.replace(/\/+$/, "")]))}</script>}
       </Helmet>
@@ -268,6 +269,7 @@ export function AppRoutes() {
             <Route path="/about" element={<About />} />
             <Route path="/why-infovion" element={<WhyInfovion />} />
             <Route path="/questions" element={<Questions />} />
+            <Route path="/sitemap" element={<SiteMap />} />
             <Route path="/contact" element={<Contact />} />
 
             <Route path="/school-management-software" element={<SchoolHome />} />

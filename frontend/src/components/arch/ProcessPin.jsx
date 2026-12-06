@@ -49,7 +49,7 @@ function AppScreen({ live }) {
         <div data-pp className="flex-1 border border-line p-3">
           <p className="flex justify-between text-[11.5px]"><span className="font-medium text-ink">Orders, last 12 weeks</span><span className="font-mono text-faint">+31%</span></p>
           <svg viewBox="0 0 240 70" className="mt-2 h-[calc(100%-1.5rem)] w-full" preserveAspectRatio="none" aria-hidden="true">
-            {bars.map((b, i) => <rect key={i} x={i * 20 + 3} width="14" y={70 - b * 0.52} height={b * 0.52} fill={i === bars.length - 1 ? "#0B66B8" : "#CBD5E1"} />)}
+            {bars.map((b, i) => <rect key={i} x={i * 20 + 3} width="14" y={70 - b * 0.52} height={b * 0.52} fill={i === bars.length - 1 ? "#3B82F6" : "#2A3242"} />)}
           </svg>
         </div>
         <table data-pp className="w-full border border-line text-[11.5px]">
@@ -60,8 +60,8 @@ function AppScreen({ live }) {
           </tbody>
         </table>
       </div>
-      <div data-pp className="flex flex-col self-center overflow-hidden rounded-[14px] border border-line2 bg-[#FAF9F6] p-2">
-        <div className="rounded-[9px] border border-line bg-[#fff] p-2">
+      <div data-pp className="flex flex-col self-center overflow-hidden rounded-[14px] border border-line2 bg-paper p-2">
+        <div className="rounded-[9px] border border-line bg-surface p-2">
           <p className="text-[10px] font-medium text-ink">New order</p>
           <p className="mt-1 font-mono text-[9.5px] text-faint">Patil Builders</p>
           <div className="mt-2 space-y-1">{[80, 60, 70].map((w, i) => <div key={i} className="h-1.5 rounded-sm bg-line" style={{ width: `${w}%` }} />)}</div>
@@ -78,7 +78,7 @@ function Layer({ k }) {
     <Frame k={0}>
       <p data-pp className="absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 text-center sm:block font-mono text-[11px] leading-relaxed text-faint">3 sessions<br />9 people<br />14 pain points</p>
       {NOTES.map(([who, t, pos], i) => (
-        <div key={who} data-pp className={`absolute w-[44%] border border-line bg-[#FFFDF5] p-3 ${pos}`}>
+        <div key={who} data-pp className={`absolute w-[44%] border border-line bg-surface2 p-3 ${pos}`}>
           <p className="idx">Note {String(i + 1).padStart(2, "0")} · {who}</p>
           <p className="mt-2 text-[13.5px] leading-snug text-ink">{t}</p>
         </div>
@@ -87,19 +87,19 @@ function Layer({ k }) {
   );
   if (k === 1) return (
     <Frame k={1}>
-      <div className="absolute inset-0" style={{ backgroundImage: "linear-gradient(#EEF3FA 1px, transparent 1px), linear-gradient(90deg, #EEF3FA 1px, transparent 1px)", backgroundSize: "24px 24px" }} aria-hidden="true" />
+      <div className="absolute inset-0" style={{ backgroundImage: "linear-gradient(rgba(96,165,250,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(96,165,250,.07) 1px, transparent 1px)", backgroundSize: "24px 24px" }} aria-hidden="true" />
       <svg data-pp viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 h-full w-full" aria-hidden="true">
-        {["M30 28 H50 V42", "M70 28 H50 V42", "M30 72 H50 V58", "M70 72 H50 V58"].map((d) => <path key={d} d={d} fill="none" stroke="#0B66B8" strokeWidth="1" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" />)}
+        {["M30 28 H50 V42", "M70 28 H50 V42", "M30 72 H50 V58", "M70 72 H50 V58"].map((d) => <path key={d} d={d} fill="none" stroke="#3B82F6" strokeWidth="1" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" />)}
       </svg>
       {MODULES.map(([m, pos]) => (
-        <div key={m} data-pp className={`absolute w-[38%] border border-dashed border-[#0B66B8] bg-[#fff]/80 px-3 py-2.5 ${pos}`}>
+        <div key={m} data-pp className={`absolute w-[38%] border border-dashed border-[#3B82F6] bg-surface/80 px-3 py-2.5 ${pos}`}>
           <p className="text-[13.5px] font-medium text-ink">{m}</p>
-          <p className="font-mono text-[10.5px] text-[#0B66B8]">module · 3 roles</p>
+          <p className="font-mono text-[10.5px] text-accent-text">module · 3 roles</p>
         </div>
       ))}
-      <div data-pp className="absolute left-1/2 top-1/2 w-[26%] -translate-x-1/2 -translate-y-1/2 border border-[#0B66B8] bg-accent-wash px-3 py-2 text-center">
+      <div data-pp className="absolute left-1/2 top-1/2 w-[26%] -translate-x-1/2 -translate-y-1/2 border border-[#3B82F6] bg-accent-wash px-3 py-2 text-center">
         <p className="text-[12.5px] font-medium text-ink">One database</p>
-        <p className="font-mono text-[10px] text-[#0B66B8]">PostgreSQL</p>
+        <p className="font-mono text-[10px] text-accent-text">PostgreSQL</p>
       </div>
       <p data-pp className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap font-mono text-[10.5px] text-ink">Fixed price and 12-week plan, signed</p>
     </Frame>
@@ -112,10 +112,10 @@ function Layer({ k }) {
   return (
     <Frame k={3}>
       <AppScreen live />
-      <div data-pp className="absolute bottom-4 left-4 w-[62%] border border-line bg-[#fff] p-3 shadow-[0_20px_40px_-24px_rgba(15,23,42,.35)]">
-        <p className="flex items-center justify-between"><span className="text-[12.5px] font-semibold text-ink">Handed over</span><span className="font-mono text-[10.5px] text-[#047857]">uptime 99.95% · 30 d</span></p>
+      <div className="absolute bottom-4 left-4 w-[62%] border border-line2 bg-surface2 p-3 shadow-[0_24px_48px_-20px_rgba(0,0,0,.9)]">
+        <p className="flex items-center justify-between"><span className="text-[12.5px] font-semibold text-ink">Handed over</span><span className="font-mono text-[10.5px] text-[#34D399]">uptime 99.95% · 30 d</span></p>
         <ul className="mt-2 space-y-1">
-          {HANDOVER.map((h) => <li key={h} className="flex items-center gap-2 text-[12px] text-muted"><Check className="h-3.5 w-3.5 flex-shrink-0 text-[#047857]" strokeWidth={2} aria-hidden="true" />{h}</li>)}
+          {HANDOVER.map((h) => <li key={h} className="flex items-center gap-2 text-[12px] text-muted"><Check className="h-3.5 w-3.5 flex-shrink-0 text-[#34D399]" strokeWidth={2} aria-hidden="true" />{h}</li>)}
         </ul>
       </div>
     </Frame>
@@ -222,7 +222,7 @@ export default function ProcessPin() {
   }
 
   return (
-    <section id="approach" ref={root} className="arch-sec flex h-screen flex-col justify-center bg-[#FAF9F6] py-10" data-rv="">
+    <section id="approach" ref={root} className="arch-sec flex h-screen flex-col justify-center bg-paper py-10" data-rv="">
       <div className="arch-wrap w-full">
         <Head />
         <div className="arch-grid mt-10 items-stretch">
@@ -233,8 +233,8 @@ export default function ProcessPin() {
                   className="group relative block w-full py-5 text-left">
                   <span className="absolute left-0 top-[-1px] h-px bg-accent transition-[width] duration-500 ease-out" style={{ width: step === i ? "100%" : step > i ? "0%" : "0%" }} aria-hidden="true" />
                   <span className="flex items-baseline gap-4">
-                    <span className={`idx transition-colors ${step === i ? "!text-[#0B66B8]" : ""}`}>{String(i + 1).padStart(2, "0")} / 04</span>
-                    <span className={`display text-[1.4rem] transition-colors duration-300 ${step === i ? "" : "!text-[#94A3B8] group-hover:!text-[#475569]"}`}>{t}</span>
+                    <span className={`idx transition-colors ${step === i ? "!text-accent-text" : ""}`}>{String(i + 1).padStart(2, "0")} / 04</span>
+                    <span className={`display text-[1.4rem] transition-colors duration-300 ${step === i ? "" : "!text-[#4B5563] group-hover:!text-[#94A3B8]"}`}>{t}</span>
                   </span>
                   <span className={`grid transition-[grid-template-rows,opacity] duration-500 ease-out ${step === i ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}>
                     <span className="overflow-hidden pl-[4.6rem]">

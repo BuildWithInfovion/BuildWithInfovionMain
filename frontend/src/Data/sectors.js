@@ -50,6 +50,7 @@ export const SECTORS = [
       ["Stores, purchase and job work", "Stock by location and batch, purchase orders, GRN, and material sent to job workers with challans and the returns tracked, for GST job work records."],
       ["Dispatch and customer schedules", "Delivery schedules from customers, packing, GST e-invoice and e-way bill generation, and dispatch status for the sales team."],
       ["Maintenance", "Preventive maintenance by running hours or calendar, breakdown logging with downtime, and spares consumption."],
+      ["Weighbridge and bulk-material ERP", "Weighbridge readings captured straight from the indicator over RS-232 or TCP, with vehicle photos, gross, tare and net weight, royalty passes and GST invoices, for crushers, quarries, steel, scrap, cement and agri-commodity plants."],
       ["Supplier and customer portals", "Schedules, purchase orders and delivery confirmations shared with suppliers, and order status for customers, instead of email chains."],
       ["Shop-floor screens in Indian languages", "Large-button tablet screens for operators and supervisors in Hindi, Marathi, Gujarati, Tamil, English or whichever language the line works in."],
     ],
@@ -225,7 +226,7 @@ export const SECTORS = [
     build: [
       ["Pre-bid technical support", "Solution architecture, technical proposal sections, effort and timeline estimates, and a compliance matrix against the tender's technical requirements."],
       ["Development to the SRS", "Websites, citizen service portals, officer workflows, MIS dashboards and field apps built to the department's specification, with fortnightly demonstrations."],
-      ["GIGW 3.0 and accessibility", "Bilingual content, WCAG 2.1 AA accessibility and the GIGW checklist items, tested before submission."],
+      ["GIGW 3.0, WCAG 2.1 AA and STQC readiness", "Bilingual content, WCAG 2.1 AA accessibility and the GIGW checklist items, tested before submission, with the Website Quality Manual and evidence the STQC Directorate reviews for its Website Quality certification."],
       ["Security audit readiness", "OWASP practices from the start, and fixes for the findings of the CERT-In empanelled auditor the department appoints, through to the clean report."],
       ["Documentation pack", "SRS, design documents, test cases and results, UAT support, user and admin manuals, training material and source code handover."],
       ["Private and corporate RFPs", "Technical responses and delivery for tenders issued by corporates, PSUs, hospitals, universities and CSR foundations: vendor portals, ERP modules, apps and integrations, to the buyer's security questionnaire and acceptance criteria."],

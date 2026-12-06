@@ -27,11 +27,11 @@ export default function SolutionsShowcase() {
           </p>
         </div>
 
-        <Tabs.Root value={tab} onValueChange={setTab} orientation="vertical" className="mt-14 grid border border-line bg-[#fff] lg:grid-cols-12">
-          <Tabs.List aria-label="Solution blueprints" className="no-scrollbar flex overflow-x-auto border-b border-line bg-[#FAF9F6] lg:col-span-4 lg:flex-col lg:overflow-visible lg:border-b-0 lg:border-r">
+        <Tabs.Root value={tab} onValueChange={setTab} orientation="vertical" className="mt-14 grid border border-line bg-surface lg:grid-cols-12">
+          <Tabs.List aria-label="Solution blueprints" className="no-scrollbar flex overflow-x-auto border-b border-line bg-paper lg:col-span-4 lg:flex-col lg:overflow-visible lg:border-b-0 lg:border-r">
             {SHOWCASE.map((p, i) => (
               <Tabs.Trigger key={p.slug} value={p.slug}
-                className="group relative flex min-w-[15rem] flex-shrink-0 items-baseline gap-4 border-r border-line px-5 py-4 text-left transition-colors data-[state=active]:bg-[#fff] lg:min-w-0 lg:border-b lg:border-r-0 lg:last:border-b-0">
+                className="group relative flex min-w-[15rem] flex-shrink-0 items-baseline gap-4 border-r border-line px-5 py-4 text-left transition-colors data-[state=active]:bg-surface lg:min-w-0 lg:border-b lg:border-r-0 lg:last:border-b-0">
                 {tab === p.slug && <Motion.span layoutId="sol-tab" transition={{ duration: 0.3, ease }} className="absolute bottom-0 left-0 h-[2px] w-full bg-accent lg:inset-y-0 lg:h-auto lg:w-[2px]" aria-hidden="true" />}
                 <span className="idx">{String(i + 1).padStart(2, "0")}</span>
                 <span>
@@ -50,7 +50,7 @@ export default function SolutionsShowcase() {
                 <p className="mt-3 max-w-2xl text-[14.5px] leading-relaxed text-muted">{p.summary}</p>
 
                 <div className="mt-6 border border-line">
-                  <p className="flex items-center justify-between gap-3 border-b border-line bg-[#FAF9F6] px-4 py-2">
+                  <p className="flex items-center justify-between gap-3 border-b border-line bg-paper px-4 py-2">
                     <span className="truncate font-mono text-[11.5px] text-faint">{p.appUrl}</span>
                     <span className="text-[12px] font-medium text-ink">{p.slug === "ai-invoice-processing-tally" ? "Invoices this month, stage by stage" : p.slug === "hospital-management-system" ? "Beds by ward, now" : p.mock.chart.title}</span>
                   </p>

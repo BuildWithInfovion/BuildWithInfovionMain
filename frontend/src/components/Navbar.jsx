@@ -6,7 +6,7 @@ import { COMPANY, PRODUCTS, jmsTrial } from "../Data/company";
 import { SHOWCASE, showcasePath } from "../Data/showcase";
 import { PILLARS } from "../Data/pillars";
 import { productOf } from "../lib/sections";
-import InfovionLogo from "./site/InfovionLogo";
+import HeaderLogo from "./site/HeaderLogo";
 
 /** A link that may point to another site (the JMS app). */
 const Go = ({ to, className, children }) =>
@@ -108,7 +108,7 @@ const Item = ({ to, title, line, index }) => (
   </Link>
 );
 
-export default function Navbar({ theme = "light" }) {
+export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [menu, setMenu] = useState(null);
   const [scroll, setScroll] = useState({ solid: false, compact: false });
@@ -176,7 +176,6 @@ export default function Navbar({ theme = "light" }) {
       <header
         ref={navRef}
         className="hdr fixed left-0 right-0 top-0 z-50 print:hidden"
-        data-theme={theme}
         data-solid={scroll.solid || menu || isOpen ? "" : undefined}
         data-compact={scroll.compact ? "" : undefined}
       >
@@ -184,16 +183,16 @@ export default function Navbar({ theme = "light" }) {
           <div className="arch-wrap">
             <div className="hdr-row flex items-center justify-between gap-4">
               <Link to="/" className="logo-link -ml-1 flex flex-shrink-0 items-center rounded-[4px] p-1" aria-label="Infovion Technologies — Home">
-                <InfovionLogo variant="lockup" animate className="hdr-logo" />
+                <span className="logo-in"><HeaderLogo className="hdr-logo" /></span>
               </Link>
 
               <nav aria-label="Main" className="hidden items-center lg:flex">
                 <div className="relative" onMouseEnter={() => hoverOpen("services")} onMouseLeave={hoverClose}>
                   {trigger("services", "Services")}
                   <Panel id="services" open={menu === "services"} className="left-1/2 w-[920px] -translate-x-[38%]">
-                    <div className="grid grid-cols-4 gap-px bg-[#E2E8F0]" style={theme === "dark" ? { background: "rgba(255,255,255,.08)" } : undefined}>
+                    <div className="grid grid-cols-4 gap-px overflow-hidden rounded-[4px] bg-white/[0.08]">
                       {PILLARS.map((p, pi) => (
-                        <div key={p.key} className={theme === "dark" ? "bg-[#070a12] p-2" : "bg-[#fff] p-2"}>
+                        <div key={p.key} className="bg-[#0E1015] p-2">
                           <p className="px-3 pb-2 pt-2">
                             <span className="idx">{String(pi + 1).padStart(2, "0")} / 04</span>
                             <span className="mt-2 block text-[13px] font-semibold">{p.name}</span>
@@ -202,14 +201,14 @@ export default function Navbar({ theme = "light" }) {
                             <Link key={to} to={to} className="hdr-menu-item block px-3 py-1.5 text-[13.5px] leading-snug opacity-85 hover:opacity-100">{t}</Link>
                           ))}
                           {p.items.length > 6 && (
-                            <Link to="/services" className="hdr-menu-item block px-3 py-1.5 text-[13px] text-[#0B66B8]">{p.items.length - 6} more</Link>
+                            <Link to="/services" className="hdr-menu-item block px-3 py-1.5 text-[13px] text-[#60A5FA]">{p.items.length - 6} more</Link>
                           )}
                         </div>
                       ))}
                     </div>
                     <div className="flex items-center justify-between px-3 pb-1 pt-3">
                       <span className="idx">18 services · 4 pillars</span>
-                      <Link to="/services" className="inline-flex items-center gap-1 text-[13px] font-medium text-[#0B66B8] hover:underline">All services <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
+                      <Link to="/services" className="inline-flex items-center gap-1 text-[13px] font-medium text-[#60A5FA] hover:underline">All services <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" /></Link>
                     </div>
                   </Panel>
                 </div>
@@ -220,8 +219,8 @@ export default function Navbar({ theme = "light" }) {
                     {PRODUCTS.map((p, i) => (
                       <Item key={p.slug} to={p.to} index={String(i + 1).padStart(2, "0")} title={p.name} line={`${p.short} · ${p.status}`} />
                     ))}
-                    <div className="mt-1 border-t border-[#E2E8F0] px-3 pb-1 pt-2.5" style={theme === "dark" ? { borderColor: "rgba(255,255,255,.08)" } : undefined}>
-                      <Link to="/products" className="text-[13px] font-medium text-[#0B66B8] hover:underline">All products</Link>
+                    <div className="mt-1 border-t border-white/[0.08] px-3 pb-1 pt-2.5">
+                      <Link to="/products" className="text-[13px] font-medium text-[#60A5FA] hover:underline">All products</Link>
                     </div>
                   </Panel>
                 </div>
@@ -238,7 +237,7 @@ export default function Navbar({ theme = "light" }) {
                         <p className="idx px-3 pb-1 pt-2">Platforms</p>
                         {PLATFORM_LINKS.map(([to, t, l], i) => <Item key={to} to={to} index={String.fromCharCode(65 + i)} title={t} line={l} />)}
                         <div className="px-3 pt-3">
-                          <Link to="/case-studies#blueprints" className="text-[13px] font-medium text-[#0B66B8] hover:underline">Case studies and blueprints</Link>
+                          <Link to="/case-studies#blueprints" className="text-[13px] font-medium text-[#60A5FA] hover:underline">Case studies and blueprints</Link>
                         </div>
                       </div>
                     </div>
@@ -249,7 +248,7 @@ export default function Navbar({ theme = "light" }) {
                   {trigger("industries", "Industries")}
                   <Panel id="industries" open={menu === "industries"} className="left-1/2 w-[300px] -translate-x-1/2">
                     {INDUSTRY_LINKS.map(([to, t]) => (
-                      <Link key={to} to={to} className={`hdr-menu-item block px-3 py-2 text-[14px] ${to === "/industries" ? "text-[#0B66B8]" : ""}`}>{t}</Link>
+                      <Link key={to} to={to} className={`hdr-menu-item block px-3 py-2 text-[14px] ${to === "/industries" ? "text-[#60A5FA]" : ""}`}>{t}</Link>
                     ))}
                   </Panel>
                 </div>
@@ -302,10 +301,10 @@ export default function Navbar({ theme = "light" }) {
               </Link>
               <nav aria-label={`${sub.name} pages`} className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
                 {sub.links.map(([to, label]) => (
-                  <NavLink key={to} to={to} end className={({ isActive }) => `hdr-link whitespace-nowrap px-2.5 py-1 text-[12.5px] font-medium ${isActive ? "active underline decoration-[#0B66B8] decoration-2 underline-offset-[11px]" : ""}`}>{label}</NavLink>
+                  <NavLink key={to} to={to} end className={({ isActive }) => `hdr-link whitespace-nowrap px-2.5 py-1 text-[12.5px] font-medium ${isActive ? "active underline decoration-[#3B82F6] decoration-2 underline-offset-[11px]" : ""}`}>{label}</NavLink>
                 ))}
               </nav>
-              <Go to={sub.cta[0]} className="hidden flex-shrink-0 text-[12.5px] font-semibold text-[#0B66B8] hover:underline md:inline">{sub.cta[1]}</Go>
+              <Go to={sub.cta[0]} className="hidden flex-shrink-0 text-[12.5px] font-semibold text-[#60A5FA] hover:underline md:inline">{sub.cta[1]}</Go>
             </div>
           </div>
         )}
@@ -319,11 +318,11 @@ export default function Navbar({ theme = "light" }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.25, ease }}
-            className={`fixed inset-0 z-40 overflow-y-auto lg:hidden ${theme === "dark" ? "bg-[#070b14] text-[#F4F6F8]" : "bg-[#FAF9F6] text-[#0F172A]"}`}
+            className="fixed inset-0 z-40 overflow-y-auto bg-[#07080A] text-[#F8FAFC] lg:hidden"
           >
             <nav aria-label="Mobile" className="arch-wrap pb-16 pt-24">
               {MENUS.map(([m, label], i) => (
-                <div key={m} className={`border-b ${theme === "dark" ? "border-[rgba(255,255,255,.08)]" : "border-[#E2E8F0]"}`}>
+                <div key={m} className="border-b border-white/[0.08]">
                   <button type="button" onClick={() => setMobileSection(mobileSection === m ? null : m)} aria-expanded={mobileSection === m}
                     className="flex w-full items-baseline gap-4 py-4 text-left">
                     <span className="idx">{String(i + 1).padStart(2, "0")}</span>

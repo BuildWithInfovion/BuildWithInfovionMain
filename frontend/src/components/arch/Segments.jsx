@@ -57,7 +57,7 @@ function Clocks() {
     return { h: h + m / 60, label: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}` };
   };
   return (
-    <div className="border border-line bg-[#fff]">
+    <div className="border border-line bg-surface">
       <p className="flex items-center justify-between border-b border-line px-3 py-2"><span className="idx">Working day, now</span><span className="idx">09–18 h</span></p>
       <ul className="space-y-2.5 px-3 py-3">
         {CITIES.map(([city, tz]) => {
@@ -81,7 +81,7 @@ function Clocks() {
 
 function Artefact({ k }) {
   if (k === "business") return (
-    <div className="grid grid-cols-3 border border-line bg-[#fff]">
+    <div className="grid grid-cols-3 border border-line bg-surface">
       {[["Line efficiency", "87%", [40, 55, 62, 58, 71, 80, 87]], ["Orders today", "248", [12, 18, 15, 22, 26, 24, 31]], ["Stock turns", "6.4×", [4, 4.6, 5.1, 5.4, 5.9, 6.1, 6.4]]].map(([t, v, s], i) => {
         const max = Math.max(...s);
         return (
@@ -89,7 +89,7 @@ function Artefact({ k }) {
             <p className="text-[11px] text-faint">{t}</p>
             <p className="mt-1 font-mono text-[18px] text-ink">{v}</p>
             <svg viewBox="0 0 70 18" className="mt-2 h-[18px] w-full" preserveAspectRatio="none" aria-hidden="true">
-              <polyline points={s.map((y, j) => `${j * (70 / (s.length - 1))},${18 - (y / max) * 16}`).join(" ")} fill="none" stroke="#0B66B8" strokeWidth="1.25" vectorEffect="non-scaling-stroke" />
+              <polyline points={s.map((y, j) => `${j * (70 / (s.length - 1))},${18 - (y / max) * 16}`).join(" ")} fill="none" stroke="#3B82F6" strokeWidth="1.25" vectorEffect="non-scaling-stroke" />
             </svg>
           </div>
         );
@@ -98,17 +98,17 @@ function Artefact({ k }) {
     </div>
   );
   if (k === "tender") return (
-    <table className="w-full border border-line bg-[#fff] text-left text-[11.5px]">
+    <table className="w-full border border-line bg-surface text-left text-[11.5px]">
       <caption className="border border-b-0 border-line px-3 py-2 text-left"><span className="idx">Compliance matrix · technical bid</span></caption>
       <tbody>
         {[["SRS 4.2.1", "Role-based access, 6 roles"], ["SRS 5.1", "GIGW 3.0 and WCAG 2.1 AA"], ["SRS 6.3", "CERT-In logging, 180 days"], ["SRS 7.2", "Data hosted in India"]].map(([c, r]) => (
-          <tr key={c} className="border-t border-line"><td className="px-3 py-1.5 font-mono text-faint">{c}</td><td className="px-3 py-1.5 text-muted">{r}</td><td className="px-3 py-1.5 text-right font-mono text-[10.5px] text-[#047857]">Compliant</td></tr>
+          <tr key={c} className="border-t border-line"><td className="px-3 py-1.5 font-mono text-faint">{c}</td><td className="px-3 py-1.5 text-muted">{r}</td><td className="px-3 py-1.5 text-right font-mono text-[10.5px] text-[#34D399]">Compliant</td></tr>
         ))}
       </tbody>
     </table>
   );
   if (k === "public") return (
-    <ul className="border border-line bg-[#fff] text-[12px]">
+    <ul className="border border-line bg-surface text-[12px]">
       {[["Text contrast", "4.5 : 1"], ["Keyboard only", "Pass"], ["Screen reader", "Pass"], ["Bilingual content", "EN · HI · MR"]].map(([a, b], i) => (
         <li key={a} className={`flex items-center justify-between px-3 py-2 ${i ? "border-t border-line" : ""}`}><span className="text-muted">{a}</span><span className="font-mono text-[11px] text-ink">{b}</span></li>
       ))}
@@ -116,7 +116,7 @@ function Artefact({ k }) {
   );
   if (k === "abroad") return <Clocks />;
   return (
-    <div data-dark className="border border-[#1E293B] bg-[#0B1120] p-3 text-[#E2E8F0]">
+    <div data-dark className="border border-white/[0.08] bg-surface p-3 text-[#E2E8F0]">
       <p className="flex justify-between font-mono text-[10.5px] text-[#8792A3]"><span>cyvion · last 24 h</span><span>sample</span></p>
       <ol className="mt-3 space-y-1.5 font-mono text-[11.5px]">
         {[["Alerts raised", "18,402", "100%"], ["Investigated", "18,402", "100%"], ["Cases opened", "6", "4%"], ["Awaiting decision", "2", "2%"]].map(([a, b, w], i) => (
@@ -149,7 +149,7 @@ export default function Segments() {
 
         <div className="mt-14 grid grid-cols-1 gap-px border border-line bg-line md:grid-cols-2 lg:grid-cols-12" data-stagger>
           {SEG.map((s, i) => (
-            <article key={s.key} className={`flex flex-col bg-[#FAF9F6] p-6 sm:p-8 ${s.span} ${i < 2 ? "md:col-span-1" : ""} ${i === 4 ? "md:col-span-2 lg:col-span-4" : ""}`}>
+            <article key={s.key} className={`flex flex-col bg-paper p-6 sm:p-8 ${s.span} ${i < 2 ? "md:col-span-1" : ""} ${i === 4 ? "md:col-span-2 lg:col-span-4" : ""}`}>
               <p className="flex items-baseline justify-between gap-4">
                 <span className="text-[13px] font-medium text-ink">{s.who}</span>
                 <span className="idx">{String(i + 1).padStart(2, "0")} / 05</span>

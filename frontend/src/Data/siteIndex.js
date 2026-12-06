@@ -161,6 +161,10 @@ export const TOP_LEVEL_ROUTES = [
   "offshore-software-development-singapore"
  ],
  [
+  "/edge-grant-singapore",
+  "edge-grant-singapore"
+ ],
+ [
   "/offshore-software-development-canada",
   "offshore-software-development-canada"
  ],
@@ -335,6 +339,11 @@ export const OFFSHORE_LINKS = [
   "offshore-software-development-singapore",
   "/offshore-software-development-singapore",
   "Singapore"
+ ],
+ [
+  "edge-grant-singapore",
+  "/edge-grant-singapore",
+  "EDGE grant (Singapore)"
  ],
  [
   "offshore-software-development-canada",

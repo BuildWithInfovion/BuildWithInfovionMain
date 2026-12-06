@@ -83,7 +83,7 @@ function buildEdges(unified, pos) {
       id: `h-${a}-${b}`, source: a, target: b, sourceHandle: `s${s}`, targetHandle: `t${t}`, type: "straight", label: word,
       style: { stroke: "#FB7185", strokeWidth: 1.25, strokeDasharray: "4 5" },
       labelStyle: { fill: "#FDA4AF", fontFamily: "JetBrains Mono, monospace", fontSize: 10 },
-      labelBgStyle: { fill: "#0B1120" }, labelBgPadding: [4, 2],
+      labelBgStyle: { fill: "#0E1015" }, labelBgPadding: [4, 2],
       markerEnd: { type: MarkerType.ArrowClosed, color: "#FB7185", width: 14, height: 14 },
     };
   });

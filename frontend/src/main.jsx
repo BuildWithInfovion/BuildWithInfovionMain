@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import "./index.css";
-import "./styles/legacy-light.css";
+import "./styles/legacy-dark.css";
 import App from "./App.jsx";
 
 const el = document.getElementById("root");

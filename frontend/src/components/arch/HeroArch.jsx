@@ -27,7 +27,7 @@ const FEED = [
   ["10:46:48", "approval", "Leave request · 2 days · approved"],
   ["10:47:15", "agent", "Invoice OL/7745 posted to Tally · ₹18,200"],
 ];
-const SRC_TONE = { agent: "text-[#0B66B8]", whatsapp: "text-[#047857]", approval: "text-[#B45309]", stock: "text-[#475569]", report: "text-[#475569]" };
+const SRC_TONE = { agent: "text-accent-text", whatsapp: "text-[#34D399]", approval: "text-[#FBBF24]", stock: "text-muted", report: "text-muted" };
 const BARS = [12, 18, 26, 22, 31, 28, 36, 33, 41, 38, 30, 24];
 const TABS = [["ops", "Operations"], ["agent", "AI agent"], ["approvals", "Approvals"]];
 const QUEUE = [["PO-121", "Kaveri Packaging", "₹2,31,400", "Finance"], ["EXP-88", "Site visit, Nashik", "₹6,850", "Ops lead"], ["PO-122", "Om Logistics", "₹48,000", "Finance"]];
@@ -62,7 +62,7 @@ function SystemPreview() {
   const max = Math.max(...bars);
 
   return (
-    <div ref={ref} className="surface relative overflow-hidden shadow-[0_1px_0_#E2E8F0,0_30px_60px_-40px_rgba(15,23,42,0.35)]" role="group" aria-label="Preview of an operations system for a sample company">
+    <div ref={ref} className="surface relative overflow-hidden shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)]" role="group" aria-label="Preview of an operations system for a sample company">
       {/* window bar */}
       <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-2.5">
         <span className="flex items-center gap-1.5" aria-hidden="true">
@@ -74,11 +74,11 @@ function SystemPreview() {
 
       <div className="grid grid-cols-[8.5rem_1fr] max-sm:grid-cols-1">
         {/* module rail */}
-        <nav aria-label="Modules in the sample system" className="border-r border-line bg-[#FAF9F6] p-3 max-sm:hidden">
+        <nav aria-label="Modules in the sample system" className="border-r border-line bg-paper p-3 max-sm:hidden">
           <p className="idx px-2 pb-2">Modules</p>
           {["Orders", "Inventory", "Approvals", "Accounts", "Reports", "AI agent"].map((m, i) => (
-            <p key={m} className={`flex items-center justify-between rounded-[3px] px-2 py-1.5 text-[12.5px] ${i === 0 ? "bg-[#fff] font-medium text-ink shadow-[0_0_0_1px_#E2E8F0]" : "text-muted"}`}>
-              {m}{m === "Approvals" && <span className="font-mono text-[10.5px] text-[#B45309]">{awaiting}</span>}
+            <p key={m} className={`flex items-center justify-between rounded-[3px] px-2 py-1.5 text-[12.5px] ${i === 0 ? "bg-surface font-medium text-ink shadow-[0_0_0_1px_rgba(255,255,255,.1)]" : "text-muted"}`}>
+              {m}{m === "Approvals" && <span className="font-mono text-[10.5px] text-[#FBBF24]">{awaiting}</span>}
             </p>
           ))}
         </nav>
@@ -114,7 +114,7 @@ function SystemPreview() {
                 <svg viewBox="0 0 240 60" className="mt-2 h-[60px] w-full" preserveAspectRatio="none" aria-hidden="true">
                   {bars.map((b, i) => (
                     <rect key={i} x={i * 20 + 3} width="14" y={60 - (b / max) * 56} height={(b / max) * 56}
-                      fill={i === bars.length - 1 ? "#0B66B8" : "#CBD5E1"} style={{ transition: "y .6s cubic-bezier(.215,.61,.355,1), height .6s cubic-bezier(.215,.61,.355,1)" }} />
+                      fill={i === bars.length - 1 ? "#3B82F6" : "#2A3242"} style={{ transition: "y .6s cubic-bezier(.215,.61,.355,1), height .6s cubic-bezier(.215,.61,.355,1)" }} />
                   ))}
                 </svg>
                 <p className="idx mt-4 pb-2">Event log</p>
@@ -145,7 +145,7 @@ function SystemPreview() {
               <div>
                 <p className="text-[12.5px] text-muted">Anything above a limit waits for the right person, on phone or desktop, with a full trail.</p>
                 <table className="mt-3 w-full border border-line text-left text-[12px]">
-                  <thead className="bg-[#FAF9F6] text-[11px] text-faint"><tr><th className="px-3 py-2 font-medium">Ref</th><th className="px-3 py-2 font-medium">Item</th><th className="px-3 py-2 text-right font-medium">Amount</th><th className="px-3 py-2 font-medium max-sm:hidden">With</th></tr></thead>
+                  <thead className="bg-paper text-[11px] text-faint"><tr><th className="px-3 py-2 font-medium">Ref</th><th className="px-3 py-2 font-medium">Item</th><th className="px-3 py-2 text-right font-medium">Amount</th><th className="px-3 py-2 font-medium max-sm:hidden">With</th></tr></thead>
                   <tbody>
                     {QUEUE.map(([r, it, amt, w]) => (
                       <tr key={r} className="border-t border-line"><td className="px-3 py-2 font-mono text-[11px] text-ink">{r}</td><td className="px-3 py-2 text-muted">{it}</td><td className="px-3 py-2 text-right font-mono text-[11px] text-ink">{amt}</td><td className="px-3 py-2 text-muted max-sm:hidden">{w}</td></tr>
@@ -168,7 +168,7 @@ export default function HeroArch() {
     <section className="relative overflow-hidden pt-28 sm:pt-32 lg:pt-36">
       {/* drawing-sheet grid behind the preview */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-[55%] lg:block"
-        style={{ backgroundImage: "linear-gradient(#E9E7E1 1px, transparent 1px), linear-gradient(90deg, #E9E7E1 1px, transparent 1px)", backgroundSize: "48px 48px", maskImage: "linear-gradient(90deg, transparent, #000 30%)", WebkitMaskImage: "linear-gradient(90deg, transparent, #000 30%)" }} />
+        style={{ backgroundImage: "linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px)", backgroundSize: "48px 48px", maskImage: "linear-gradient(90deg, transparent, #000 30%)", WebkitMaskImage: "linear-gradient(90deg, transparent, #000 30%)" }} />
       <div className="arch-wrap relative">
         <div className="arch-grid gap-y-12">
           <div className="col-span-12 lg:col-span-6 lg:pt-6">
@@ -197,7 +197,7 @@ export default function HeroArch() {
       </div>
 
       {/* trust strip */}
-      <div className="relative mt-16 border-t border-line bg-[#FAF9F6] lg:mt-20">
+      <div className="relative mt-16 border-t border-line bg-paper lg:mt-20">
         <ul className="arch-wrap grid grid-cols-2 lg:grid-cols-4" aria-label="How we work with every client">
           {TRUST.map((t, i) => (
             <li key={t} className={`flex items-baseline gap-3 py-5 text-[13.5px] font-medium text-ink ${i % 2 ? "border-l border-line pl-4 sm:pl-6" : "pr-4"} ${i > 1 ? "border-t border-line lg:border-t-0" : ""} ${i === 2 ? "lg:border-l lg:pl-6" : ""}`}>

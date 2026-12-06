@@ -43,13 +43,13 @@ export default function ProductsArch() {
 
         <div className="mt-14 grid gap-px border border-line bg-line lg:grid-cols-3" data-stagger>
           {PRODUCTS.map((p, i) => (
-            <article key={p.name} className="flex flex-col bg-[#FAF9F6]">
-              <Link to={p.to} className="group block overflow-hidden border-b border-line bg-[#fff] p-4" tabIndex={-1} aria-hidden="true">
+            <article key={p.name} className="flex flex-col bg-paper">
+              <Link to={p.to} className="group block overflow-hidden border-b border-line bg-surface p-4" tabIndex={-1} aria-hidden="true">
                 <img src={p.img[0]} alt="" width="900" height="562" loading="lazy" decoding="async"
                   className="block aspect-[900/562] w-full border border-line object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.015]" />
               </Link>
               <div className="flex flex-1 flex-col p-6 sm:p-7">
-                <p className="flex items-baseline justify-between gap-3"><span className="idx">{String(i + 1).padStart(2, "0")} / 03</span><span className="font-mono text-[11px] text-[#047857]">{p.status}</span></p>
+                <p className="flex items-baseline justify-between gap-3"><span className="idx">{String(i + 1).padStart(2, "0")} / 03</span><span className="font-mono text-[11px] text-[#34D399]">{p.status}</span></p>
                 <h3 className="display mt-4 text-[1.6rem]">{p.name}</h3>
                 <p className="mt-1 text-[13.5px] font-medium text-ink">{p.tag}</p>
                 <p className="mt-3 text-[14.5px] leading-relaxed text-muted">{p.body}</p>
@@ -58,7 +58,7 @@ export default function ProductsArch() {
                 </ul>
                 <p className="mt-4 font-mono text-[12px] text-faint">{p.price}</p>
                 <p className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-6">
-                  <Link to={p.to} className="text-[14px] font-medium text-[#0B66B8] underline decoration-[#0B66B8]/30 underline-offset-4 hover:decoration-[#0B66B8]">{p.name} overview</Link>
+                  <Link to={p.to} className="text-[14px] font-medium text-accent-text underline decoration-[rgba(96,165,250,.35)] underline-offset-4 hover:decoration-accent-text">{p.name} overview</Link>
                   {p.cs && <Link to={p.cs} className="text-[14px] font-medium text-ink underline decoration-line2 underline-offset-4 hover:decoration-ink">{p.name} case study</Link>}
                 </p>
               </div>

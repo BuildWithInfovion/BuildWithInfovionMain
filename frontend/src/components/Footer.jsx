@@ -1,69 +1,18 @@
-import React, { useEffect, useRef } from "react";
+import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowUpRight, Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
+import { ArrowUpRight, Facebook, Instagram, Linkedin, MessageCircle, Youtube } from "lucide-react";
 import PreferredSourceBadge from "./PreferredSourceBadge";
+import HeaderLogo from "./site/HeaderLogo";
 import InfovionLogo from "./site/InfovionLogo";
-import { HEALTHCARE_LINKS, OFFSHORE_LINKS, SECTOR_LINKS, SERVICE_LINKS as SERVICES, STACK_AUDIENCE_LINKS } from "../Data/siteIndex";
-import { COMPANY, fullAddress, jmsTrial } from "../Data/company";
-import { SHOWCASE, showcasePath } from "../Data/showcase";
+import { COMPANY, fullAddress, jmsTrial, wa } from "../Data/company";
+import { FOOTER_COLUMNS } from "../Data/siteLinks";
 import { productOf } from "../lib/sections";
-import { loadGsap, prefersReduced } from "../lib/motion";
-
-const PRODUCT_LINKS = [
-  ["/school-management-software", "Infovion School ERP", true],
-  ["/school-management-software/features", "Features"],
-  ["/school-management-software/pricing", "Pricing"],
-  ["/free-trial", "Free trial"],
-  ["/free-tools/transfer-certificate", "Free certificate tools"],
-  ["/school-management-software-maharashtra", "For Maharashtra schools"],
-  ["/fee-management-software-for-schools", "Fee management"],
-  ["/school-attendance-app", "Attendance app"],
-  ["/school-transport-management-software", "School transport"],
-  ["/cyvion", "Cyvion (security operations)", true],
-  ["/cyvion/ai-soc-analyst", "AI SOC analyst"],
-  ["/cyvion/exposure-management", "Exposure management"],
-  ["/cyvion/banks-financial-services", "For banks and finance"],
-  ["/jewellery-management-software", "Infovion JMS", true],
-  ["/jewellery-billing-software", "Jewellery billing software"],
-  ["/jewellery-barcode-software", "Jewellery barcode software"],
-  ["/jewellery-software-uae", "Jewellery software UAE"],
-  ["/girvi-software", "Girvi software"],
-  ["/infovion-jms-features", "Infovion JMS: all features"],
-  ["/gold-scheme-software", "Gold scheme software"],
-  ["/karigar-management-software", "Orders and karigar"],
-  ["/jewellery-gst-software", "GST for jewellers"],
-  ["/jewellery-software-in-indian-languages", "Jewellery software in Indian languages"],
-  ["/money-lending-software", "Money lending software"],
-  ["/jewellery-software-with-tally", "Jewellery software with Tally"],
-  ["/gold-price-calculator", "Gold price calculator"],
-  ["/girvi-interest-calculator", "Girvi interest calculator"],
-  ["/jewellery-bill-formats", "Free jewellery bill formats"],
-  ["/gst-on-gold-jewellery", "GST on gold jewellery"],
-  ["/uae-vat-on-gold", "UAE VAT on gold"],
-  ["/jewellery-software-comparison", "Jewellery software compared"],
-];
-
-const COMPANY_LINKS = [
-  ["/about", "About us"],
-  ["/why-infovion", "Why Infovion"],
-  ["/questions", "Questions, answered"],
-  ["/how-we-work", "How we work"],
-  ["/case-studies", "Our work"],
-  ["/free-tools", "Free tools"],
-  ["/industries", "Industries"],
-  ["/government", "Government"],
-  ["/company-profile", "Company profile"],
-  ["/blog", "Blog"],
-  ["/videos", "Videos"],
-  ["/contact", "Contact"],
-];
 
 // Standards the work is built to, each linked to the page that explains it
-const COMPLIANCE = [
-  ["GIGW 3.0", "Government website guidelines", "/government"],
-  ["WCAG 2.1 AA", "Accessibility, audited", "/wcag-accessibility-audit"],
-  ["DPDP Act, 2023", "Personal data protection", "/dpdp-compliance"],
-  ["Udyam MSME", COMPANY.udyam, "/company-profile"],
+const BADGES = [
+  ["GIGW 3.0", "/government"],
+  ["WCAG 2.1 AA", "/wcag-accessibility-audit"],
+  ["DPDP Act", "/dpdp-compliance"],
 ];
 
 function XIcon({ className }) {
@@ -78,188 +27,107 @@ const SOCIAL = [
   [COMPANY.socials.x, "X", XIcon],
 ];
 
-// The call to action above the footer depends on which part of the site the visitor is in
-const STRIPS = {
-  school: ["Evaluate Infovion School ERP with your school's data", "30-day free trial. No payment details required.", ["/free-trial", "Start free trial"]],
-  jms: ["See Infovion JMS for your shop", "Free demo on a call. Billing, tags, girvi, gold schemes and orders, in 10 Indian languages.", jmsTrial()],
-  cyvion: ["See Cyvion work on your own alerts", "Early access. A demonstration on a call, on your alert sources.", ["/contact?interest=cyvion", "Request a demo"]],
-  company: ["Planning a software project?", "Share your requirements. We respond within one business day.", ["/contact", "Discuss a project"]],
+// The band above the footer: the company call to action, or the product's own inside product pages
+const BANDS = {
+  company: ["Ready to build your system?", "Share the workflow, the tools you run today and the outcome you need. A written scope and a fixed price follow within two business days.", ["/contact", "Discuss a project"], "Hello Infovion, I'd like to discuss a software project."],
+  school: ["Evaluate Infovion School ERP with your school's data", "30-day free trial. No payment details required.", ["/free-trial", "Start free trial"], "Hello Infovion, I'd like to know more about Infovion School ERP."],
+  jms: ["See Infovion JMS for your shop", "Free demo on a call. Billing, tags, girvi, gold schemes and orders, in 10 Indian languages.", jmsTrial(), "Hello Infovion, I'd like a demo of Infovion JMS."],
+  cyvion: ["See Cyvion work on your own alerts", "Early access. A demonstration on a call, on your alert sources.", ["/contact?interest=cyvion", "Request a demo"], "Hello Infovion, I'd like a demo of Cyvion."],
 };
-const NO_STRIP = ["/", "/free-trial", "/contact", "/company-profile"];
+// The home page ends with its own closing call to action; these pages are the form itself
+const NO_BAND = ["/", "/free-trial", "/contact", "/company-profile"];
+
+const Go = ({ to, className, children }) =>
+  to.startsWith("http") ? <a href={to} className={className}>{children}</a> : <Link to={to} className={className}>{children}</Link>;
 
 function Col({ id, title, links }) {
   return (
-    <nav aria-labelledby={id}>
-      <h2 id={id} className="idx mb-5">{title}</h2>
-      <ul className="space-y-2">
-        {links.map(([to, label, strong]) => (
-          <li key={to}>
-            <Link to={to} className={`ftr-link text-[13.5px] leading-snug ${strong ? "ftr-strong mt-3 inline-block font-semibold first:mt-0" : ""}`}>{label}</Link>
-          </li>
+    <nav aria-labelledby={`footer-${id}`}>
+      <h2 id={`footer-${id}`} className="ftr-head mb-5">{title}</h2>
+      <ul className="space-y-2.5">
+        {links.map(([to, label]) => (
+          <li key={to}><Link to={to} className="ftr-link text-[13.5px] leading-snug">{label}</Link></li>
         ))}
       </ul>
     </nav>
   );
 }
 
-const Row = ({ label, children }) => (
-  <p className="ftr-row border-t pt-5 text-[13px] leading-relaxed">
-    {label}
-    {children}
-  </p>
-);
-const Sep = () => <span className="ftr-sep" aria-hidden="true"> · </span>;
-
-export default function Footer({ theme = "light" }) {
+export default function Footer() {
   const { pathname } = useLocation();
   const path = pathname.replace(/(.)\/+$/, "$1");
-  const strip = NO_STRIP.includes(path) || path.startsWith("/services/") ? null : STRIPS[productOf(path) ?? "company"];
-  const word = useRef(null);
-
-  // The wordmark rises out of the bottom edge once, as the footer comes into view
-  useEffect(() => {
-    const el = word.current;
-    if (!el || prefersReduced()) return undefined;
-    let ctx;
-    let alive = true;
-    loadGsap().then(({ gsap }) => {
-      if (!alive) return;
-      ctx = gsap.context(() => {
-        gsap.fromTo(el.querySelectorAll("path"), { yPercent: 100 }, {
-          yPercent: 0, duration: 0.9, ease: "power3.out", stagger: 0.05,
-          scrollTrigger: { trigger: el, start: "top 98%", once: true },
-        });
-      });
-    });
-    return () => { alive = false; ctx?.revert(); };
-  }, []);
+  const band = NO_BAND.includes(path) ? null : BANDS[productOf(path) ?? "company"];
 
   return (
-    <footer className="ftr relative overflow-hidden print:hidden" data-theme={theme}>
-      {strip && (
-        <div className="ftr-line border-b">
-          <div className="arch-wrap flex flex-col items-start justify-between gap-5 py-10 sm:flex-row sm:items-center">
-            <div>
-              <p className="ftr-ink text-[19px] font-semibold tracking-[-0.02em]">{strip[0]}</p>
-              <p className="mt-1 text-[14px]">{strip[1]}</p>
+    <footer className="ftr relative print:hidden">
+      {band && (
+        <div className="ftr-band border-b border-white/[0.08]">
+          <div className="arch-wrap flex flex-col items-start justify-between gap-8 py-16 lg:flex-row lg:items-end">
+            <div className="max-w-2xl">
+              <p className="display text-[30px] leading-[1.1] sm:text-[38px]">{band[0]}</p>
+              <p className="mt-4 text-[15px] leading-relaxed text-[#94A3B8]">{band[1]}</p>
             </div>
-            {strip[2][0].startsWith("http") ? (
-              <a href={strip[2][0]} className="btn-a inline-flex flex-shrink-0 items-center gap-2 px-5 py-3 text-[14px]">{strip[2][1]} <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>
-            ) : (
-              <Link to={strip[2][0]} className="btn-a inline-flex flex-shrink-0 items-center gap-2 px-5 py-3 text-[14px]">{strip[2][1]} <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></Link>
-            )}
+            <div className="flex flex-shrink-0 flex-wrap gap-3">
+              <Go to={band[2][0]} className="btn-a inline-flex items-center gap-2 px-5 py-3 text-[14px]">{band[2][1]} <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></Go>
+              <a href={wa(band[3])} className="btn-b inline-flex items-center gap-2 px-5 py-3 text-[14px]">
+                <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp
+              </a>
+            </div>
           </div>
         </div>
       )}
 
-      {/* Standards and registration */}
-      <div className="ftr-line border-b">
-        <ul className="arch-wrap grid grid-cols-2 lg:grid-cols-4" aria-label="Standards and registration">
-          {COMPLIANCE.map(([t, d, to], i) => (
-            <li key={t} className={`ftr-line border-b py-6 lg:border-b-0 ${i % 2 ? "pl-5 sm:pl-8" : "pr-5"} ${i > 0 ? "lg:border-l lg:pl-8" : ""} ${i % 2 ? "border-l" : ""}`}>
-              <Link to={to} className="group block">
-                <span className="idx">{String(i + 1).padStart(2, "0")}</span>
-                <span className="ftr-ink mt-3 block text-[15px] font-semibold tracking-[-0.01em] group-hover:underline">{t}</span>
-                <span className={`mt-1 block text-[12.5px] ${t === "Udyam MSME" ? "font-mono" : ""}`}>{d}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-
       <div className="arch-wrap py-16">
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-6">
-          <div className="lg:col-span-4 lg:pr-10">
-            <Link to="/" className="logo-link ftr-ink inline-block rounded-[4px]" aria-label="Infovion Technologies — Home">
-              <InfovionLogo variant="lockup" className="h-9 w-auto" />
+        <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-4 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr] lg:gap-x-8">
+          <div className="col-span-2 md:col-span-4 lg:col-span-1 lg:pr-6">
+            <Link to="/" className="logo-link inline-block rounded-[4px]" aria-label="Infovion Technologies — Home">
+              <HeaderLogo className="h-12 w-auto" />
             </Link>
-            <p className="mt-6 max-w-sm text-[13.5px] leading-relaxed">
-              Infovion Technologies is a software development company in India, headquartered in Pune. We build custom software, web and mobile
-              applications, ERP and SaaS platforms, and develop Infovion School ERP, Infovion JMS and Cyvion.
+            <p className="mt-6 max-w-xs text-[14px] leading-relaxed">
+              AI-native product engineering from India: custom software, ERP, private AI agents and automation for enterprises and growing companies in India and abroad.
             </p>
-            <address className="mt-6 space-y-2 text-[13.5px] not-italic">
-              <a href={`mailto:${COMPANY.email}`} className="ftr-link block font-mono text-[12.5px]">{COMPANY.email}</a>
-              <a href={COMPANY.phoneHref} className="ftr-link block font-mono text-[12.5px]">{COMPANY.phone}</a>
+            <address className="mt-6 space-y-1.5 text-[13px] not-italic">
+              <p className="ftr-ink font-medium">Headquarters: Pune, India</p>
               <p className="max-w-xs leading-relaxed">{fullAddress()}</p>
+              <a href={`mailto:${COMPANY.email}`} className="ftr-link block pt-2 font-mono text-[12.5px]">{COMPANY.email}</a>
+              <a href={COMPANY.phoneHref} className="ftr-link block font-mono text-[12.5px]">{COMPANY.phone}</a>
             </address>
+            <p className="mt-6 font-mono text-[11.5px] text-[#788598]">
+              <Link to="/company-profile" className="ftr-link">MSME (Udyam) {COMPANY.udyam}</Link>
+            </p>
+            <ul className="mt-3 flex flex-wrap gap-2" aria-label="Standards we build to">
+              {BADGES.map(([t, to]) => <li key={t}><Link to={to} className="ftr-badge inline-block">{t}</Link></li>)}
+            </ul>
             <div className="mt-6 flex gap-2">
               {SOCIAL.map(([href, label, I]) => (
                 <a key={label} href={href} aria-label={`Infovion on ${label}`} target="_blank" rel="noopener noreferrer"
-                  className="ftr-icon flex h-9 w-9 items-center justify-center rounded-[4px] border">
+                  className="ftr-icon flex h-9 w-9 items-center justify-center">
                   <I className="h-4 w-4" strokeWidth={1.5} />
                 </a>
               ))}
             </div>
-            <div className="ftr-line mt-6 flex items-center gap-3 rounded-[4px] border px-3.5 py-3">
-              <img src="/msme-logo.webp" width="60" height="40" loading="lazy" alt="MSME, Ministry of Micro, Small & Medium Enterprises, Government of India" className="h-10 w-auto flex-shrink-0 rounded-[3px] bg-[#fff] p-1" />
-              <div>
-                <p className="ftr-ink text-[12.5px] font-semibold">MSME registered</p>
-                <p className="mt-0.5 font-mono text-[11px]">{COMPANY.udyam}</p>
-              </div>
-            </div>
           </div>
 
-          <div className="lg:col-span-3"><Col id="footer-services" title="Services" links={[...SERVICES.map((s) => [`/services/${s.slug}`, s.name]), ["/healthcare-software-development", "Healthcare software"], ["/government", "E-governance"]]} /></div>
-          <div className="lg:col-span-3"><Col id="footer-products" title="Products" links={PRODUCT_LINKS} /></div>
-          <div className="space-y-8 lg:col-span-2">
-            <Col id="footer-company" title="Company" links={COMPANY_LINKS} />
-            <PreferredSourceBadge from="footer" />
-          </div>
+          {FOOTER_COLUMNS.map((c) => <Col key={c.id} {...c} />)}
         </div>
 
-        <div className="mt-14 space-y-5">
-          <nav aria-label="Free tools and solution blueprints" className="space-y-5">
-            <Row label={<><Link to="/free-tools" className="ftr-link ftr-strong font-semibold">Free tools</Link><span>: </span></>}>
-              {[["/app-development-cost-calculator", "App development cost calculator"], ["/software-development-cost-calculator", "Software cost calculator"], ["/hire-developers-india-cost-calculator", "Hire developers in India: cost"], ["/ai-automation-roi-calculator", "AI automation ROI calculator"], ["/gold-price-calculator", "Gold price calculator"], ["/jewellery-bill-formats", "Jewellery bill formats"]].map(([to, t], i) => (
-                <React.Fragment key={to}>{i > 0 && <Sep />}<Link to={to} className="ftr-link">{t}</Link></React.Fragment>
-              ))}
-            </Row>
-            <Row label={<><Link to="/case-studies#blueprints" className="ftr-link ftr-strong font-semibold">Solution blueprints</Link><span>: </span></>}>
-              {SHOWCASE.map((p, i) => (
-                <React.Fragment key={p.slug}>{i > 0 && <Sep />}<Link to={showcasePath(p)} className="ftr-link">{p.short}</Link></React.Fragment>
-              ))}
-            </Row>
-          </nav>
-          <nav aria-label="Industries and audits">
-            <Row label={<><Link to="/industries" className="ftr-link ftr-strong font-semibold">Industries</Link><span>: </span></>}>
-              {[...SECTOR_LINKS, ...HEALTHCARE_LINKS.filter(([slug]) => ["wcag-accessibility-audit", "dpdp-compliance", "hospital-management-system-development"].includes(slug)).map(([, p, nav]) => [p, nav]), ["/cyvion/banks-financial-services", "Banks and finance"]].map(([to, t], i) => (
-                <React.Fragment key={to}>{i > 0 && <Sep />}<Link to={to} className="ftr-link">{t}</Link></React.Fragment>
-              ))}
-            </Row>
-          </nav>
-          <nav aria-label="Technologies, businesses and agencies">
-            <Row label={<><Link to="/services" className="ftr-link ftr-strong font-semibold">Technologies and partners</Link><span>: </span></>}>
-              {STACK_AUDIENCE_LINKS.map(([p, nav], i) => (
-                <React.Fragment key={p}>{i > 0 && <Sep />}<Link to={p} className="ftr-link">{nav}</Link></React.Fragment>
-              ))}
-            </Row>
-          </nav>
-          <nav aria-label="Clients outside India">
-            <Row label={<><Link to="/services/offshore-software-development-india" className="ftr-link ftr-strong font-semibold">Outsourcing software development to India</Link><span> for clients in </span></>}>
-              {OFFSHORE_LINKS.map(([slug, p, nav], i) => (
-                <React.Fragment key={slug}>{i > 0 && <Sep />}<Link to={p} className="ftr-link">{nav}</Link></React.Fragment>
-              ))}
-              <Sep />
-              <a href={COMPANY.socials.upwork} target="_blank" rel="noopener noreferrer" className="ftr-link">Hire us on Upwork</a>
-              <span> · WhatsApp </span>
-              <a href={`https://wa.me/${COMPANY.whatsappNumber}`} className="ftr-link font-mono text-[12.5px]">{COMPANY.whatsapp}</a>
-            </Row>
-          </nav>
+        <div className="mt-12 flex justify-start">
+          <PreferredSourceBadge from="footer" />
         </div>
 
-        <div className="ftr-line mt-10 flex flex-col items-start justify-between gap-3 border-t pt-6 text-[12.5px] sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/[0.08] pt-6 text-[12.5px] sm:flex-row sm:items-center">
           <p>© {new Date().getFullYear()} {COMPANY.name}. All rights reserved.</p>
           <p className="flex gap-5">
-            <Link to="/privacy-policy" className="ftr-link">Privacy policy</Link>
-            <Link to="/terms-of-service" className="ftr-link">Terms of service</Link>
-            <a href="/sitemap.xml" className="ftr-link">Sitemap</a>
+            <Link to="/privacy-policy" className="ftr-link">Privacy Policy</Link>
+            <Link to="/terms-of-service" className="ftr-link">Terms of Service</Link>
+            <Link to="/sitemap" className="ftr-link">Sitemap</Link>
           </p>
         </div>
       </div>
 
-      {/* Architectural wordmark across the foot of the page */}
-      <div ref={word} className="ftr-word arch-wrap overflow-hidden pb-6" aria-hidden="true">
-        <InfovionLogo variant="wordmark" className="w-full" />
+      {/* The wordmark across the foot of the page: whole letters, fading out downwards */}
+      <div className="arch-wrap pb-4" aria-hidden="true">
+        <InfovionLogo variant="wordmark" className="ftr-word w-full" />
       </div>
     </footer>
   );

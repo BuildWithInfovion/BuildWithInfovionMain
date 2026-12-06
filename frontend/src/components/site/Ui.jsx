@@ -149,7 +149,7 @@ export function CtaBand({
   whatsappText = "Hello Infovion, I would like to discuss a software project.",
 }) {
   return (
-    <section className="px-5 pb-24 pt-10 sm:px-6">
+    <section data-cta-band className="px-5 pb-24 pt-10 sm:px-6">
       <div className="beam mesh mx-auto flex max-w-6xl flex-col gap-8 rounded-3xl border border-white/10 px-6 py-14 sm:px-14 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <h2 className="heading-sheen font-display text-[1.7rem] font-bold leading-tight tracking-tight text-white sm:text-4xl">
