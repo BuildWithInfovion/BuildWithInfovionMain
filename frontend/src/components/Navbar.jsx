@@ -183,7 +183,7 @@ export default function Navbar() {
           <div className="arch-wrap">
             <div className="hdr-row flex items-center justify-between gap-4">
               <Link to="/" className="logo-link -ml-1 flex flex-shrink-0 items-center rounded-[4px] p-1" aria-label="Infovion Technologies — Home">
-                <span className="logo-in"><HeaderLogo className="hdr-logo" /></span>
+                <HeaderLogo className="hdr-logo" intro />
               </Link>
 
               <nav aria-label="Main" className="hidden items-center lg:flex">
