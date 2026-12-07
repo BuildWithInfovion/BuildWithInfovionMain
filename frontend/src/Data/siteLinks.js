@@ -1,7 +1,7 @@
 // Link groups shared by the footer (components/Footer.jsx) and the HTML sitemap
 // (pages/company/SiteMap.jsx). The footer shows the short columns; the sitemap lists every page,
 // so nothing taken out of the footer stops being linked from the site.
-import { HEALTHCARE_LINKS, OFFSHORE_LINKS, SECTOR_LINKS, SERVICE_LINKS, STACK_AUDIENCE_LINKS } from "./siteIndex";
+import { GRANT_LINKS, HEALTHCARE_LINKS, OFFSHORE_LINKS, SECTOR_LINKS, SERVICE_LINKS, STACK_AUDIENCE_LINKS } from "./siteIndex";
 import { SHOWCASE, showcasePath } from "./showcase";
 
 export const FOOTER_COLUMNS = [
@@ -47,6 +47,7 @@ export const FOOTER_COLUMNS = [
       ["/offshore-software-development-dubai-uae", "UAE and the Gulf"],
       ["/offshore-software-development-europe", "Europe"],
       ["/edge-grant-singapore", "Singapore and the EDGE grant"],
+      ["/grant-funded-software-development", "Grant-funded projects abroad"],
     ],
   },
   {
@@ -90,6 +91,7 @@ export const SITEMAP_GROUPS = [
   ["Products", PRODUCTS],
   ["Industries and compliance", [...SECTOR_LINKS, ["/government", "Government and PSUs"], ...HEALTHCARE_LINKS.map(([, p, nav]) => [p, nav])]],
   ["Clients outside India", [["/services/offshore-software-development-india", "Outsourcing software development to India"], ...OFFSHORE_LINKS.map(([, p, nav]) => [p, nav])]],
+  ["Grant-funded projects outside India", [["/grant-funded-software-development", "All grant-funded projects"], ...GRANT_LINKS.map(([, p, nav]) => [p, nav])]],
   ["Technologies and partners", STACK_AUDIENCE_LINKS],
   ["Free tools and calculators", TOOLS],
   ["Company", COMPANY],

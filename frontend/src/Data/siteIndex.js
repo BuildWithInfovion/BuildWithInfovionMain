@@ -161,16 +161,36 @@ export const TOP_LEVEL_ROUTES = [
   "offshore-software-development-singapore"
  ],
  [
-  "/edge-grant-singapore",
-  "edge-grant-singapore"
- ],
- [
   "/offshore-software-development-canada",
   "offshore-software-development-canada"
  ],
  [
   "/offshore-software-development-europe",
   "offshore-software-development-europe"
+ ],
+ [
+  "/singapore-edge-grant-ai-automation",
+  "singapore-edge-grant-ai-automation"
+ ],
+ [
+  "/edge-grant-singapore",
+  "edge-grant-singapore"
+ ],
+ [
+  "/uk-made-smarter-manufacturing-erp",
+  "uk-made-smarter-manufacturing-erp"
+ ],
+ [
+  "/australia-industry-growth-program-software",
+  "australia-industry-growth-program-software"
+ ],
+ [
+  "/ireland-grow-digital-voucher-automation",
+  "ireland-grow-digital-voucher-automation"
+ ],
+ [
+  "/uae-rd-tax-credit-ai-engineering",
+  "uae-rd-tax-credit-ai-engineering"
  ],
  [
   "/manufacturing-software-development",
@@ -341,11 +361,6 @@ export const OFFSHORE_LINKS = [
   "Singapore"
  ],
  [
-  "edge-grant-singapore",
-  "/edge-grant-singapore",
-  "EDGE grant (Singapore)"
- ],
- [
   "offshore-software-development-canada",
   "/offshore-software-development-canada",
   "Canada"
@@ -354,5 +369,38 @@ export const OFFSHORE_LINKS = [
   "offshore-software-development-europe",
   "/offshore-software-development-europe",
   "Europe"
+ ]
+];
+
+export const GRANT_LINKS = [
+ [
+  "singapore-edge-grant-ai-automation",
+  "/singapore-edge-grant-ai-automation",
+  "Singapore: AI automation (EDGE)"
+ ],
+ [
+  "edge-grant-singapore",
+  "/edge-grant-singapore",
+  "Singapore: integrated ERP (EDGE)"
+ ],
+ [
+  "uk-made-smarter-manufacturing-erp",
+  "/uk-made-smarter-manufacturing-erp",
+  "UK: Made Smarter ERP"
+ ],
+ [
+  "australia-industry-growth-program-software",
+  "/australia-industry-growth-program-software",
+  "Australia: Industry Growth Program"
+ ],
+ [
+  "ireland-grow-digital-voucher-automation",
+  "/ireland-grow-digital-voucher-automation",
+  "Ireland: Grow Digital Voucher"
+ ],
+ [
+  "uae-rd-tax-credit-ai-engineering",
+  "/uae-rd-tax-credit-ai-engineering",
+  "UAE: R&D tax credit"
  ]
 ];

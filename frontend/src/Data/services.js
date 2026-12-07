@@ -2,6 +2,7 @@
 // Cost ranges are indicative market ranges for India, not quotes; the page says so.
 import { HEALTHCARE } from "./healthcare.js";
 import { OFFSHORE } from "./offshore.js";
+import { GRANT_PAGES } from "./grants.js";
 import { SECTORS } from "./sectors.js";
 import { STACK_PAGES, AUDIENCE_PAGES } from "./buyers.js";
 
@@ -851,10 +852,10 @@ export const SERVICES = [
 ];
 
 // Service pages plus the healthcare and country pages, which use the same template at top-level URLs.
-export const ALL_SERVICES = [...SERVICES, ...HEALTHCARE, ...OFFSHORE, ...SECTORS, ...STACK_PAGES, ...AUDIENCE_PAGES];
+export const ALL_SERVICES = [...SERVICES, ...HEALTHCARE, ...OFFSHORE, ...GRANT_PAGES, ...SECTORS, ...STACK_PAGES, ...AUDIENCE_PAGES];
 export const serviceBySlug = (slug) => ALL_SERVICES.find((s) => s.slug === slug);
 export const servicePath = (s) => s.path ?? `/services/${s.slug}`;
-export { HEALTHCARE, OFFSHORE, SECTORS, STACK_PAGES, AUDIENCE_PAGES };
+export { HEALTHCARE, OFFSHORE, GRANT_PAGES, SECTORS, STACK_PAGES, AUDIENCE_PAGES };
 
 // The delivery process and engagement models live in their own small file, because the home page
 // (loaded on every first visit) needs them without the full service page data.

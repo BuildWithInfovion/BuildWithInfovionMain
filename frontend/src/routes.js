@@ -15,6 +15,8 @@ export const PRERENDER_ROUTES = [
   "/questions",
   "/sitemap",
   "/contact",
+  // Grant-funded projects outside India (the scheme pages come from Data/grants.js)
+  "/grant-funded-software-development",
   // Free planning calculators for software buyers
   "/app-development-cost-calculator",
   "/software-development-cost-calculator",

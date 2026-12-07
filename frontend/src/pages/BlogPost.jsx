@@ -125,7 +125,10 @@ export default function BlogPost() {
         <div className="mt-14 rounded-2xl border border-white/10 bg-[#080a0f] p-8 sm:p-10">
           <h2 className="font-display text-2xl text-white sm:text-3xl">{cta.title}</h2>
           <p className="mt-3 max-w-xl text-slate-300">{cta.body}</p>
-          <div className="mt-7"><GlowButton to={cta.to}>{cta.label}</GlowButton></div>
+          <div className="mt-7 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <GlowButton to={cta.to}>{cta.label}</GlowButton>
+            {cta.parent && <Link to={cta.parent[0]} className="text-sm text-slate-300 underline decoration-white/25 underline-offset-4 hover:text-white">{cta.parent[1]}</Link>}
+          </div>
         </div>
       </div>
 

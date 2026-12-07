@@ -43,6 +43,7 @@ const INDUSTRY_LINKS = [
   ["/cyvion/banks-financial-services", "Banks and financial services"],
   ["/robotics-software-development", "Robotics"],
   ["/csr-software-development", "CSR programmes and NGOs"],
+  ["/grant-funded-software-development", "Grant-funded projects abroad"],
   ["/industries", "All industries"],
 ];
 

@@ -11,7 +11,7 @@ const HUB_NAME = "Outsourcing to India";
 const TRAIL = (name, path) => [[HUB_NAME, HUB], [name, path]];
 
 // Infovion's working hours are 9 am to 10 pm IST, every day (Data/company.js)
-const IST_HOURS = "Our team works 9 am to 10 pm India time (IST, UTC+5:30, no daylight saving), seven days a week.";
+export const IST_HOURS = "Our team works 9 am to 10 pm India time (IST, UTC+5:30, no daylight saving), seven days a week.";
 
 const USD = [["Hourly development", "$12 – 25 an hour"], ["Dedicated full-time developer", "$900 – 1,800 a month"], ["Web app or MVP, fixed price", "$2,000 – 8,000"], ["Maintenance (AMC)", "From $150 a month"]];
 const USD_DRIVERS = ["Skills needed: front end, back end, mobile or DevOps", "Size and condition of any existing code", "User roles, screens and integrations", "Hours of live overlap you want each day"];
@@ -28,7 +28,7 @@ const COMMON_BUILD = (extra) => [
 
 const COMMON_START = ["Send a short brief, or access to your existing code", "A video call at a time that suits your time zone", "A written scope and fixed price, or a monthly plan, within two business days", "A small paid first milestone, so you can judge the work before committing more"];
 
-const WHO_WE_SERVE = "We work with startups, growing businesses and established companies with 200 or more employees, as well as agencies. You deal directly with the senior people who design and build your software, decisions are quick, and the team scales with the project: from one dedicated developer to a full product team covering design, development, testing, DevOps and AI.";
+export const WHO_WE_SERVE = "We work with startups, growing businesses and established companies with 200 or more employees, as well as agencies. You deal directly with the senior people who design and build your software, decisions are quick, and the team scales with the project: from one dedicated developer to a full product team covering design, development, testing, DevOps and AI.";
 
 const READING = [["/blog/how-to-outsource-software-development-to-india", "Guide: how to outsource to India in 2026", "Costs, contracts, data protection and red flags."], [HUB, "Outsourcing to India: the full guide", "Prices, contracts, IP and how to start."], ["/services/on-demand-software-development", "On-demand developers", "By the task, hour or month."], ["/services/software-maintenance-support", "Software maintenance and AMC", "Fixes, updates and takeovers."], ["/services/vibe-coding-help", "Help with AI-built apps", "Review, security and launch."]];
 
@@ -110,7 +110,7 @@ export const OFFSHORE = [
       ["How to start", null, COMMON_START],
     ],
     sources: [["UK Data (Use and Access) Act 2025, Schedule 7 (transfers)", "https://www.legislation.gov.uk/ukpga/2025/18/schedule/7"]],
-    reading: [["/blog/uk-gdpr-eu-gdpr-outsourcing-to-india", "UK GDPR and EU GDPR when outsourcing to India", "IDTA, SCCs and data processing agreements."], ...READING],
+    reading: [["/uk-made-smarter-manufacturing-erp", "Made Smarter: shop-floor ERP for manufacturers", "Fixed price in GBP for the Made Smarter adviser and panel."], ["/blog/uk-gdpr-eu-gdpr-outsourcing-to-india", "UK GDPR and EU GDPR when outsourcing to India", "IDTA, SCCs and data processing agreements."], ...READING],
     deliverables: ["Written scope and price", "Mutual NDA, IP assignment, IDTA or UK Addendum where personal data is involved", "Code in your repository from day one", "Calls in UK office hours", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
     fit: ["UK digital agencies needing white-label developers", "Startups building an MVP on a seed budget", "SMEs whose local quotes are out of reach", "Businesses whose previous developer has left", "Charities and membership organisations"],
     cost: { title: "Cost for UK businesses", sub: "Infovion's indicative prices for 2026, invoiced in US dollars by international transfer. Every project gets its own written quote after a first call.", ranges: USD, drivers: USD_DRIVERS, timeline: TIMELINE },
@@ -158,7 +158,7 @@ export const OFFSHORE = [
       ["Do you understand UAE VAT invoicing?", "Yes. Our jewellery software already prints 5% VAT tax invoices with TRN in AED, and we have written a guide to UAE VAT on gold including the 2025 reverse charge."],
       ["How do I contact you from Dubai?", "WhatsApp +91 93091 93613, call +91 91563 02024, or email contact@infovion.in. Our working day runs 7:30 am to 8:30 pm UAE time."],
     ],
-    reading: [["/blog/hire-software-developers-india-from-dubai-uae", "Guide: hiring developers in India from Dubai", "AED costs, Arabic apps, VAT and e-invoicing."], ["/jewellery-software-uae", "Jewellery software for the UAE", "Infovion JMS in AED with VAT invoices."], ["/uae-vat-on-gold", "UAE VAT on gold", "5%, zero-rated gold and the reverse charge."], ...READING],
+    reading: [["/uae-rd-tax-credit-ai-engineering", "UAE R&D tax credit: what qualifies", "AI engineering around in-house R&D that stays in the UAE."], ["/blog/hire-software-developers-india-from-dubai-uae", "Guide: hiring developers in India from Dubai", "AED costs, Arabic apps, VAT and e-invoicing."], ["/jewellery-software-uae", "Jewellery software for the UAE", "Infovion JMS in AED with VAT invoices."], ["/uae-vat-on-gold", "UAE VAT on gold", "5%, zero-rated gold and the reverse charge."], ...READING],
   }),
 
   base("offshore-software-development-saudi-arabia", "For Saudi Arabia", {
@@ -224,6 +224,7 @@ export const OFFSHORE = [
     ],
     deliverables: ["Written scope and price", "Mutual NDA and IP assignment", "Code in your repository from day one", "Afternoon calls in your time zone", "Staging link to review every two weeks", "Documentation and handover, or an ongoing AMC"],
     fit: ["Australian startups building an MVP", "SMEs whose local quotes are out of budget", "Agencies needing white-label developers", "Businesses whose developer has left", "New Zealand businesses too"],
+    reading: [["/australia-industry-growth-program-software", "Industry Growth Program: software engineering", "What the program allows an overseas partner, and fixed AUD prices."], ...READING],
     cost: { title: "Cost for Australian businesses (USD)", sub: "Infovion's indicative prices for 2026, invoiced in US dollars by international transfer. Every project gets its own written quote after a first call.", ranges: USD, drivers: USD_DRIVERS, timeline: TIMELINE },
     faqs: [
       ["What is the time difference between Sydney and India?", "Sydney is 4½ hours ahead of India in winter (AEST) and 5½ hours ahead in summer (AEDT). Our day overlaps Sydney afternoons, from about 1:30 or 2:30 pm."],
@@ -268,56 +269,7 @@ export const OFFSHORE = [
       ["How do Singapore clients pay?", "By international transfer in US dollars against milestone invoices for projects, or monthly for dedicated developers and maintenance. No Indian GST is charged on exported services."],
       ["How do I contact you from Singapore?", "WhatsApp +91 93091 93613, call +91 91563 02024, or email contact@infovion.in. We reply within one business day, usually the same day."],
     ],
-    reading: [["/edge-grant-singapore", "EDGE grant digitalisation projects", "Scope and quotation for an EDGE (formerly PSG and EDG) application."], ["/unified-business-platform", "Unified business platforms", "One database, workflows and an AI orchestration layer."], ["/practice-management-software-for-accounting-firms", "Practice platforms for accounting firms", "Onboarding, documents, filings and billing in one system."], ...READING],
-  }),
-
-  // Singapore's EDGE grant. Facts from Enterprise Singapore's own pages, read 6 December 2026
-  // (sources below); re-check them before changing `updated`. Never describe Infovion as a
-  // pre-approved EDGE or PSG vendor: it is not one.
-  base("edge-grant-singapore", "Singapore EDGE grant", {
-    kicker: "Singapore · EDGE grant",
-    updated: "2026-12-06",
-    name: "EDGE Grant Digitalisation Projects for Singapore Companies",
-    nav: "EDGE grant (Singapore)",
-    noun: "an EDGE grant digitalisation project",
-    ctaTitle: "Scope your EDGE grant digitalisation project",
-    waText: "Hello Infovion, I'm in Singapore and planning a digitalisation project under the EDGE grant.",
-    card: "Integrated ERP, AI automation and unified platforms for Singapore companies planning EDGE (formerly PSG and EDG) projects: itemised scope and quotation for your application.",
-    title: "EDGE Grant Digitalisation Partner for Singapore SMEs",
-    description: "Planning a digitalisation project under Singapore's EDGE grant (formerly PSG and EDG)? We scope and build integrated ERP, AI automation and integrations.",
-    h1: "EDGE grant digitalisation projects for Singapore companies",
-    countries: ["Singapore"],
-    answerQ: "What is Singapore's EDGE grant, and can Infovion be the technology partner for an EDGE-funded project?",
-    answer: "EDGE is Enterprise Singapore's business grant, launched on 30 September 2026, which brings the former Enterprise Development Grant (EDG), Market Readiness Assistance (MRA) and Productivity Solutions Grant (PSG) into one grant covering activities such as automation and digitalisation. Support is up to 70% of qualifying costs for SMEs and up to 50% for larger companies, depending on the activity, within an annual cap of S$100,000 per company. The company applies itself on the Business Grants Portal before the project starts; vendors cannot apply. Infovion Technologies, a software development company in India, scopes and builds custom digitalisation projects (integrated ERP, AI automation, unified platforms and integrations) and prepares the itemised scope and quotation a company attaches to its application. Infovion is not a pre-approved PSG or EDGE solution vendor, and Enterprise Singapore decides whether a vendor qualifies for each activity. Contact: WhatsApp +91 93091 93613 or contact@infovion.in.",
-    intro: "Singapore companies digitalising operations ask us two things: build the system the business actually needs, and give us a scope and quotation clear enough to support an EDGE application. We do both, and we are plain about what the grant decides and what it does not.",
-    build: [
-      ["Integrated enterprise systems", "ERP covering at least three core functions, such as sales, inventory, purchasing, finance and HR, built around your process and connected to Xero or QuickBooks, for the EDGE route that lets a company bring its own vendor."],
-      ["AI automation in your workflows", "Document reading, approvals, reconciliation and reporting automated with AI, with a person approving what matters and an audit log of every step."],
-      ["Unified platforms", "Scattered spreadsheets, email, WhatsApp and point tools replaced by one database, a client portal, workflows and an AI orchestration layer."],
-      ["Singapore integrations", "Xero and QuickBooks, Stripe, HitPay and PayNow QR, InvoiceNow (Peppol) e-invoicing, and Singpass and Myinfo login through your organisation's onboarding."],
-      ["Grant-ready scope and quotation", "An itemised scope, deliverables, milestones and cost breakdown your team can attach to its application, and completion documents for your claim."],
-      ["Maintenance after go-live", "Fixes, updates and small changes under an annual maintenance contract, so the system keeps working after the grant period ends."],
-    ],
-    explain: [
-      ["EDGE in brief (as of December 2026)", null, ["EDGE launched on 30 September 2026; the EDG, MRA and PSG grants stopped taking applications on 29 September 2026", "It covers business areas including automation and digitalisation, business strategy, financial management, innovation, internationalisation, standards and sustainability", "Applicants must be registered in Singapore with at least 30% shareholding by Singapore citizens or permanent residents", "SMEs (group annual turnover up to S$100 million or up to 200 employees) can receive up to 70% of qualifying costs, larger companies up to 50%; the rate depends on the activity", "Each company has an annual cap of S$100,000 (1 April to 31 March), with a sub-cap of S$30,000 for single-function digital solutions, integrated enterprise systems and pre-scoped equipment", "The company applies on the Business Grants Portal; vendors and consultants cannot apply for it", "Work must not start before the application; the grant is paid as a reimbursement after the project is completed and fully paid"]],
-      ["Where Infovion fits, and where it does not", null, ["Custom and integrated systems: for integrated enterprise systems EDGE offers a pre-approved package route and an 'own vendor' route, which takes longer to assess; custom builds go through the own-vendor route", "Single-function digital solutions must be pre-approved and listed on IMDA's SMEs Go Digital platform; Infovion is not on that list, so for those use a listed vendor", "Enterprise Singapore assesses each application and decides whether a vendor and its costs qualify; we do not promise approval or a support rate", "Suppliers must have no relationship with the applicant company"]],
-      ["How a project runs", null, ["A call to understand your process and what the grant activity requires", "An itemised scope, milestones and fixed quotation within two business days", "Your team applies on the Business Grants Portal with the scope and quotation attached", "Work starts once you are ready, usually after the Letter of Offer", "Delivery in milestones with a staging link every two weeks, code in your repository", "Completion documents and invoices for your claim, then maintenance if you want it"]],
-      ["Who we work with", WHO_WE_SERVE],
-    ],
-    sources: [["Enterprise Singapore: EDGE grant", "https://www.enterprisesg.gov.sg/financial-support/edge-grant"], ["Enterprise Singapore: EDGE grant FAQs", "https://www.enterprisesg.gov.sg/resources/all-faqs/edge-grant"], ["Enterprise Singapore: single-function solutions under EDGE", "https://www.enterprisesg.gov.sg/financial-support/edge-grant/automation-and-digitalisation/single-function-solutions"]],
-    deliverables: ["Itemised scope, milestones and fixed quotation", "Mutual NDA and IP assignment", "Code in your repository from day one", "Calls inside your working day", "Completion documents for your claim", "Documentation and handover, or an ongoing AMC"],
-    fit: ["Singapore SMEs moving from spreadsheets to one integrated system", "Accounting and professional firms consolidating tools into one platform", "Distributors and manufacturers that need ERP with inventory and finance", "Companies adding AI automation to an existing workflow", "Firms whose earlier PSG solution no longer fits"],
-    cost: { title: "Typical project budgets (USD)", sub: "Infovion's indicative prices for 2026, before any grant, invoiced in US dollars. Every project gets its own written quotation after a first call; the grant amount, if any, is decided by Enterprise Singapore.", ranges: [["Integrated ERP or unified platform, first phase", "$5,000 – 12,000"], ["AI automation of one workflow", "$2,000 – 7,000"], ["Web app or portal, fixed price", "$2,000 – 8,000"], ["Maintenance (AMC)", "From $150 a month"]], drivers: ["Number of business functions covered", "Integrations with accounting, payments and e-invoicing", "Data to migrate from existing tools", "Users, roles and approval steps"], timeline: "A scope and quotation within two business days; a first phase typically runs eight to twelve weeks." },
-    faqs: [
-      ["What is the EDGE grant?", "EDGE is Enterprise Singapore's business grant, launched on 30 September 2026. It brings the former EDG, MRA and PSG grants into one grant covering more than 150 activities across business areas such as automation and digitalisation, internationalisation and sustainability."],
-      ["Did EDGE replace PSG and EDG?", "Yes. EDG, MRA and PSG stopped taking applications on 29 September 2026, and EDGE took their place on 30 September 2026. Digital solutions that were supported under PSG now come under EDGE's automation and digitalisation area."],
-      ["How much does the EDGE grant cover?", "Up to 70% of qualifying costs for SMEs and up to 50% for larger companies, depending on the activity, within an annual cap of S$100,000 per company and a S$30,000 sub-cap for single-function digital solutions, integrated enterprise systems and pre-scoped equipment. Check the current rates on Enterprise Singapore's site."],
-      ["Can a software company in India be the vendor for an EDGE project?", "For activities without a pre-approved list, the business may engage a vendor of its choice, and EDGE has an own-vendor route for integrated enterprise systems. Whether a particular vendor and its costs qualify is decided by Enterprise Singapore when it assesses the application, so check the activity's requirements on the Business Grants Portal or with an Enterprise Singapore adviser before you commit."],
-      ["Is Infovion a pre-approved EDGE or PSG vendor?", "No. Infovion is not listed on IMDA's SMEs Go Digital platform. If you want a pre-approved single-function solution, use a listed vendor; we build custom and integrated systems and can connect them to the tools you already use."],
-      ["Can the project start before the grant is approved?", "Work must not start before the application is submitted, and the grant is paid after the project is completed and fully paid. Most companies sign and start after receiving the Letter of Offer, which is how we plan the timeline."],
-      ["How do I contact Infovion from Singapore?", "WhatsApp +91 93091 93613, call +91 91563 02024, or email contact@infovion.in. Singapore is 2½ hours ahead of India and our working day runs 11:30 am to 12:30 am Singapore time."],
-    ],
-    reading: [["/offshore-software-development-singapore", "Software development for Singapore companies", "SGT overlap, USD prices, PDPA terms."], ["/unified-business-platform", "Unified business platforms", "One database, workflows and an AI orchestration layer."], ["/practice-management-software-for-accounting-firms", "Practice platforms for accounting firms", "Onboarding, documents, filings and billing in one system."], ["/services/erp-crm-development", "ERP and CRM development", "Inventory, purchase, sales, finance and HR."], ["/services/ai-automation", "Workflow and AI automation", "Documents, approvals and reports automated."]],
+    reading: [["/edge-grant-singapore", "EDGE grant: integrated ERP and digitalisation", "Scope and quotation for an EDGE (formerly PSG and EDG) application."], ["/singapore-edge-grant-ai-automation", "EDGE grant: AI automation for accounting firms", "Invoice extraction, reconciliation and client portals; EIS and WDG(JR+)."], ["/unified-business-platform", "Unified business platforms", "One database, workflows and an AI orchestration layer."], ["/practice-management-software-for-accounting-firms", "Practice platforms for accounting firms", "Onboarding, documents, filings and billing in one system."], ...READING],
   }),
 
   base("offshore-software-development-canada", "For Canada", {
@@ -390,6 +342,6 @@ export const OFFSHORE = [
       ["Can you make our website comply with the European Accessibility Act?", "Yes. We audit and fix websites and apps to WCAG 2.2 AA, which covers the WCAG 2.1 AA level that EN 301 549, the standard used to meet the Act, refers to. The Act applies since 28 June 2025."],
       ["How do I contact you from Europe?", "WhatsApp +91 93091 93613, call +91 91563 02024, or email contact@infovion.in. Your whole working day is within our hours."],
     ],
-    reading: [["/blog/uk-gdpr-eu-gdpr-outsourcing-to-india", "UK GDPR and EU GDPR when outsourcing to India", "IDTA, SCCs and data processing agreements."], ["/wcag-accessibility-audit", "WCAG accessibility audit", "Audits and fixes for the European Accessibility Act."], ...READING],
+    reading: [["/ireland-grow-digital-voucher-automation", "Ireland: Grow Digital Voucher projects", "Accounting, CRM and inventory integration for Irish SMEs."], ["/blog/uk-gdpr-eu-gdpr-outsourcing-to-india", "UK GDPR and EU GDPR when outsourcing to India", "IDTA, SCCs and data processing agreements."], ["/wcag-accessibility-audit", "WCAG accessibility audit", "Audits and fixes for the European Accessibility Act."], ...READING],
   }),
 ];

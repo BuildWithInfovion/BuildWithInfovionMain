@@ -159,14 +159,32 @@ const SOFTWARE_TOOLS = [
   ["/ai-automation-roi-calculator", "AI automation ROI calculator", "Hours saved, monthly saving and payback period for an automation."],
 ];
 
+// Each calculator links up to the service pages it estimates for (hub and spoke), with descriptive anchors
+const PARENT_PAGES = {
+  "/app-development-cost-calculator": [["/services/mobile-app-development", "Mobile app development services", "Android, iOS and PWA apps at a fixed price, with source code in your name."], ["/services/saas-product-development", "SaaS product development", "Multi-tenant products, subscriptions and launch."]],
+  "/software-development-cost-calculator": [["/services/custom-software-development", "Custom software development services", "Scope, fixed price and delivery for web apps, portals and internal tools."], ["/services/erp-crm-development", "ERP and CRM development", "Inventory, purchase, sales, finance and HR in one system."]],
+  "/hire-developers-india-cost-calculator": [["/grant-funded-software-development", "Grant-funded projects abroad", "EDGE, Made Smarter, the Industry Growth Program, Grow Digital and the UAE R&D credit compared."]],
+  "/ai-automation-roi-calculator": [["/ai-process-automation", "AI process automation", "Workflow audit, consolidation and AI integrated into the tools you use."]],
+};
+
 function MoreTools({ current }) {
+  const parents = PARENT_PAGES[current] ?? [];
   return (
+    <>
+    {parents.length > 0 && (
+      <Section kicker="From estimate to project" title="The services behind this estimate" className="py-10">
+        <div className="mt-8 grid border-t border-white/10 md:grid-cols-2 md:gap-x-10">
+          {parents.map(([to, t, b]) => <LinkRow key={to} to={to} title={t} body={b} />)}
+        </div>
+      </Section>
+    )}
     <Section kicker="More free tools" title="Other planning calculators" className="py-10">
       <div className="mt-8 grid border-t border-white/10 md:grid-cols-2 md:gap-x-10">
         {SOFTWARE_TOOLS.filter(([to]) => to !== current).map(([to, t, b]) => <LinkRow key={to} to={to} title={t} body={b} />)}
         <LinkRow to="/free-tools" title="All free tools" body="Calculators and formats for software buyers, jewellers and schools." />
       </div>
     </Section>
+    </>
   );
 }
 

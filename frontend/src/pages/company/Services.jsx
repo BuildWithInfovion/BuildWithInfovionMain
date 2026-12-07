@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowRight, MessageCircle, Phone } from "lucide-react";
 import { GhostButton, GlowButton } from "../../components/fx/Fx";
 import { CtaBand, FaqList, LinkRow, PageHero, Section } from "../../components/site/Ui";
-import { SERVICES, HEALTHCARE, OFFSHORE, SECTORS, STACK_PAGES, AUDIENCE_PAGES, PROCESS, serviceBySlug, servicePath } from "../../Data/services";
+import { SERVICES, HEALTHCARE, OFFSHORE, GRANT_PAGES, SECTORS, STACK_PAGES, AUDIENCE_PAGES, PROCESS, serviceBySlug, servicePath } from "../../Data/services";
 import { wa, SITE, COMPANY } from "../../Data/company";
 import { showcaseBySlug, showcasePath } from "../../Data/showcase";
 import { faqSchema, serviceSchema } from "../../lib/seo";
@@ -106,6 +106,13 @@ export function ServicesIndex() {
         </div>
       </Section>
 
+      <Section kicker="Grant-funded projects" title="Software for grant-funded and tax-incentivised projects abroad" className="py-12">
+        <div className="mt-8 grid border-t border-white/10 md:grid-cols-2 md:gap-x-12">
+          <LinkRow to="/grant-funded-software-development" icon="Landmark" title="Grant-funded projects: all schemes compared" body="EDGE, Made Smarter, the Industry Growth Program, the Grow Digital Voucher and the UAE R&D tax credit: what each allows an overseas partner." />
+          {GRANT_PAGES.map((s) => <LinkRow key={s.slug} to={servicePath(s)} icon={s.icon} title={s.name} body={s.card} />)}
+        </div>
+      </Section>
+
       <Section kicker="Public sector" title="Government and institutional work" className="py-12">
         <div className="mt-8 grid border-t border-white/10 md:grid-cols-2 md:gap-x-12">
           <LinkRow to="/government" icon="Landmark" title="E-governance and government IT" body="Websites aligned with GIGW 3.0, citizen service portals, MIS dashboards, mobile applications and maintenance contracts, hosted in India." />
@@ -174,6 +181,14 @@ export function SideNav({ items, contactTo, cta = "Request a proposal" }) {
 
 const fmtDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
+// Shown on every grant page: who owns the work, who Infovion is, how the contract runs
+const GRANT_OWNERSHIP = [
+  ["Source code and IP", "100% of the source code and intellectual property assigned to your company on payment; code in your own repository from the first commit."],
+  ["Registration", `Infovion Technologies, a Udyam-registered MSME in India (${COMPANY.udyam}), Mahalunge, Pune.`],
+  ["Contracts", "Mutual NDA before you share anything; your contract form or ours; fixed price agreed in writing before work starts."],
+  ["Releases", "A staging link every two weeks, so your team tests working software throughout the project."],
+];
+
 export function ServicePage({ slug: fixedSlug }) {
   const params = useParams();
   const s = serviceBySlug(fixedSlug ?? params.slug);
@@ -195,7 +210,8 @@ export function ServicePage({ slug: fixedSlug }) {
   }[s.proof] ?? (showcaseBySlug(s.proof) && [`Solution blueprint: ${showcaseBySlug(s.proof).title.replace(/^An? /, "")}`, showcaseBySlug(s.proof).summary, showcasePath(showcaseBySlug(s.proof)), "View the blueprint"]);
   const waText = s.waText ?? `Hello Infovion, I would like to discuss ${s.noun}.`;
   const contactTo = `/contact?service=${s.contactAs ?? s.slug}`;
-  const nav = [["overview", "Overview"], ["scope", "What we deliver"], ...(s.explain ? [["detail", "In detail"]] : []), ["deliverables", "Deliverables"], ["cost", "Cost and timeline"], ["process", "Process"], ["faq", "Questions"], ["related", "Related"]];
+  const g = s.grant;
+  const nav = [["overview", "Overview"], ...(g?.answers ? [["answers", "Short answers"]] : []), ["scope", "What we deliver"], ...(s.explain ? [["detail", "In detail"]] : []), ...(g ? [["compare", "Cost comparison"], ["pack", "Scoping pack"], ["hours", "Hours and ownership"]] : []), ["deliverables", "Deliverables"], ["cost", "Cost and timeline"], ["process", "Process"], ["faq", "Questions"], ["related", "Related"]];
 
   return (
     <>
@@ -207,11 +223,10 @@ export function ServicePage({ slug: fixedSlug }) {
         <meta property="og:description" content={s.description} />
         <meta property="og:url" content={url} />
         <script type="application/ld+json">{JSON.stringify(serviceSchema(s))}</script>
-        {s.updated && (
-          <script type="application/ld+json">
-            {JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: s.h1, headline: s.title, url, description: s.description, dateModified: s.updated, lastReviewed: s.updated, inLanguage: "en-IN", author: { "@id": `${SITE}/#organization` }, publisher: { "@id": `${SITE}/#organization` }, about: { "@id": `${url}#service` }, citation: s.sources?.map(([name, u]) => ({ "@type": "CreativeWork", name, url: u })) })}
-          </script>
-        )}
+        {/* The page, with the short answers marked as speakable (read aloud by voice assistants) */}
+        <script type="application/ld+json">
+          {JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: s.h1, headline: s.title, url, description: s.description, ...(s.updated && { dateModified: s.updated, lastReviewed: s.updated }), inLanguage: "en-IN", author: { "@id": `${SITE}/#organization` }, publisher: { "@id": `${SITE}/#organization` }, about: { "@id": `${url}#service` }, speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".answer-first"] }, citation: s.sources?.map(([name, u]) => ({ "@type": "CreativeWork", name, url: u })) })}
+        </script>
       </Helmet>
 
       <PageHero trail={s.trail ?? [["Services", "/services"], [s.name, servicePath(s)]]} kicker={s.kicker ?? (s.path ? "Healthcare" : "Services")} title={s.h1} sub={s.intro}>
@@ -237,9 +252,25 @@ export function ServicePage({ slug: fixedSlug }) {
 
         <div className="min-w-0 flex-1 space-y-20">
           <Block id="overview" title={s.answerQ ?? "Overview"}>
-            <p className="max-w-3xl text-lg leading-relaxed text-slate-200">{s.answer}</p>
+            <p className="answer-first max-w-3xl text-lg leading-relaxed text-slate-200">{s.answer}</p>
             {s.updated && <p className="mt-5 text-sm text-slate-400">Updated {fmtDate(s.updated)} by Infovion Technologies.</p>}
+            {g?.disclaimer && (
+              <p role="note" className="mt-7 max-w-3xl border-l-2 border-sky-400/60 bg-white/[0.03] py-4 pl-5 pr-4 text-[15px] leading-relaxed text-slate-300">
+                <strong className="font-semibold text-white">Grant decisions: </strong>{g.disclaimer}
+              </p>
+            )}
           </Block>
+
+          {g?.answers && (
+            <div id="answers" className="scroll-mt-28 space-y-12">
+              {g.answers.map(([q, a]) => (
+                <section key={q}>
+                  <h2 className="font-display text-2xl leading-tight text-white sm:text-[1.7rem]">{q}</h2>
+                  <p className="answer-first mt-4 max-w-3xl text-base leading-relaxed text-slate-300">{a}</p>
+                </section>
+              ))}
+            </div>
+          )}
 
           <Block id="scope" title="What we deliver">
             <dl className="border-t border-white/10">
@@ -270,6 +301,81 @@ export function ServicePage({ slug: fixedSlug }) {
                 </p>
               )}
             </div>
+          )}
+
+          {g && (
+            <>
+              <Block id="compare" title={g.compare.title}>
+                <div className="overflow-x-auto">
+                  <table className="w-full min-w-[34rem] text-left">
+                    <caption className="sr-only">{g.compare.title}: typical local agency cost compared with Infovion fixed-price delivery</caption>
+                    <thead>
+                      <tr className="border-b border-white/15 text-sm text-slate-400">
+                        <th scope="col" className="py-3 pr-4 font-medium">Item</th>
+                        <th scope="col" className="py-3 pr-4 font-medium">Typical local agency</th>
+                        <th scope="col" className="py-3 font-medium text-white">Infovion, fixed price</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {g.compare.rows.map(([k, local, ours]) => (
+                        <tr key={k} className="border-b border-white/10 align-top">
+                          <th scope="row" className="py-4 pr-4 text-[15px] font-normal text-slate-200">{k}</th>
+                          <td className="py-4 pr-4 text-[15px] text-slate-400">{local}</td>
+                          <td className="py-4 font-display text-[17px] text-white">{ours}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-5 max-w-3xl text-sm leading-relaxed text-slate-400">{g.compare.note}</p>
+              </Block>
+
+              <Block id="pack" title="Grant-ready scoping pack, before you apply">
+                <p className="max-w-3xl text-[15px] leading-relaxed text-slate-400">Delivered within two business days of a scoping call, so your application or claim is built on a fixed scope and a fixed price.</p>
+                <dl className="mt-6 border-t border-white/10">
+                  {g.pack.map(([t, b]) => (
+                    <div key={t} className="grid gap-2 border-b border-white/10 py-5 sm:grid-cols-[15rem_1fr] sm:gap-8">
+                      <dt className="font-display text-[17px] text-white">{t}</dt>
+                      <dd className="text-[15px] leading-relaxed text-slate-400">{b}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </Block>
+
+              <Block id="hours" title="Working hours and ownership">
+                <div className="overflow-x-auto">
+                  <table className="w-full min-w-[34rem] text-left">
+                    <caption className="sr-only">Infovion's working hours (9 am to 10 pm India time) in your time zone</caption>
+                    <thead>
+                      <tr className="border-b border-white/15 text-sm text-slate-400">
+                        <th scope="col" className="py-3 pr-4 font-medium">Your location</th>
+                        <th scope="col" className="py-3 pr-4 font-medium">Your working day</th>
+                        <th scope="col" className="py-3 pr-4 font-medium">Infovion online (your time)</th>
+                        <th scope="col" className="py-3 font-medium">Live overlap</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {g.overlap.map(([city, day, online, overlap]) => (
+                        <tr key={city} className="border-b border-white/10 align-top">
+                          <th scope="row" className="py-4 pr-4 text-[15px] font-normal text-slate-200">{city}</th>
+                          <td className="py-4 pr-4 text-[15px] text-slate-400">{day}</td>
+                          <td className="py-4 pr-4 text-[15px] text-slate-400">{online}</td>
+                          <td className="py-4 text-[15px] text-white">{overlap}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <dl className="mt-8 grid gap-px overflow-hidden rounded-xl border border-white/10 bg-white/10 sm:grid-cols-2">
+                  {GRANT_OWNERSHIP.map(([k, v]) => (
+                    <div key={k} className="bg-[#080a0f] p-6">
+                      <dt className="text-sm text-slate-400">{k}</dt>
+                      <dd className="mt-2 text-[15px] leading-relaxed text-slate-200">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </Block>
+            </>
           )}
 
           <Block id="deliverables" title="Deliverables">

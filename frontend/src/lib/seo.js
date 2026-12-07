@@ -39,6 +39,17 @@ export const serviceSchema = (s) => ({
   provider: { "@id": ORG_ID },
   areaServed: s.countries ? s.countries.map((name) => ({ "@type": "Country", name })) : [{ "@type": "Country", name: "India" }, { "@type": "Place", name: "Worldwide" }],
   audience: { "@type": "BusinessAudience", audienceType: s.fit.join(", ") },
+  // Price range in the client's own currency, where the page quotes one (grant pages)
+  ...(s.priceSpec && {
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: s.priceSpec.currency,
+      lowPrice: s.priceSpec.low,
+      highPrice: s.priceSpec.high,
+      url: `${SITE}${s.path ?? `/services/${s.slug}`}#cost`,
+      seller: { "@id": ORG_ID },
+    },
+  }),
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: `${s.name} — what we build`,

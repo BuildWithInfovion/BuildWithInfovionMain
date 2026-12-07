@@ -98,6 +98,7 @@ export default function About() {
         <div className="mt-6 flex flex-wrap gap-6 text-sm">
           <Link to="/company-profile" className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200">Company profile (printable) <ArrowRight className="h-4 w-4" /></Link>
           <Link to="/how-we-work" className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200">How we work <ArrowRight className="h-4 w-4" /></Link>
+          <Link to="/grant-funded-software-development" className="inline-flex items-center gap-1.5 font-semibold text-sky-300 hover:text-sky-200">Grant-funded projects in Singapore, the UK, Australia, Ireland and the UAE <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </Section>
 

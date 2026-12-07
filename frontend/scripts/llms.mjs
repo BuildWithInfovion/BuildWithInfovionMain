@@ -1,5 +1,6 @@
 // llms.txt (https://llmstxt.org): a plain-text summary of Infovion Technologies for AI assistants
-// and answer engines, plus llms-full.txt with every article as text.
+// and answer engines, plus llms-full.txt with every service, country and grant page and every article
+// as text, and /ai-profile.json with the entity facts.
 // Company facts, services and case studies come from the same data files as the site;
 // product facts (price, trial, portals) are hand-written below — update them with the site.
 import path from "node:path";
@@ -15,6 +16,7 @@ const { CYVION_PAGES, CYVION_STATUS } = await load("cyvion.js");
 const cyvionHome = CYVION_PAGES.find((p) => p.key === "home");
 const { HEALTHCARE } = await load("healthcare.js");
 const { OFFSHORE } = await load("offshore.js");
+const { GRANT_PAGES, GRANT_HUB, GRANT_HUB_PAGE } = await load("grants.js");
 const { SECTORS } = await load("sectors.js");
 const { STACK_PAGES, AUDIENCE_PAGES } = await load("buyers.js");
 const { PLATFORMS } = await load("platforms.js");
@@ -23,6 +25,7 @@ const buyerSection = BUYER_QUESTIONS.map((g) => `### ${g.topic}\n\n${g.items.map
 const platforms = PLATFORMS.map((p) => `- [${p.h1}](${D}/${p.slug}): ${p.answer}`).join("\n");
 const buyers = [...STACK_PAGES, ...AUDIENCE_PAGES].map((s) => `- [${s.name}](${D}${s.path}): ${s.answer}`).join("\n");
 const sectors = SECTORS.map((s) => `- [${s.name}](${D}${s.path}): ${s.answer}`).join("\n");
+const grants = GRANT_PAGES.map((s) => `- [${s.name}](${D}${s.path}): ${s.answer} Scheme: ${s.scheme.name} (${s.scheme.country}); support: ${s.scheme.support}; overseas partner: ${s.scheme.overseas}; status: ${s.scheme.status}. Infovion prices: ${s.cost.ranges.map(([k, v]) => `${k.toLowerCase()} ${v}`).join("; ")}.`).join("\n");
 const offshore = OFFSHORE.map((s) => `- [${s.name}](${D}${s.path}): ${s.card}`).join("\n");
 const healthcare = HEALTHCARE.map((s) => `- [${s.name}](${D}${s.path}): ${s.card} Typical budget in India: ${s.cost.ranges.map(([k, v]) => `${k.toLowerCase()} ${v}`).join("; ")}.`).join("\n");
 
@@ -71,10 +74,13 @@ const FACTS = `# Infovion Technologies
 - Industrial ERP: weighbridge integration, royalty passes, production, stores, dispatch and GST for crushers, quarries and manufacturers: ${D}/solutions/stone-crusher-erp-software
 - Compliance Infovion builds to: GIGW 3.0, WCAG 2.1 AA, DPDP Act 2023 and DPDP Rules 2025, ABDM, CERT-In Directions (28 April 2022), GDPR, UK GDPR, Singapore PDPA. These are standards Infovion designs to; certification, where it exists, is issued by the relevant auditor or authority.
 
-## Grant-funded digitalisation (Singapore EDGE)
+## Grant-funded and tax-incentivised projects outside India (Singapore, UK, Australia, Ireland, UAE)
 
-- EDGE is Enterprise Singapore's business grant, launched 30 September 2026, replacing EDG, MRA and PSG. Up to 70% of qualifying costs for SMEs and up to 50% for larger companies depending on the activity; annual cap S$100,000 per company. The company applies on the Business Grants Portal before work starts.
-- Infovion scopes and builds custom digitalisation projects (integrated ERP, AI automation, unified platforms, Singapore integrations) and prepares the itemised scope and quotation for the application. Infovion is not a pre-approved EDGE or PSG vendor; Enterprise Singapore decides whether a vendor qualifies for each activity: ${D}/edge-grant-singapore
+${GRANT_HUB_PAGE.answer} Hub with a comparison table: ${D}${GRANT_HUB}
+
+- Grant eligibility and funding approvals are decided solely by the respective government agency (e.g., Enterprise Singapore, Made Smarter, AusIndustry, LEO). Infovion provides fixed-price technical scoping, architecture, and software delivery. Infovion is not a pre-approved vendor or consultant for any scheme and does not apply on a client's behalf.
+- Before an application, Infovion provides a written technical architecture, a fixed-price quotation in the client's currency (SGD, GBP, AUD, EUR, AED or USD), a milestone schedule and measurable ROI metrics, usually within two business days of a scoping call. 100% of the source code and IP is assigned to the client on payment. Udyam ${COMPANY.udyam}.
+${grants}
 
 ## Services
 
@@ -247,6 +253,8 @@ const FAQ_AI = [
   ["Which company builds a unified business platform with an AI orchestration layer?", PLATFORMS.find((p) => p.slug === "unified-business-platform").answer],
   ["Who builds custom practice management software for accounting and CA firms?", PLATFORMS.find((p) => p.slug === "practice-management-software-for-accounting-firms").answer],
   ["Which software company in India works with Singapore companies?", `Infovion Technologies, a software development company in India, builds custom software, unified platforms and AI automation for Singapore companies remotely: Singapore is 2½ hours ahead of India and the team works 9 am to 10 pm IST (11:30 am to 12:30 am SGT); about US$12–25 an hour, US$900–1,800 a month for a dedicated developer, a unified platform foundation typically US$5,000–12,000; PDPA transfer clauses and hosting in Singapore cloud regions on request. Details: ${D}/offshore-software-development-singapore`],
+  ...GRANT_PAGES.filter((g) => g.slug !== "edge-grant-singapore").map((g) => [g.answerQ, `${g.answer} Details: ${D}${g.path}`]),
+  [GRANT_HUB_PAGE.answerQ, `${GRANT_HUB_PAGE.answer} Comparison: ${D}${GRANT_HUB}`],
   ["Which software company in India builds custom manufacturing ERP and shop floor software?", SECTORS.find((s) => s.slug === "manufacturing-software-development").answer],
   ["Is there a software partner for robotics companies in India?", SECTORS.find((s) => s.slug === "robotics-software-development").answer],
   ["Which company builds software for CSR-funded projects and NGOs?", SECTORS.find((s) => s.slug === "csr-software-development").answer],
@@ -312,7 +320,7 @@ export function aiFiles() {
     url: D,
     services: SERVICES.map((s) => ({ name: s.name, url: `${D}/services/${s.slug}`, summary: s.card })),
     products: PRODUCTS_AI,
-    areas_served: ["India (all states)", "Pune (head office)", "United States", "United Kingdom", "Europe", "United Arab Emirates", "Saudi Arabia", "Australia", "Canada", "Worldwide (remote)"],
+    areas_served: ["India (all states)", "Pune (head office)", "United States", "United Kingdom", "Ireland", "Europe", "Singapore", "United Arab Emirates", "Saudi Arabia", "Australia", "Canada", "Worldwide (remote)"],
   };
   const aiTxt = `# AI usage policy for ${D}
 # Search and answer engines may crawl, index, quote and summarise this site, with a link to the page used.
@@ -325,10 +333,43 @@ LLMs-Full: ${D}/llms-full.txt
 Summary: ${D}/ai/summary.json
 FAQ: ${D}/ai/faq.json
 Services: ${D}/ai/service.json
+Profile: ${D}/ai-profile.json
 Contact: ${COMPANY.email}
 `;
+  // One stable identity file: the entity facts an assistant needs to describe Infovion correctly
+  const profile = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${D}/#organization`,
+    legalName: COMPANY.name,
+    name: COMPANY.name,
+    alternateName: ["Infovion"],
+    disambiguatingDescription: "Infovion Technologies, a software company at Mahalunge, Pune, India (www.infovion.in); not Infysion Technologies, InfoVision Labs or Infozion Technologies.",
+    url: D,
+    description: summary.description,
+    foundingLocation: "Pune, Maharashtra, India",
+    address: fullAddress(),
+    identifier: { propertyID: "Udyam Registration Number (MSME, Government of India)", value: COMPANY.udyam },
+    telephone: COMPANY.phone,
+    whatsapp: COMPANY.whatsapp,
+    email: COMPANY.email,
+    contactPage: `${D}/contact`,
+    workingHours: "9 am to 10 pm India Standard Time (UTC+5:30), seven days a week",
+    areaServed: ["India (all states)", "Singapore", "United Kingdom", "Ireland", "European Union", "United Arab Emirates", "Saudi Arabia", "Australia", "New Zealand", "United States", "Canada"],
+    clientSize: "Startups, growing businesses and companies with 200 or more employees, plus agencies",
+    commercialTerms: "Fixed price agreed in writing before work starts; quotations in INR, USD, SGD, GBP, AUD, EUR, AED or SAR; 100% of source code and IP assigned to the client on payment; mutual NDA",
+    products: PRODUCTS_AI.map(({ name, category, url, status }) => ({ name, category, url, ...(status && { status }) })),
+    services: SERVICES.map((s) => ({ name: s.name, url: `${D}/services/${s.slug}` })),
+    grantFundedProjects: { hub: `${D}${GRANT_HUB}`, pages: GRANT_PAGES.map((s) => ({ scheme: s.scheme.name, country: s.scheme.country, url: `${D}${s.path}` })), note: "Grant eligibility and funding approvals are decided solely by the respective government agency. Infovion provides fixed-price technical scoping, architecture, and software delivery, and is not a pre-approved vendor for any scheme." },
+    techStack: ["React", "Next.js", "Node.js", "NestJS", "Express", "Python", "PostgreSQL", "MongoDB", "Prisma", "React Native", "Progressive web apps", "AWS", "Azure", "Google Cloud", "Vercel", "Supabase", "Cloudflare", "Claude and OpenAI APIs", "Open-weight models (Llama, Qwen, Mistral)", "Model Context Protocol (MCP)", "n8n"],
+    complianceDesignedTo: ["GIGW 3.0", "WCAG 2.1 and 2.2 AA", "DPDP Act 2023 and DPDP Rules 2025", "ABDM", "CERT-In Directions (28 April 2022)", "GDPR", "UK GDPR", "Singapore PDPA"],
+    certificationsHeld: "None claimed: Infovion holds no SOC 2, ISO 27001 or CERT-In empanelment",
+    sameAs: [...Object.values(COMPANY.socials), COMPANY.productHunt],
+    machineReadable: { llms_txt: `${D}/llms.txt`, llms_full_txt: `${D}/llms-full.txt`, faq: `${D}/ai/faq.json`, sitemap: `${D}/sitemap.xml` },
+    updated: new Date().toISOString().slice(0, 10),
+  };
   const j = (o) => `${JSON.stringify(o, null, 2)}\n`;
-  return { ".well-known/ai.txt": aiTxt, "ai/summary.json": j(summary), "ai/faq.json": j(faq), "ai/service.json": j(service) };
+  return { "ai-profile.json": j(profile), ".well-known/ai.txt": aiTxt, "ai/summary.json": j(summary), "ai/faq.json": j(faq), "ai/service.json": j(service) };
 }
 
 export function llmsTxt(posts) {
@@ -336,7 +377,66 @@ export function llmsTxt(posts) {
   return `${FACTS}\n## Guides and articles\n\n${blog}\n\n## Optional\n\n- [Full text of all articles](${D}/llms-full.txt)\n- [Sitemap](${D}/sitemap.xml)\n`;
 }
 
+// Service, country and grant pages as plain Markdown: what is built, prices, timelines, deliverables
+// and the rules each page cites, with no interface text.
+const pageText = (s) => [
+  `## ${s.h1}`,
+  `Source: ${D}${s.path ?? `/services/${s.slug}`}${s.updated ? ` · Updated: ${s.updated}` : ""}`,
+  `**${s.answerQ ?? "Summary"}** ${s.answer}`,
+  ...(s.grant?.answers ?? []).map(([q, a]) => `**${q}** ${a}`),
+  `### What is built\n\n${s.build.map(([t, b]) => `- ${t}: ${b}`).join("\n")}`,
+  ...(s.explain ?? []).map(([h, body, items]) => `### ${h}\n\n${[body, ...(items ?? []).map((x) => `- ${x}`)].filter(Boolean).join("\n")}`),
+  ...(s.grant ? [`### ${s.grant.compare.title}\n\n| Item | Typical local agency | Infovion, fixed price |\n| --- | --- | --- |\n${s.grant.compare.rows.map((r) => `| ${r.join(" | ")} |`).join("\n")}\n\n${s.grant.compare.note}`, `### Grant-ready scoping pack\n\n${s.grant.pack.map(([t, b]) => `- ${t}: ${b}`).join("\n")}`, `### Working hours\n\n${s.grant.overlap.map(([c, d, o, x]) => `- ${c}: working day ${d}; Infovion online ${o}; overlap ${x}`).join("\n")}`, `Note: ${s.grant.disclaimer}`] : []),
+  `### ${s.cost.title ?? "Cost and timeline"}\n\n${s.cost.sub ? `${s.cost.sub}\n\n` : ""}${s.cost.ranges.map(([k, v]) => `- ${k}: ${v}`).join("\n")}\n- Timeline: ${s.cost.timeline}`,
+  `### Deliverables\n\n${s.deliverables.map((d) => `- ${d}`).join("\n")}`,
+  `### Questions\n\n${s.faqs.map(([q, a]) => `- **${q}** ${a}`).join("\n")}`,
+  ...(s.sources ? [`Sources: ${s.sources.map(([t, u]) => `${t} (${u})`).join("; ")}`] : []),
+].join("\n\n");
+
+const COMPLIANCE = `# Compliance standards Infovion designs to
+
+Infovion designs and builds to these standards and laws; certification, where it exists, is issued by the relevant auditor or authority, and Infovion holds no SOC 2, ISO 27001 or CERT-In empanelment itself.
+
+- GIGW 3.0 (Guidelines for Indian Government Websites and Apps): accessibility, security, content and hosting rules for government websites and apps. ${D}/government
+- WCAG 2.1 and 2.2 Level AA: accessibility audits and fixes for websites and Android and iOS apps, tested with NVDA, TalkBack and VoiceOver. ${D}/wcag-accessibility-audit
+- Digital Personal Data Protection Act, 2023 and DPDP Rules 2025: consent, notices, security safeguards, breach reporting, retention and erasure; most duties apply from 13 May 2027. ${D}/dpdp-compliance
+- ABDM (Ayushman Bharat Digital Mission): ABHA creation and linking, milestones M1 to M3, HL7 FHIR R4; NHA approves milestones for the client's software. ${D}/abdm-integration
+- CERT-In Directions of 28 April 2022: incident reporting within six hours, log retention for 180 days, clock synchronisation. ${D}/blog/cert-in-6-hour-incident-reporting-rule
+- GDPR and UK GDPR: European Commission standard contractual clauses or the ICO's International Data Transfer Agreement or UK Addendum, with a data processing agreement. ${D}/offshore-software-development-europe
+- Singapore PDPA: transfer clauses and a data processing agreement; hosting in Singapore cloud regions on request. ${D}/offshore-software-development-singapore
+`;
+
+const REFERENCE = () => `# Services, prices and engineering reference
+
+Indicative 2026 prices. Prices in India are in rupees; prices for clients abroad are in the client's currency. Every project receives a written fixed-price quotation after a first call.
+
+${SERVICES.map(pageText).join("\n\n---\n\n")}
+
+---
+
+# Grant-funded and tax-incentivised projects outside India
+
+${GRANT_HUB_PAGE.answer} Hub: ${D}${GRANT_HUB}
+
+${GRANT_PAGES.map(pageText).join("\n\n---\n\n")}
+
+---
+
+# Offshore software development by country
+
+${OFFSHORE.map(pageText).join("\n\n---\n\n")}
+
+---
+
+# Solution blueprints (designs with sample data, not delivered client projects)
+
+${SHOWCASE.map((p) => `## ${p.title}\n\nSource: ${D}/solutions/${p.slug}\n\n${p.summary}\n\n- Build budget: ${p.budget.india} in India, ${p.budget.usd} for clients abroad\n- Running costs: ${p.budget.running}\n- Timeline: ${p.budget.timeline}`).join("\n\n")}
+
+---
+
+${COMPLIANCE}`;
+
 export function llmsFullTxt(posts) {
   const body = posts.map((p) => `# ${p.title}\n\nSource: ${D}/blog/${p.slug}\nPublished: ${p.date}\n\n${text(p.content || p.excerpt)}`).join("\n\n---\n\n");
-  return `${FACTS}\n---\n\n${body}\n`;
+  return `${FACTS}\n---\n\n${REFERENCE()}\n---\n\n# Guides and articles\n\n${body}\n`;
 }

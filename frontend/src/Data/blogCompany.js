@@ -1319,7 +1319,7 @@ export const companyPosts = [
     id: 303,
     slug: "software-partner-for-government-and-private-tenders",
     description: "For contractors and system integrators: how the software part of a government or private tender is scoped, built and maintained, and what to ask before you bid.",
-    seoTitle: "Software Partner for Government & Private Tenders | Infovion",
+    seoTitle: "How to Choose a Software Partner for a Tender | Infovion",
     title: "Won a Tender With a Software Scope? How to Choose a Technology Partner",
     excerpt: "For contractors, suppliers and system integrators: how the software part of a government or private tender is scoped, built, documented and maintained, and what to ask a development partner before you bid.",
     category: "government",

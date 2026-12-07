@@ -27,6 +27,7 @@ const PlatformPage = lazy(() => import("./pages/company/PlatformPage"));
 const WhyInfovion = lazy(() => import("./pages/company/WhyInfovion"));
 const Questions = lazy(() => import("./pages/company/Questions"));
 const SiteMap = lazy(() => import("./pages/company/SiteMap"));
+const GrantHub = lazy(() => import("./pages/company/GrantHub"));
 // Free planning calculators for software buyers
 const AppCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.AppCostCalculatorPage })));
 const SoftwareCostCalc = lazy(() => import("./pages/tools/CostCalculators").then((m) => ({ default: m.SoftwareCostCalculatorPage })));
@@ -242,6 +243,7 @@ export function AppRoutes() {
         <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/grant-funded-software-development" element={<GrantHub />} />
             <Route path="/services" element={<Services />} />
             <Route path="/services/:slug" element={<ServicePage />} />
             {TOP_LEVEL_SERVICES.map(([path, slug]) => (
